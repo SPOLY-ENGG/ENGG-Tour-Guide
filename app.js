@@ -31,8 +31,8 @@
     html += '<div class="type-grid">';
     ['public', 'sec'].forEach(function (typeId) {
       var t = STRUCTURE[typeId];
-      html += '<a class="type-card" href="#/' + typeId + '">';
-      html += '<span class="icon icon-tint-' + (t.tint || 1) + '">' + t.icon + '</span>';
+      html += '<a class="type-card tint-' + (t.tint || 1) + '" href="#/' + typeId + '">';
+      html += '<span class="icon">' + t.icon + '</span>';
       html += '<h2>' + esc(t.label) + '</h2>';
       html += '<p>' + esc(t.intro) + '</p>';
       html += '</a>';
