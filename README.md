@@ -3,16 +3,16 @@
 A single-page site for student ambassadors guiding SPOH 2027 Engineering tours.
 Pick **Public** or **Sec School**, then a Discovery group, then your assigned
 sub-group, to get that sub-group's full script: tour info, step-by-step
-notes/venue/timing, "Action" and "Walk & Talk" prompts, the shared FAQ
-(courses + beyond the classroom), and a QR code linking back to that page.
+notes/venue/timing, "Action" and "Walk & Talk" prompts, and the shared FAQ
+(courses + beyond the classroom).
 
 Vanilla HTML/CSS/JS — no build step, no backend. Open `index.html` directly,
 or serve the folder with any static file server.
 
 ## Files
 
-- `index.html` — page shell, loads the Google Fonts, the QR library (CDN),
-  then the data and app scripts.
+- `index.html` — page shell, loads the Google Fonts, then the data and app
+  scripts.
 - `styles.css` — all styling (dark theme, pill nav, tinted cards).
 - `data-structure.js` — hand-authored navigation hierarchy: guide type →
   Discovery group → sub-group, each sub-group pointing at a key in
@@ -44,11 +44,3 @@ As of SPOH27 ENGG Plan v5.1, every sub-group's 2 SP I&I booths are still
 this as a highlighted "[booth no. / project title TBC]" placeholder.
 Once booths are confirmed, update the relevant step's text in the source
 docx and regenerate `data-scripts.js`.
-
-## QR code
-
-Each script page's QR code currently encodes **that page's own URL**, so
-a guide can show it to a visitor who wants to pull the same tour info up
-on their own phone afterward. If you'd rather it link somewhere else
-(e.g. a registration page, the main course info site), change the `url`
-variable in `renderQr()` in `app.js`.

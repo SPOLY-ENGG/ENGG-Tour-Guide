@@ -431,30 +431,6 @@ mark {
 .faq-content li { margin-bottom: 0.55rem; }
 .faq-content li:last-child { margin-bottom: 0; }
 
-/* QR panel */
-.qr-panel {
-  margin-top: 1.6rem;
-  background: var(--tint-2-bg);
-  border: 1px solid var(--tint-2-border);
-  border-radius: var(--radius);
-  padding: 1.2rem 1.4rem;
-  display: flex;
-  align-items: center;
-  gap: 1.2rem;
-  flex-wrap: wrap;
-}
-
-.qr-panel canvas, .qr-panel img, .qr-panel svg {
-  background: #fff;
-  padding: 8px;
-  border-radius: 8px;
-  border: 1px solid var(--tint-2-border);
-  flex: 0 0 auto;
-}
-
-.qr-panel .qr-text h3 { font-size: 1rem; margin-bottom: 0.3rem; }
-.qr-panel .qr-text p { margin: 0; color: var(--text-muted); font-size: 0.85rem; }
-
 .site-footer {
   text-align: center;
   color: var(--text-muted);

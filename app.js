@@ -115,32 +115,6 @@
     return html;
   }
 
-  function renderQr() {
-    var url = window.location.href;
-    var uid = 'qr-' + Math.random().toString(36).slice(2);
-    var html = '<div class="qr-panel">';
-    html += '<div id="' + uid + '"></div>';
-    html += '<div class="qr-text"><h3>📱 Scan to view this tour</h3>';
-    html += '<p>Show this to a visitor so they can pull up this exact script/tour info on their own phone.</p></div>';
-    html += '</div>';
-    setTimeout(function () {
-      var holder = document.getElementById(uid);
-      if (holder && window.qrcode) {
-        try {
-          var qr = window.qrcode(0, 'M');
-          qr.addData(url);
-          qr.make();
-          holder.innerHTML = qr.createSvgTag({ cellSize: 4, margin: 2 });
-        } catch (err) {
-          holder.textContent = url;
-        }
-      } else if (holder) {
-        holder.textContent = url;
-      }
-    }, 0);
-    return html;
-  }
-
   function renderScript(typeId, groupId, subId) {
     var t = STRUCTURE[typeId];
     if (!t) { renderNotFound(); return; }
@@ -186,8 +160,6 @@
       });
       html += '</div>';
     }
-
-    html += renderQr();
 
     appEl.innerHTML = html;
 
