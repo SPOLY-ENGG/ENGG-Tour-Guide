@@ -154,9 +154,18 @@ h1, h2, h3 {
 
 .type-card .icon {
   font-size: 2.6rem;
-  display: block;
-  margin-bottom: 0.6rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 5.2rem;
+  height: 5.2rem;
+  margin: 0 auto 0.9rem;
+  border-radius: 50%;
 }
+
+.icon-tint-1 { background: var(--tint-1-bg); border: 1px solid var(--tint-1-border); }
+.icon-tint-2 { background: var(--tint-2-bg); border: 1px solid var(--tint-2-border); }
+.icon-tint-3 { background: var(--tint-3-bg); border: 1px solid var(--tint-3-border); }
 
 .type-card h2 {
   color: var(--text);

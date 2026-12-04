@@ -5,6 +5,7 @@ window.TOUR_STRUCTURE = {
   public: {
     label: 'Public Tour Guide',
     icon: '👥',
+    tint: 2,
     intro: 'Scheduled public tours from T1621 — the same guide stays with each sub-group from Discovery to SP I&I and back to T1621.',
     groups: [
       {
@@ -44,6 +45,7 @@ window.TOUR_STRUCTURE = {
   sec: {
     label: 'Sec School Tour Guide',
     icon: '🏫',
+    tint: 3,
     intro: 'Round-robin tours for scheduled school groups — ACERs hand over and collect students at each tour’s handover point.',
     groups: [
       {
