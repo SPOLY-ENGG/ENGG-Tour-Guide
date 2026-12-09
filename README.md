@@ -39,8 +39,8 @@ directly — it's plain, readable JS objects.
 
 ## Booth assignments
 
-As of SPOH27 ENGG Plan v5.1, every sub-group's 2 SP I&I booths are still
-**TBC** (see `SPOH2027_IandI_Booth_Assignment.xlsx`) — the scripts show
-this as a highlighted "[booth no. / project title TBC]" placeholder.
-Once booths are confirmed, update the relevant step's text in the source
-docx and regenerate `data-scripts.js`.
+As of the 2026-12-09 script update, every sub-group's 2 SP I&I booths are
+confirmed (see `SPOH2027_IandI_Booth_Assignment.xlsx`, Status column reads
+"Done" for all 16 rows) and the scripts show the real booth number + project
+title for each. If a booth is reassigned later, update the relevant step's
+text in the source docx and regenerate `data-scripts.js`.

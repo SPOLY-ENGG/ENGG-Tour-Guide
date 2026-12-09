@@ -210,8 +210,8 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> <mark>[booth no. / project title TBC]</mark>",
-       "<strong>Booth 2:</strong> <mark>[booth no. / project title TBC]</mark>"
+       "<strong>Booth 1:</strong> DI20M – AI-Enabled Vision Inspection System for Precision Components",
+       "<strong>Booth 2:</strong> DI16E – Autonomous Robotics Manufacturing System for Product Assembly and Material Transport"
       ]
      },
      {
@@ -492,8 +492,8 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> <mark>[booth no. / project title TBC]</mark>",
-       "<strong>Booth 2:</strong> <mark>[booth no. / project title TBC]</mark>"
+       "<strong>Booth 1:</strong> SI18M – Project Skyscrub",
+       "<strong>Booth 2:</strong> SI11E – Aircraft Documentation Platform using Generative AI"
       ]
      },
      {
@@ -729,8 +729,8 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> <mark>[booth no. / project title TBC]</mark>",
-       "<strong>Booth 2:</strong> <mark>[booth no. / project title TBC]</mark>"
+       "<strong>Booth 1:</strong> DI09E – Guided 360 Bridging Virtual Practice to Real-World Independence",
+       "<strong>Booth 2:</strong> DI12E – Pre-Submission Citation Verification for Singapore Legal Documents"
       ]
      },
      {
@@ -959,8 +959,8 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> <mark>[booth no. / project title TBC]</mark>",
-       "<strong>Booth 2:</strong> <mark>[booth no. / project title TBC]</mark>"
+       "<strong>Booth 1:</strong> DI15E – Integrated Smart Power Digital Twin Platform",
+       "<strong>Booth 2:</strong> DI16E – Autonomous Robotics Manufacturing System for Product Assembly and Material Transport"
       ]
      },
      {
@@ -1189,8 +1189,8 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> <mark>[booth no. / project title TBC]</mark>",
-       "<strong>Booth 2:</strong> <mark>[booth no. / project title TBC]</mark>"
+       "<strong>Booth 1:</strong> DI10E – EyeBot",
+       "<strong>Booth 2:</strong> DI13E – Embodied AI: Industrial Robots with VLA Intelligence"
       ]
      },
      {
@@ -1419,8 +1419,8 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> <mark>[booth no. / project title TBC]</mark>",
-       "<strong>Booth 2:</strong> <mark>[booth no. / project title TBC]</mark>"
+       "<strong>Booth 1:</strong> SI11E – Aircraft Documentation Platform using Generative AI",
+       "<strong>Booth 2:</strong> SI14E – Smart Dustbin with Weighing System"
       ]
      },
      {
@@ -1649,8 +1649,8 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> <mark>[booth no. / project title TBC]</mark>",
-       "<strong>Booth 2:</strong> <mark>[booth no. / project title TBC]</mark>"
+       "<strong>Booth 1:</strong> SI21M – CircularAM: Recycling of 3D-printed plastic",
+       "<strong>Booth 2:</strong> DI23M – AI-driven Robotic Arm"
       ]
      },
      {
@@ -1879,8 +1879,8 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> <mark>[booth no. / project title TBC]</mark>",
-       "<strong>Booth 2:</strong> <mark>[booth no. / project title TBC]</mark>"
+       "<strong>Booth 1:</strong> DI22M – BIM MEP Project: Integration of 3D Scanning and Revit Models",
+       "<strong>Booth 2:</strong> DI20M – AI-Enabled Vision Inspection System for Precision Components"
       ]
      },
      {
@@ -1957,7 +1957,7 @@ window.TOUR_SCRIPTS = {
   "quickNotes": [
    "<strong>Your group:</strong> DASE group → DASE Discovery (T12101A) → SP I&I (your 2 booths) → LT12A (ACERs).",
    "ACERs hand the students over to you at <strong>LT12A</strong>. Do a headcount.",
-   "Split the 40 students into <strong>4 groups of 10</strong>, one per room: <strong>DASE</strong> T12101A, <strong>DCPE</strong> T12101B, <strong>DEB</strong> T12101C, <strong>DEEE</strong> T12101D. Each guide stays with their group to I&I and back to LT12A.",
+   "Split the 40 students into <strong>4 groups of 10</strong>, one per room: <strong>DASE</strong> T12101A, <strong>DCPE</strong> T12101B, <strong>DEB</strong> T12101C, <strong>DEEE</strong> T12A607 (Biomedical Lab). Each guide stays with their group to I&I and back to LT12A.",
    "ACERs follow the group throughout the tour.",
    "After all activities, do a headcount and hand the students back to the ACERs at <strong>LT12A</strong>.",
    "At SP I&I, take your group to the <strong>DASE group's 2 booths</strong> (see I&I row), about 5 min each.",
@@ -1985,7 +1985,7 @@ window.TOUR_SCRIPTS = {
    },
    {
     "seq": "1",
-    "time": "5–10 min, incl. video",
+    "time": "5 min, incl. video",
     "venue": "EEE Sec Sch Briefing @ LT12A",
     "blocks": [
      {
@@ -2002,7 +2002,7 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "Next: EEE Discovery at T12 Level 1. We split into 4 groups of 10, and each group visits one room (DASE, DCPE, DEB or DEEE).",
+       "Next: EEE Discovery. We split into 4 groups of 10: DASE, DCPE and DEB visit their rooms at T12 Level 1, and DEEE visits the Biomedical Lab (T12A607).",
        "Questions about any course? Ask us anytime."
       ]
      }
@@ -2033,7 +2033,7 @@ window.TOUR_SCRIPTS = {
    },
    {
     "seq": "3",
-    "time": "5 min",
+    "time": "10 min",
     "venue": "DASE Discovery @ T12101A",
     "blocks": [
      {
@@ -2102,8 +2102,8 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> <mark>[booth no. / project title TBC]</mark>",
-       "<strong>Booth 2:</strong> <mark>[booth no. / project title TBC]</mark>"
+       "<strong>Booth 1:</strong> DI09E – Guided 360 Bridging Virtual Practice to Real-World Independence",
+       "<strong>Booth 2:</strong> DI10E – EyeBot"
       ]
      },
      {
@@ -2180,7 +2180,7 @@ window.TOUR_SCRIPTS = {
   "quickNotes": [
    "<strong>Your group:</strong> DCPE group → DCPE Discovery (T12101B) → SP I&I (your 2 booths) → LT12A (ACERs).",
    "ACERs hand the students over to you at <strong>LT12A</strong>. Do a headcount.",
-   "Split the 40 students into <strong>4 groups of 10</strong>, one per room: <strong>DASE</strong> T12101A, <strong>DCPE</strong> T12101B, <strong>DEB</strong> T12101C, <strong>DEEE</strong> T12101D. Each guide stays with their group to I&I and back to LT12A.",
+   "Split the 40 students into <strong>4 groups of 10</strong>, one per room: <strong>DASE</strong> T12101A, <strong>DCPE</strong> T12101B, <strong>DEB</strong> T12101C, <strong>DEEE</strong> T12A607 (Biomedical Lab). Each guide stays with their group to I&I and back to LT12A.",
    "ACERs follow the group throughout the tour.",
    "After all activities, do a headcount and hand the students back to the ACERs at <strong>LT12A</strong>.",
    "At SP I&I, take your group to the <strong>DCPE group's 2 booths</strong> (see I&I row), about 5 min each.",
@@ -2208,7 +2208,7 @@ window.TOUR_SCRIPTS = {
    },
    {
     "seq": "1",
-    "time": "5–10 min, incl. video",
+    "time": "5 min, incl. video",
     "venue": "EEE Sec Sch Briefing @ LT12A",
     "blocks": [
      {
@@ -2225,7 +2225,7 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "Next: EEE Discovery at T12 Level 1. We split into 4 groups of 10, and each group visits one room (DASE, DCPE, DEB or DEEE).",
+       "Next: EEE Discovery. We split into 4 groups of 10: DASE, DCPE and DEB visit their rooms at T12 Level 1, and DEEE visits the Biomedical Lab (T12A607).",
        "Questions about any course? Ask us anytime."
       ]
      }
@@ -2256,7 +2256,7 @@ window.TOUR_SCRIPTS = {
    },
    {
     "seq": "3",
-    "time": "5 min",
+    "time": "10 min",
     "venue": "DCPE Discovery @ T12101B",
     "blocks": [
      {
@@ -2325,8 +2325,8 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> <mark>[booth no. / project title TBC]</mark>",
-       "<strong>Booth 2:</strong> <mark>[booth no. / project title TBC]</mark>"
+       "<strong>Booth 1:</strong> DI12E – Pre-Submission Citation Verification for Singapore Legal Documents",
+       "<strong>Booth 2:</strong> DI13E – Embodied AI: Industrial Robots with VLA Intelligence"
       ]
      },
      {
@@ -2403,7 +2403,7 @@ window.TOUR_SCRIPTS = {
   "quickNotes": [
    "<strong>Your group:</strong> DEB group → DEB Discovery (T12101C) → SP I&I (your 2 booths) → LT12A (ACERs).",
    "ACERs hand the students over to you at <strong>LT12A</strong>. Do a headcount.",
-   "Split the 40 students into <strong>4 groups of 10</strong>, one per room: <strong>DASE</strong> T12101A, <strong>DCPE</strong> T12101B, <strong>DEB</strong> T12101C, <strong>DEEE</strong> T12101D. Each guide stays with their group to I&I and back to LT12A.",
+   "Split the 40 students into <strong>4 groups of 10</strong>, one per room: <strong>DASE</strong> T12101A, <strong>DCPE</strong> T12101B, <strong>DEB</strong> T12101C, <strong>DEEE</strong> T12A607 (Biomedical Lab). Each guide stays with their group to I&I and back to LT12A.",
    "ACERs follow the group throughout the tour.",
    "After all activities, do a headcount and hand the students back to the ACERs at <strong>LT12A</strong>.",
    "At SP I&I, take your group to the <strong>DEB group's 2 booths</strong> (see I&I row), about 5 min each.",
@@ -2431,7 +2431,7 @@ window.TOUR_SCRIPTS = {
    },
    {
     "seq": "1",
-    "time": "5–10 min, incl. video",
+    "time": "5 min, incl. video",
     "venue": "EEE Sec Sch Briefing @ LT12A",
     "blocks": [
      {
@@ -2448,7 +2448,7 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "Next: EEE Discovery at T12 Level 1. We split into 4 groups of 10, and each group visits one room (DASE, DCPE, DEB or DEEE).",
+       "Next: EEE Discovery. We split into 4 groups of 10: DASE, DCPE and DEB visit their rooms at T12 Level 1, and DEEE visits the Biomedical Lab (T12A607).",
        "Questions about any course? Ask us anytime."
       ]
      }
@@ -2479,7 +2479,7 @@ window.TOUR_SCRIPTS = {
    },
    {
     "seq": "3",
-    "time": "5 min",
+    "time": "10 min",
     "venue": "DEB Discovery @ T12101C",
     "blocks": [
      {
@@ -2548,8 +2548,8 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> <mark>[booth no. / project title TBC]</mark>",
-       "<strong>Booth 2:</strong> <mark>[booth no. / project title TBC]</mark>"
+       "<strong>Booth 1:</strong> DI15E – Integrated Smart Power Digital Twin Platform",
+       "<strong>Booth 2:</strong> DI09E – Guided 360 Bridging Virtual Practice to Real-World Independence"
       ]
      },
      {
@@ -2615,7 +2615,7 @@ window.TOUR_SCRIPTS = {
   ]
  },
  "Sec - Tour S1 - EEE Discovery - DEEE Group": {
-  "title": "Tour S1: EEE Discovery (DEEE • DCPE • DEB • DASE) – LT12A → T12 Level 1 → SP I&I – DEEE Group",
+  "title": "Tour S1: EEE Discovery (DEEE • DCPE • DEB • DASE) – LT12A → T12A607 Biomedical Lab → SP I&I – DEEE Group",
   "meta": {
    "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
    "Tour Size": "40 (4 groups of 10; 1 group per Discovery room and for I&I)",
@@ -2624,9 +2624,9 @@ window.TOUR_SCRIPTS = {
    "Handover": "LT12A"
   },
   "quickNotes": [
-   "<strong>Your group:</strong> DEEE group → DEEE Discovery (T12101D) → SP I&I (your 2 booths) → LT12A (ACERs).",
+   "<strong>Your group:</strong> DEEE group → DEEE Discovery (T12A607 Biomedical Lab) → SP I&I (your 2 booths) → LT12A (ACERs).",
    "ACERs hand the students over to you at <strong>LT12A</strong>. Do a headcount.",
-   "Split the 40 students into <strong>4 groups of 10</strong>, one per room: <strong>DASE</strong> T12101A, <strong>DCPE</strong> T12101B, <strong>DEB</strong> T12101C, <strong>DEEE</strong> T12101D. Each guide stays with their group to I&I and back to LT12A.",
+   "Split the 40 students into <strong>4 groups of 10</strong>, one per room: <strong>DASE</strong> T12101A, <strong>DCPE</strong> T12101B, <strong>DEB</strong> T12101C, <strong>DEEE</strong> T12A607 (Biomedical Lab). Each guide stays with their group to I&I and back to LT12A.",
    "ACERs follow the group throughout the tour.",
    "After all activities, do a headcount and hand the students back to the ACERs at <strong>LT12A</strong>.",
    "At SP I&I, take your group to the <strong>DEEE group's 2 booths</strong> (see I&I row), about 5 min each.",
@@ -2654,7 +2654,7 @@ window.TOUR_SCRIPTS = {
    },
    {
     "seq": "1",
-    "time": "5–10 min, incl. video",
+    "time": "5 min, incl. video",
     "venue": "EEE Sec Sch Briefing @ LT12A",
     "blocks": [
      {
@@ -2671,7 +2671,7 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "Next: EEE Discovery at T12 Level 1. We split into 4 groups of 10, and each group visits one room (DASE, DCPE, DEB or DEEE).",
+       "Next: EEE Discovery. We split into 4 groups of 10: DASE, DCPE and DEB visit their rooms at T12 Level 1, and DEEE visits the Biomedical Lab (T12A607).",
        "Questions about any course? Ask us anytime."
       ]
      }
@@ -2680,7 +2680,7 @@ window.TOUR_SCRIPTS = {
    {
     "seq": "2",
     "time": "2 min",
-    "venue": "LT12A → T12 Level 1 (4 groups, 1 room each)",
+    "venue": "LT12A → T12A607 (DEEE group to Biomedical Lab)",
     "blocks": [
      {
       "cat": "action",
@@ -2696,14 +2696,14 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Share a lab or project you have done at T12.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Share a lab or project you have done in DEEE, or what a typical lab lesson is like.</em>"
      }
     ]
    },
    {
     "seq": "3",
-    "time": "5 min",
-    "venue": "DEEE Discovery @ T12101D Check: CHINT switchboard / EV charger were in T12101C last year",
+    "time": "10 min",
+    "venue": "DEEE Discovery @ T12A607 Biomedical Lab",
     "blocks": [
      {
       "cat": "heading",
@@ -2712,11 +2712,11 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "DEEE covers electrical power, electronics, robotics and sustainable energy.",
-       "<strong>Robotics Intelligence</strong> specialisation: students build robots for competitions such as RoboCup@Work, plus autonomous delivery robots and robot dogs.",
-       "<strong>Power:</strong> students train on a real low-voltage switchboard from industry partner CHINT, the type used in buildings to distribute power and trip on faults.",
-       "<strong>Sustainable Energy</strong> specialisation supports the Singapore Green Plan, e.g. EV charging and fault detection.",
-       "Like building things that run on electricity? DEEE is for you.",
+       "DEEE covers electrical power, electronics, robotics and biomedical engineering.",
+       "<strong>Biomedical specialisation:</strong> learn the electronics behind healthcare equipment, such as patient monitors and medical devices.",
+       "<strong>Biomedical Lab:</strong> set up like a hospital ward, with a patient simulator and monitors that track vital signs such as heart rate and blood pressure.",
+       "<strong>Hands-on:</strong> students learn to test and troubleshoot medical equipment used in hospitals and healthcare.",
+       "Interested in technology that helps keep people healthy? DEEE is for you.",
        "<mark>Station activity TBC</mark>"
       ]
      },
@@ -2771,8 +2771,8 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> <mark>[booth no. / project title TBC]</mark>",
-       "<strong>Booth 2:</strong> <mark>[booth no. / project title TBC]</mark>"
+       "<strong>Booth 1:</strong> DI16E – Autonomous Robotics Manufacturing System for Product Assembly and Material Transport",
+       "<strong>Booth 2:</strong> DI12E – Pre-Submission Citation Verification for Singapore Legal Documents"
       ]
      },
      {
@@ -2995,8 +2995,8 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> <mark>[booth no. / project title TBC]</mark>",
-       "<strong>Booth 2:</strong> <mark>[booth no. / project title TBC]</mark>"
+       "<strong>Booth 1:</strong> SI21M – CircularAM: Recycling of 3D-printed plastic",
+       "<strong>Booth 2:</strong> DI22M – BIM MEP Project: Integration of 3D Scanning and Revit Models"
       ]
      },
      {
@@ -3219,8 +3219,8 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> <mark>[booth no. / project title TBC]</mark>",
-       "<strong>Booth 2:</strong> <mark>[booth no. / project title TBC]</mark>"
+       "<strong>Booth 1:</strong> SI18M – Project Skyscrub",
+       "<strong>Booth 2:</strong> DI20M – AI-Enabled Vision Inspection System for Precision Components"
       ]
      },
      {
@@ -3463,8 +3463,8 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> <mark>[booth no. / project title TBC]</mark>",
-       "<strong>Booth 2:</strong> <mark>[booth no. / project title TBC]</mark>"
+       "<strong>Booth 1:</strong> DI23M – AI-driven Robotic Arm",
+       "<strong>Booth 2:</strong> DI16E – Autonomous Robotics Manufacturing System for Product Assembly and Material Transport"
       ]
      },
      {
@@ -3714,8 +3714,8 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> <mark>[booth no. / project title TBC]</mark>",
-       "<strong>Booth 2:</strong> <mark>[booth no. / project title TBC]</mark>"
+       "<strong>Booth 1:</strong> SI18M – Project Skyscrub",
+       "<strong>Booth 2:</strong> SI11E – Aircraft Documentation Platform using Generative AI"
       ]
      },
      {

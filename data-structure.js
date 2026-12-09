@@ -57,7 +57,7 @@ window.TOUR_STRUCTURE = {
           { id: 'dase', name: 'DASE group', stop: 'DASE Discovery · T12101A', key: 'Sec - Tour S1 - EEE Discovery - DASE Group' },
           { id: 'dcpe', name: 'DCPE group', stop: 'DCPE Discovery · T12101B', key: 'Sec - Tour S1 - EEE Discovery - DCPE Group' },
           { id: 'deb', name: 'DEB group', stop: 'DEB Discovery · T12101C', key: 'Sec - Tour S1 - EEE Discovery - DEB Group' },
-          { id: 'deee', name: 'DEEE group', stop: 'DEEE Discovery · T12101D', key: 'Sec - Tour S1 - EEE Discovery - DEEE Group' },
+          { id: 'deee', name: 'DEEE group', stop: 'DEEE Discovery · T12A607 (Biomedical Lab)', key: 'Sec - Tour S1 - EEE Discovery - DEEE Group' },
         ],
       },
       {
