@@ -37,6 +37,23 @@ If the tour **structure** changes (new/renamed Discovery groups or
 sub-groups, different routes through them), edit `data-structure.js`
 directly — it's plain, readable JS objects.
 
+## In-browser edit mode
+
+Click **✎ Edit** in the header (password `ENGG$888` — a casual click-guard,
+not real auth, same as this password being visible in `app.js`) to make
+most on-page text directly retypable: facts, Ambassador Quick Notes, every
+step's venue/time/action/walk-&-talk/bullet text, FAQ headings/items, and
+each sub-group's "stop" label on the group-picker page. Click any
+dashed-outline text, retype it, then click elsewhere to save.
+
+Edits auto-save to that browser's `localStorage` only — they don't reach
+other visitors or the deployed site. A floating panel while editing shows
+live, paste-ready text for every change made so far; copy it into
+`data-structure.js` (for a "stop" change) or `data-scripts.js` (for
+anything else, replacing that key's whole JSON block) and push, to make an
+edit the new default for everyone. "Reset all edits (this browser)" clears
+every saved override in that browser and reloads.
+
 ## Booth assignments
 
 As of the 2026-12-09 script update, every sub-group's 2 SP I&I booths are

@@ -442,3 +442,73 @@ mark {
   .step-head { flex-direction: column; align-items: flex-start; }
   .step-time { margin-left: 0; }
 }
+
+/* Edit mode */
+.edit-toggle { cursor: pointer; }
+body.is-editing .edit-toggle { background: var(--accent); border-color: var(--accent); color: var(--accent-contrast); }
+
+[contenteditable="true"].editable {
+  outline: 1px dashed var(--tint-2-border);
+  outline-offset: 2px;
+  border-radius: 4px;
+  cursor: text;
+}
+[contenteditable="true"].editable:hover { outline-color: var(--accent); }
+[contenteditable="true"].editable:focus { outline: 2px solid var(--accent); background: var(--tint-2-bg); }
+
+.edit-panel {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  width: 340px;
+  max-height: 70vh;
+  overflow-y: auto;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: 0 8px 24px rgba(20, 30, 50, 0.18);
+  padding: 1rem;
+  z-index: 1000;
+  font-size: 0.8rem;
+}
+
+.edit-panel-head { display: flex; align-items: center; justify-content: space-between; }
+.edit-panel-head h3 { margin: 0; font-size: 1rem; }
+.edit-panel-close {
+  border: none;
+  background: var(--surface-2);
+  border-radius: var(--radius-pill);
+  width: 26px;
+  height: 26px;
+  cursor: pointer;
+  color: var(--text-muted);
+}
+.edit-panel-hint { color: var(--text-muted); margin: 0.5rem 0; }
+
+.edit-panel-entry { margin-bottom: 0.9rem; }
+.edit-panel-entry h4 { margin: 0 0 0.3rem; font-size: 0.82rem; color: var(--tint-2-ink); }
+.edit-panel-entry pre {
+  white-space: pre-wrap;
+  word-break: break-word;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 0.5rem;
+  margin: 0;
+  max-height: 160px;
+  overflow-y: auto;
+}
+.edit-panel-empty { color: var(--text-muted); font-style: italic; }
+
+.edit-panel-reset {
+  width: 100%;
+  margin-top: 0.5rem;
+  padding: 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+  color: var(--text-muted);
+  cursor: pointer;
+  font-size: 0.78rem;
+}
+.edit-panel-reset:hover { color: var(--accent); border-color: var(--accent); }

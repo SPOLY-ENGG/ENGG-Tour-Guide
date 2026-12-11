@@ -13,6 +13,7 @@
     <div class="header-actions">
       <a class="pill-link" href="#/public">👥 Public</a>
       <a class="pill-link" href="#/sec">🏫 Sec School</a>
+      <button type="button" id="editToggleBtn" class="pill-link edit-toggle">✎ Edit</button>
     </div>
   </header>
 
@@ -21,6 +22,16 @@
   <footer class="site-footer">
     <p>SPOH 2027 Engineering Tours — for student ambassadors. Built with vanilla HTML, CSS &amp; JavaScript, no build step.</p>
   </footer>
+
+  <div id="editPanel" class="edit-panel" hidden>
+    <div class="edit-panel-head">
+      <h3>✎ Edit mode</h3>
+      <button type="button" id="editPanelCloseBtn" class="edit-panel-close" aria-label="Exit edit mode">✕</button>
+    </div>
+    <p class="edit-panel-hint">Click any highlighted text to retype it. Changes auto-save in this browser only — copy the text below back into the source files to make them the default for everyone.</p>
+    <div id="editPanelBody"></div>
+    <button type="button" id="editResetBtn" class="edit-panel-reset">Reset all edits (this browser)</button>
+  </div>
 
   <script src="data-structure.js"></script>
   <script src="data-scripts.js"></script>

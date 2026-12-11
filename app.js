@@ -3,9 +3,70 @@
   var STRUCTURE = window.TOUR_STRUCTURE;
   var SCRIPTS = window.TOUR_SCRIPTS;
 
+  var EDIT_PASSWORD = 'ENGG$888';
+  var STRUCT_STORAGE_KEY = 'etg.edits.structure.v1';
+  var SCRIPT_STORAGE_KEY = 'etg.edits.scripts.v1';
+  var editUnlocked = false;
+
+  var editToggleBtn = document.getElementById('editToggleBtn');
+  var editPanel = document.getElementById('editPanel');
+  var editPanelBody = document.getElementById('editPanelBody');
+  var editPanelCloseBtn = document.getElementById('editPanelCloseBtn');
+  var editResetBtn = document.getElementById('editResetBtn');
+
+  function loadJSON(key, fallback) {
+    try {
+      var raw = localStorage.getItem(key);
+      return raw ? JSON.parse(raw) : fallback;
+    } catch (e) {
+      return fallback;
+    }
+  }
+  function saveJSON(key, obj) {
+    try { localStorage.setItem(key, JSON.stringify(obj)); } catch (e) { /* ignore */ }
+  }
+
+  var structOverrides = loadJSON(STRUCT_STORAGE_KEY, {});
+  var scriptOverrides = loadJSON(SCRIPT_STORAGE_KEY, {});
+
+  // Apply any saved edits over the shipped defaults before the first render.
+  Object.keys(structOverrides).forEach(function (k) {
+    var parts = k.split('/');
+    var t = STRUCTURE[parts[0]];
+    if (!t) return;
+    var g = t.groups.filter(function (x) { return x.id === parts[1]; })[0];
+    if (!g) return;
+    var sg = g.subgroups.filter(function (x) { return x.id === parts[2]; })[0];
+    if (!sg) return;
+    sg.stop = structOverrides[k];
+  });
+  Object.keys(scriptOverrides).forEach(function (k) {
+    if (SCRIPTS[k]) SCRIPTS[k] = scriptOverrides[k];
+  });
+
+  function saveStructureOverride(typeId, groupId, subId, stop) {
+    structOverrides[typeId + '/' + groupId + '/' + subId] = stop;
+    saveJSON(STRUCT_STORAGE_KEY, structOverrides);
+  }
+  function saveScriptOverride(key, script) {
+    scriptOverrides[key] = script;
+    saveJSON(SCRIPT_STORAGE_KEY, scriptOverrides);
+  }
+
   function esc(s) {
     return String(s == null ? '' : s)
       .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  }
+
+  // Builds the contenteditable + data-ep-* attributes for an editable field.
+  // Returns '' when not in edit mode, so normal visitors see no difference.
+  function edAttr(attrs) {
+    if (!editUnlocked) return '';
+    var out = ' contenteditable="true" class="editable"';
+    Object.keys(attrs).forEach(function (k) {
+      out += ' data-' + k + '="' + esc(String(attrs[k])) + '"';
+    });
+    return out;
   }
 
   function crumbs(parts) {
@@ -75,40 +136,45 @@
     g.subgroups.forEach(function (sg) {
       html += '<a class="pick-card tint-' + g.tint + '" href="#/' + typeId + '/' + groupId + '/' + sg.id + '">';
       html += '<h3>' + esc(sg.name) + '</h3>';
-      html += '<p class="stop">' + esc(sg.stop) + '</p>';
+      html += '<p class="stop"' + edAttr({ ep: 'stop', 'ep-type': typeId, 'ep-group': groupId, 'ep-sub': sg.id }) + '>' + esc(sg.stop) + '</p>';
       html += '</a>';
     });
     html += '</div>';
     appEl.innerHTML = html;
   }
 
-  function factsStrip(meta) {
+  function factsStrip(meta, scriptKey) {
     var order = ['Dates', 'Tour Size', 'Frequency', 'Duration', 'Route', 'Handover'];
     var html = '<div class="facts-strip">';
     order.forEach(function (key) {
       if (meta[key]) {
-        html += '<div class="fact"><strong>' + esc(key) + '</strong>' + esc(meta[key]) + '</div>';
+        html += '<div class="fact"><strong>' + esc(key) + '</strong><span' +
+          edAttr({ ep: 'fact', 'ep-key': key, 'ep-script': scriptKey }) + '>' + esc(meta[key]) + '</span></div>';
       }
     });
     html += '</div>';
     return html;
   }
 
-  function renderStep(step, i) {
+  function renderStep(step, i, scriptKey) {
     var html = '<div class="step">';
     html += '<div class="step-head">';
     html += '<span class="step-num">' + (i + 1) + '</span>';
-    html += '<span class="step-venue">' + esc(step.venue) + '</span>';
-    if (step.time) html += '<span class="step-time">' + esc(step.time) + '</span>';
+    html += '<span class="step-venue"' + edAttr({ ep: 'step-venue', 'ep-step': i, 'ep-script': scriptKey }) + '>' + esc(step.venue) + '</span>';
+    if (step.time || editUnlocked) {
+      html += '<span class="step-time"' + edAttr({ ep: 'step-time', 'ep-step': i, 'ep-script': scriptKey }) + '>' + esc(step.time || '') + '</span>';
+    }
     html += '</div>';
     html += '<div class="step-body">';
-    (step.blocks || []).forEach(function (b) {
+    (step.blocks || []).forEach(function (b, bi) {
       if (b.cat === 'bullets') {
         html += '<div class="block block-bullets"><ul>';
-        (b.items || []).forEach(function (it) { html += '<li>' + it + '</li>'; });
+        (b.items || []).forEach(function (it, ii) {
+          html += '<li' + edAttr({ ep: 'bullet', 'ep-step': i, 'ep-block': bi, 'ep-item': ii, 'ep-script': scriptKey }) + '>' + it + '</li>';
+        });
         html += '</ul></div>';
       } else {
-        html += '<div class="block block-' + b.cat + '">' + b.html + '</div>';
+        html += '<div class="block block-' + b.cat + '"' + edAttr({ ep: 'block', 'ep-step': i, 'ep-block': bi, 'ep-script': scriptKey }) + '>' + b.html + '</div>';
       }
     });
     html += '</div></div>';
@@ -136,26 +202,31 @@
     ]);
     html += '<div class="script-header">';
     html += '<h1>' + esc(script.title) + '</h1>';
-    html += factsStrip(script.meta);
+    html += factsStrip(script.meta, sg.key);
     html += '</div>';
 
     if (script.quickNotes && script.quickNotes.length) {
       html += '<div class="quick-notes"><h2>Ambassador Quick Notes</h2><ul>';
-      script.quickNotes.forEach(function (qn) { html += '<li>' + qn + '</li>'; });
+      script.quickNotes.forEach(function (qn, qi) {
+        html += '<li' + edAttr({ ep: 'quicknote', 'ep-idx': qi, 'ep-script': sg.key }) + '>' + qn + '</li>';
+      });
       html += '</ul></div>';
     }
 
     (script.steps || []).forEach(function (step, i) {
-      html += renderStep(step, i);
+      html += renderStep(step, i, sg.key);
     });
 
     if (script.faq && script.faq.length) {
       html += '<div class="faq"><h2>Additional Info for Ambassadors <span style="font-weight:400;color:var(--text-muted);font-size:0.85rem;">(for answering questions)</span></h2>';
-      script.faq.forEach(function (f, idx) {
-        html += '<div class="faq-section' + (idx === 0 ? ' is-open' : '') + '">';
-        html += '<button type="button" class="faq-toggle" data-faq-toggle>' + esc(f.heading) + '<span class="chev">›</span></button>';
+      script.faq.forEach(function (f, fi) {
+        html += '<div class="faq-section' + (fi === 0 ? ' is-open' : '') + '">';
+        html += '<button type="button" class="faq-toggle" data-faq-toggle><span' +
+          edAttr({ ep: 'faq-heading', 'ep-faq': fi, 'ep-script': sg.key }) + '>' + esc(f.heading) + '</span><span class="chev">›</span></button>';
         html += '<div class="faq-content"><ul>';
-        f.items.forEach(function (it) { html += '<li>' + it + '</li>'; });
+        f.items.forEach(function (it, ii) {
+          html += '<li' + edAttr({ ep: 'faq-item', 'ep-faq': fi, 'ep-item': ii, 'ep-script': sg.key }) + '>' + it + '</li>';
+        });
         html += '</ul></div></div>';
       });
       html += '</div>';
@@ -164,7 +235,8 @@
     appEl.innerHTML = html;
 
     appEl.querySelectorAll('[data-faq-toggle]').forEach(function (btn) {
-      btn.addEventListener('click', function () {
+      btn.addEventListener('click', function (e) {
+        if (editUnlocked && e.target.closest('[contenteditable="true"]')) return;
         btn.closest('.faq-section').classList.toggle('is-open');
       });
     });
@@ -190,6 +262,123 @@
     }
     window.scrollTo(0, 0);
   }
+
+  // --- Edit mode: save handling + the copy-changes panel ---
+
+  function handleEditSave(el) {
+    var kind = el.getAttribute('data-ep');
+    if (!kind) return;
+    var scriptKey = el.getAttribute('data-ep-script');
+    var script = scriptKey ? SCRIPTS[scriptKey] : null;
+
+    if (kind === 'stop') {
+      var typeId = el.getAttribute('data-ep-type');
+      var groupId = el.getAttribute('data-ep-group');
+      var subId = el.getAttribute('data-ep-sub');
+      var text = el.textContent.trim();
+      var t = STRUCTURE[typeId];
+      var g = t && t.groups.filter(function (x) { return x.id === groupId; })[0];
+      var sg = g && g.subgroups.filter(function (x) { return x.id === subId; })[0];
+      if (sg) sg.stop = text;
+      saveStructureOverride(typeId, groupId, subId, text);
+    } else if (!script) {
+      return;
+    } else if (kind === 'fact') {
+      script.meta[el.getAttribute('data-ep-key')] = el.textContent.trim();
+      saveScriptOverride(scriptKey, script);
+    } else if (kind === 'quicknote') {
+      script.quickNotes[+el.getAttribute('data-ep-idx')] = el.innerHTML;
+      saveScriptOverride(scriptKey, script);
+    } else if (kind === 'step-venue') {
+      script.steps[+el.getAttribute('data-ep-step')].venue = el.textContent.trim();
+      saveScriptOverride(scriptKey, script);
+    } else if (kind === 'step-time') {
+      script.steps[+el.getAttribute('data-ep-step')].time = el.textContent.trim();
+      saveScriptOverride(scriptKey, script);
+    } else if (kind === 'block') {
+      script.steps[+el.getAttribute('data-ep-step')].blocks[+el.getAttribute('data-ep-block')].html = el.innerHTML;
+      saveScriptOverride(scriptKey, script);
+    } else if (kind === 'bullet') {
+      script.steps[+el.getAttribute('data-ep-step')].blocks[+el.getAttribute('data-ep-block')].items[+el.getAttribute('data-ep-item')] = el.innerHTML;
+      saveScriptOverride(scriptKey, script);
+    } else if (kind === 'faq-heading') {
+      script.faq[+el.getAttribute('data-ep-faq')].heading = el.textContent.trim();
+      saveScriptOverride(scriptKey, script);
+    } else if (kind === 'faq-item') {
+      script.faq[+el.getAttribute('data-ep-faq')].items[+el.getAttribute('data-ep-item')] = el.innerHTML;
+      saveScriptOverride(scriptKey, script);
+    } else {
+      return;
+    }
+    refreshEditPanel();
+  }
+
+  function refreshEditPanel() {
+    var parts = [];
+    var structKeys = Object.keys(structOverrides);
+    if (structKeys.length) {
+      var body = structKeys.map(function (k) {
+        return esc(k) + ' → "' + esc(structOverrides[k]) + '"';
+      }).join('\n');
+      parts.push('<div class="edit-panel-entry"><h4>Venue / stop changes (' + structKeys.length + ')</h4><pre>' + body + '</pre></div>');
+    }
+    var scriptKeys = Object.keys(scriptOverrides);
+    scriptKeys.forEach(function (k) {
+      var json = esc(JSON.stringify(scriptOverrides[k], null, 1));
+      parts.push('<div class="edit-panel-entry"><h4>' + esc(k) + '</h4><pre>"' + esc(k) + '": ' + json + '</pre></div>');
+    });
+    if (!parts.length) {
+      parts.push('<p class="edit-panel-empty">No edits yet — click any dashed-outline text on the page to retype it.</p>');
+    }
+    editPanelBody.innerHTML = parts.join('');
+  }
+
+  function setEditing(on) {
+    editUnlocked = on;
+    document.body.classList.toggle('is-editing', on);
+    editPanel.hidden = !on;
+    editToggleBtn.textContent = on ? '✕ Exit edit' : '✎ Edit';
+    if (on) refreshEditPanel();
+    route();
+  }
+
+  editToggleBtn.addEventListener('click', function () {
+    if (editUnlocked) { setEditing(false); return; }
+    var pw = window.prompt('Enter edit password:');
+    if (pw === null) return;
+    if (pw === EDIT_PASSWORD) {
+      setEditing(true);
+    } else {
+      window.alert('Incorrect password.');
+    }
+  });
+  editPanelCloseBtn.addEventListener('click', function () { setEditing(false); });
+  editResetBtn.addEventListener('click', function () {
+    if (!window.confirm('Reset all edits made in this browser? This cannot be undone.')) return;
+    try {
+      localStorage.removeItem(STRUCT_STORAGE_KEY);
+      localStorage.removeItem(SCRIPT_STORAGE_KEY);
+    } catch (e) { /* ignore */ }
+    window.location.reload();
+  });
+
+  // Editable fields can sit inside an <a> card (e.g. a sub-group's "stop"
+  // label) — block the card's own navigation when the click lands on the
+  // editable text itself, so it can be focused/typed into instead.
+  appEl.addEventListener('click', function (e) {
+    if (!editUnlocked) return;
+    if (e.target.closest('[contenteditable="true"]')) {
+      e.preventDefault();
+    }
+  });
+
+  appEl.addEventListener('focusout', function (e) {
+    if (!editUnlocked) return;
+    var el = e.target;
+    if (el && el.getAttribute && el.getAttribute('data-ep')) {
+      handleEditSave(el);
+    }
+  });
 
   window.addEventListener('hashchange', route);
   window.addEventListener('DOMContentLoaded', route);
