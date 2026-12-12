@@ -52,7 +52,7 @@ window.TOUR_STRUCTURE = {
         id: 's1-eee',
         name: 'Tour S1 · EEE Discovery',
         tint: 1,
-        summary: '40 students · 4 groups of 10 · Handover at LT12A',
+        summary: '40 students · 4 groups of 10 · LT12A → T11SQ',
         subgroups: [
           { id: 'dase', name: 'DASE group', stop: 'DASE Discovery · T12101A', key: 'Sec - Tour S1 - EEE Discovery - DASE Group' },
           { id: 'dcpe', name: 'DCPE group', stop: 'DCPE Discovery · T12101B', key: 'Sec - Tour S1 - EEE Discovery - DCPE Group' },
@@ -64,7 +64,7 @@ window.TOUR_STRUCTURE = {
         id: 's2-mae',
         name: 'Tour S2 · MAE Discovery',
         tint: 2,
-        summary: '20 students · 2 groups of 10 · Handover at W13, AMC',
+        summary: '20 students · 2 groups of 10 · W13, AMC → T11SQ',
         subgroups: [
           { id: 'dmro', name: 'DMRO group', stop: 'DMRO Activity Showcase · AMC', key: 'Sec - Tour S2 - MAE Discovery - DMRO Group' },
           { id: 'dme', name: 'DME group', stop: 'DME Activity Showcase · AMC', key: 'Sec - Tour S2 - MAE Discovery - DME Group' },
@@ -74,7 +74,7 @@ window.TOUR_STRUCTURE = {
         id: 's3-dare',
         name: 'Tour S3 · DARE Discovery',
         tint: 3,
-        summary: '20 students, L2 only · 2 groups of 10, swap · Handover at T18A210',
+        summary: '20 students, L2 only · 2 groups of 10, swap · T18A210 → T11SQ',
         subgroups: [
           { id: 'hangar-first', name: 'Hangar-first group', stop: 'L2 Hangar → drone course', key: 'Sec - Tour S3 - DARE Discovery - Hangar-first Group' },
           { id: 'drone-first', name: 'Drone-first group', stop: 'Drone course → L2 Hangar', key: 'Sec - Tour S3 - DARE Discovery - Drone-first Group' },

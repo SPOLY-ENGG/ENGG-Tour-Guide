@@ -1952,14 +1952,14 @@ window.TOUR_SCRIPTS = {
    "Tour Size": "40 (4 groups of 10; 1 group per Discovery room and for I&I)",
    "Frequency": "Every 30 min (round robin)",
    "Duration": "30 min: Briefing + Discovery (15 min), SP I&I (15 min)",
-   "Handover": "LT12A"
+   "Handover": "T11SQ"
   },
   "quickNotes": [
-   "<strong>Your group:</strong> DASE group → DASE Discovery (T12101A) → SP I&I (your 2 booths) → LT12A (ACERs).",
+   "<strong>Your group:</strong> DASE group → DASE Discovery (T12101A) → SP I&I (your 2 booths) → T11SQ (ACERs).",
    "ACERs hand the students over to you at <strong>LT12A</strong>. Do a headcount.",
-   "Split the 40 students into <strong>4 groups of 10</strong>, one per room: <strong>DASE</strong> T12101A, <strong>DCPE</strong> T12101B, <strong>DEB</strong> T12101C, <strong>DEEE</strong> T12A607 (Biomedical Lab). Each guide stays with their group to I&I and back to LT12A.",
+   "Split the 40 students into <strong>4 groups of 10</strong>, one per room: <strong>DASE</strong> T12101A, <strong>DCPE</strong> T12101B, <strong>DEB</strong> T12101C, <strong>DEEE</strong> T12A607 (Biomedical Lab). Each guide stays with their group to I&I.",
    "ACERs follow the group throughout the tour.",
-   "After all activities, do a headcount and hand the students back to the ACERs at <strong>LT12A</strong>.",
+   "After all activities, do a headcount and hand the students back to the ACERs at <strong>T11SQ</strong>.",
    "At SP I&I, take your group to the <strong>DASE group's 2 booths</strong> (see I&I row), about 5 min each.",
    "Return to the holding area when done."
   ],
@@ -2114,13 +2114,9 @@ window.TOUR_SCRIPTS = {
    },
    {
     "seq": "6",
-    "time": "walk + 1 min",
-    "venue": "SP I&I → LT12A Handover to ACERs",
+    "time": "1 min",
+    "venue": "SP I&I @ T11SQ — Handover to ACERs",
     "blocks": [
-     {
-      "cat": "action",
-      "html": "<em><strong>Action:</strong> Walk the students back to LT12A.</em>"
-     },
      {
       "cat": "walktalk",
       "html": "<em><strong>Walk & Talk:</strong> Share about student life: your CCA, friends, or a favourite spot on campus.</em>"
@@ -2175,14 +2171,14 @@ window.TOUR_SCRIPTS = {
    "Tour Size": "40 (4 groups of 10; 1 group per Discovery room and for I&I)",
    "Frequency": "Every 30 min (round robin)",
    "Duration": "30 min: Briefing + Discovery (15 min), SP I&I (15 min)",
-   "Handover": "LT12A"
+   "Handover": "T11SQ"
   },
   "quickNotes": [
-   "<strong>Your group:</strong> DCPE group → DCPE Discovery (T12101B) → SP I&I (your 2 booths) → LT12A (ACERs).",
+   "<strong>Your group:</strong> DCPE group → DCPE Discovery (T12101B) → SP I&I (your 2 booths) → T11SQ (ACERs).",
    "ACERs hand the students over to you at <strong>LT12A</strong>. Do a headcount.",
-   "Split the 40 students into <strong>4 groups of 10</strong>, one per room: <strong>DASE</strong> T12101A, <strong>DCPE</strong> T12101B, <strong>DEB</strong> T12101C, <strong>DEEE</strong> T12A607 (Biomedical Lab). Each guide stays with their group to I&I and back to LT12A.",
+   "Split the 40 students into <strong>4 groups of 10</strong>, one per room: <strong>DASE</strong> T12101A, <strong>DCPE</strong> T12101B, <strong>DEB</strong> T12101C, <strong>DEEE</strong> T12A607 (Biomedical Lab). Each guide stays with their group to I&I.",
    "ACERs follow the group throughout the tour.",
-   "After all activities, do a headcount and hand the students back to the ACERs at <strong>LT12A</strong>.",
+   "After all activities, do a headcount and hand the students back to the ACERs at <strong>T11SQ</strong>.",
    "At SP I&I, take your group to the <strong>DCPE group's 2 booths</strong> (see I&I row), about 5 min each.",
    "Return to the holding area when done."
   ],
@@ -2337,13 +2333,9 @@ window.TOUR_SCRIPTS = {
    },
    {
     "seq": "6",
-    "time": "walk + 1 min",
-    "venue": "SP I&I → LT12A Handover to ACERs",
+    "time": "1 min",
+    "venue": "SP I&I @ T11SQ — Handover to ACERs",
     "blocks": [
-     {
-      "cat": "action",
-      "html": "<em><strong>Action:</strong> Walk the students back to LT12A.</em>"
-     },
      {
       "cat": "walktalk",
       "html": "<em><strong>Walk & Talk:</strong> Share about student life: your CCA, friends, or a favourite spot on campus.</em>"
@@ -2398,14 +2390,14 @@ window.TOUR_SCRIPTS = {
    "Tour Size": "40 (4 groups of 10; 1 group per Discovery room and for I&I)",
    "Frequency": "Every 30 min (round robin)",
    "Duration": "30 min: Briefing + Discovery (15 min), SP I&I (15 min)",
-   "Handover": "LT12A"
+   "Handover": "T11SQ"
   },
   "quickNotes": [
-   "<strong>Your group:</strong> DEB group → DEB Discovery (T12101C) → SP I&I (your 2 booths) → LT12A (ACERs).",
+   "<strong>Your group:</strong> DEB group → DEB Discovery (T12101C) → SP I&I (your 2 booths) → T11SQ (ACERs).",
    "ACERs hand the students over to you at <strong>LT12A</strong>. Do a headcount.",
-   "Split the 40 students into <strong>4 groups of 10</strong>, one per room: <strong>DASE</strong> T12101A, <strong>DCPE</strong> T12101B, <strong>DEB</strong> T12101C, <strong>DEEE</strong> T12A607 (Biomedical Lab). Each guide stays with their group to I&I and back to LT12A.",
+   "Split the 40 students into <strong>4 groups of 10</strong>, one per room: <strong>DASE</strong> T12101A, <strong>DCPE</strong> T12101B, <strong>DEB</strong> T12101C, <strong>DEEE</strong> T12A607 (Biomedical Lab). Each guide stays with their group to I&I.",
    "ACERs follow the group throughout the tour.",
-   "After all activities, do a headcount and hand the students back to the ACERs at <strong>LT12A</strong>.",
+   "After all activities, do a headcount and hand the students back to the ACERs at <strong>T11SQ</strong>.",
    "At SP I&I, take your group to the <strong>DEB group's 2 booths</strong> (see I&I row), about 5 min each.",
    "Return to the holding area when done."
   ],
@@ -2560,13 +2552,9 @@ window.TOUR_SCRIPTS = {
    },
    {
     "seq": "6",
-    "time": "walk + 1 min",
-    "venue": "SP I&I → LT12A Handover to ACERs",
+    "time": "1 min",
+    "venue": "SP I&I @ T11SQ — Handover to ACERs",
     "blocks": [
-     {
-      "cat": "action",
-      "html": "<em><strong>Action:</strong> Walk the students back to LT12A.</em>"
-     },
      {
       "cat": "walktalk",
       "html": "<em><strong>Walk & Talk:</strong> Share about student life: your CCA, friends, or a favourite spot on campus.</em>"
@@ -2621,14 +2609,14 @@ window.TOUR_SCRIPTS = {
    "Tour Size": "40 (4 groups of 10; 1 group per Discovery room and for I&I)",
    "Frequency": "Every 30 min (round robin)",
    "Duration": "30 min: Briefing + Discovery (15 min), SP I&I (15 min)",
-   "Handover": "LT12A"
+   "Handover": "T11SQ"
   },
   "quickNotes": [
-   "<strong>Your group:</strong> DEEE group → DEEE Discovery (T12A607 Biomedical Lab) → SP I&I (your 2 booths) → LT12A (ACERs).",
+   "<strong>Your group:</strong> DEEE group → DEEE Discovery (T12A607 Biomedical Lab) → SP I&I (your 2 booths) → T11SQ (ACERs).",
    "ACERs hand the students over to you at <strong>LT12A</strong>. Do a headcount.",
-   "Split the 40 students into <strong>4 groups of 10</strong>, one per room: <strong>DASE</strong> T12101A, <strong>DCPE</strong> T12101B, <strong>DEB</strong> T12101C, <strong>DEEE</strong> T12A607 (Biomedical Lab). Each guide stays with their group to I&I and back to LT12A.",
+   "Split the 40 students into <strong>4 groups of 10</strong>, one per room: <strong>DASE</strong> T12101A, <strong>DCPE</strong> T12101B, <strong>DEB</strong> T12101C, <strong>DEEE</strong> T12A607 (Biomedical Lab). Each guide stays with their group to I&I.",
    "ACERs follow the group throughout the tour.",
-   "After all activities, do a headcount and hand the students back to the ACERs at <strong>LT12A</strong>.",
+   "After all activities, do a headcount and hand the students back to the ACERs at <strong>T11SQ</strong>.",
    "At SP I&I, take your group to the <strong>DEEE group's 2 booths</strong> (see I&I row), about 5 min each.",
    "Return to the holding area when done."
   ],
@@ -2783,13 +2771,9 @@ window.TOUR_SCRIPTS = {
    },
    {
     "seq": "6",
-    "time": "walk + 1 min",
-    "venue": "SP I&I → LT12A Handover to ACERs",
+    "time": "1 min",
+    "venue": "SP I&I @ T11SQ — Handover to ACERs",
     "blocks": [
-     {
-      "cat": "action",
-      "html": "<em><strong>Action:</strong> Walk the students back to LT12A.</em>"
-     },
      {
       "cat": "walktalk",
       "html": "<em><strong>Walk & Talk:</strong> Share about student life: your CCA, friends, or a favourite spot on campus.</em>"
@@ -2844,15 +2828,15 @@ window.TOUR_SCRIPTS = {
    "Tour Size": "20 (split into 2 groups of 10: 1 group per showcase and for I&I)",
    "Frequency": "Every 30 min (round robin)",
    "Duration": "30 min: Briefing + Discovery (15 min), SP I&I (15 min)",
-   "Handover": "W13, AMC"
+   "Handover": "T11SQ"
   },
   "quickNotes": [
-   "<strong>Your group:</strong> DME group → DME Activity Showcase (AMC) → SP I&I (your 2 booths) → W13, AMC (ACERs).",
+   "<strong>Your group:</strong> DME group → DME Activity Showcase (AMC) → SP I&I (your 2 booths) → T11SQ (ACERs).",
    "ACERs hand the students over to you at <strong>W13, AMC</strong>. Do a headcount.",
    "Use the <strong>Briefing Room (Sec)</strong> at the AMC.",
-   "After the briefing, split into <strong>2 groups of 10</strong>: one to the <strong>DMRO Activity Showcase</strong>, the other to the <strong>DME Activity Showcase</strong>. Each guide stays with their group to I&I and back to W13, AMC.",
+   "After the briefing, split into <strong>2 groups of 10</strong>: one to the <strong>DMRO Activity Showcase</strong>, the other to the <strong>DME Activity Showcase</strong>. Each guide stays with their group to I&I.",
    "ACERs follow the group throughout the tour.",
-   "After all activities, do a headcount and hand the students back to the ACERs at <strong>W13, AMC</strong>.",
+   "After all activities, do a headcount and hand the students back to the ACERs at <strong>T11SQ</strong>.",
    "At SP I&I, take your group to the <strong>DME group's 2 booths</strong> (see I&I row), about 5 min each.",
    "Return to the holding area when done."
   ],
@@ -3007,13 +2991,9 @@ window.TOUR_SCRIPTS = {
    },
    {
     "seq": "6",
-    "time": "walk + 1 min",
-    "venue": "SP I&I → W13, AMC Handover to ACERs",
+    "time": "1 min",
+    "venue": "SP I&I @ T11SQ — Handover to ACERs",
     "blocks": [
-     {
-      "cat": "action",
-      "html": "<em><strong>Action:</strong> Walk the students back to W13, AMC.</em>"
-     },
      {
       "cat": "walktalk",
       "html": "<em><strong>Walk & Talk:</strong> Share about student life: your CCA, friends, or a favourite spot on campus.</em>"
@@ -3068,15 +3048,15 @@ window.TOUR_SCRIPTS = {
    "Tour Size": "20 (split into 2 groups of 10: 1 group per showcase and for I&I)",
    "Frequency": "Every 30 min (round robin)",
    "Duration": "30 min: Briefing + Discovery (15 min), SP I&I (15 min)",
-   "Handover": "W13, AMC"
+   "Handover": "T11SQ"
   },
   "quickNotes": [
-   "<strong>Your group:</strong> DMRO group → DMRO Activity Showcase (AMC) → SP I&I (your 2 booths) → W13, AMC (ACERs).",
+   "<strong>Your group:</strong> DMRO group → DMRO Activity Showcase (AMC) → SP I&I (your 2 booths) → T11SQ (ACERs).",
    "ACERs hand the students over to you at <strong>W13, AMC</strong>. Do a headcount.",
    "Use the <strong>Briefing Room (Sec)</strong> at the AMC.",
-   "After the briefing, split into <strong>2 groups of 10</strong>: one to the <strong>DMRO Activity Showcase</strong>, the other to the <strong>DME Activity Showcase</strong>. Each guide stays with their group to I&I and back to W13, AMC.",
+   "After the briefing, split into <strong>2 groups of 10</strong>: one to the <strong>DMRO Activity Showcase</strong>, the other to the <strong>DME Activity Showcase</strong>. Each guide stays with their group to I&I.",
    "ACERs follow the group throughout the tour.",
-   "After all activities, do a headcount and hand the students back to the ACERs at <strong>W13, AMC</strong>.",
+   "After all activities, do a headcount and hand the students back to the ACERs at <strong>T11SQ</strong>.",
    "At SP I&I, take your group to the <strong>DMRO group's 2 booths</strong> (see I&I row), about 5 min each.",
    "Return to the holding area when done."
   ],
@@ -3231,13 +3211,9 @@ window.TOUR_SCRIPTS = {
    },
    {
     "seq": "6",
-    "time": "walk + 1 min",
-    "venue": "SP I&I → W13, AMC Handover to ACERs",
+    "time": "1 min",
+    "venue": "SP I&I @ T11SQ — Handover to ACERs",
     "blocks": [
-     {
-      "cat": "action",
-      "html": "<em><strong>Action:</strong> Walk the students back to W13, AMC.</em>"
-     },
      {
       "cat": "walktalk",
       "html": "<em><strong>Walk & Talk:</strong> Share about student life: your CCA, friends, or a favourite spot on campus.</em>"
@@ -3292,15 +3268,15 @@ window.TOUR_SCRIPTS = {
    "Tour Size": "20 (split into 2 groups of 10; groups swap at L2 and go to their own I&I booths)",
    "Frequency": "Every 30 min (round robin)",
    "Duration": "30 min: Briefing + Discovery (15 min), SP I&I (15 min)",
-   "Handover": "T18A210"
+   "Handover": "T11SQ"
   },
   "quickNotes": [
-   "<strong>Your group:</strong> Drone-first group → drone course → L2 Hangar → SP I&I (your 2 booths) → T18A210 (ACERs).",
+   "<strong>Your group:</strong> Drone-first group → drone course → L2 Hangar → SP I&I (your 2 booths) → T11SQ (ACERs).",
    "ACERs hand the students over to you at <strong>T18A210</strong>. Do a headcount.",
    "Use the <strong>L2 briefing room</strong> for Tour S3.",
-   "L2 only (no L4 for Tour S3). After the briefing, split into <strong>2 groups of 10</strong> that <strong>swap halfway</strong>: Hangar-first group does the <strong>hangar</strong> then the <strong>drone course</strong>; Drone-first group does the reverse. Each guide stays with their group to I&I and back to T18A210.",
+   "L2 only (no L4 for Tour S3). After the briefing, split into <strong>2 groups of 10</strong> that <strong>swap halfway</strong>: Hangar-first group does the <strong>hangar</strong> then the <strong>drone course</strong>; Drone-first group does the reverse. Each guide stays with their group to I&I.",
    "ACERs follow the group throughout the tour.",
-   "After all activities, do a headcount and hand the students back to the ACERs at <strong>T18A210</strong>.",
+   "After all activities, do a headcount and hand the students back to the ACERs at <strong>T11SQ</strong>.",
    "At SP I&I, take your group to the <strong>Drone-first group's 2 booths</strong> (see I&I row), about 5 min each.",
    "Return to the holding area when done."
   ],
@@ -3475,13 +3451,9 @@ window.TOUR_SCRIPTS = {
    },
    {
     "seq": "7",
-    "time": "walk + 1 min",
-    "venue": "SP I&I → T18A210 Handover to ACERs",
+    "time": "1 min",
+    "venue": "SP I&I @ T11SQ — Handover to ACERs",
     "blocks": [
-     {
-      "cat": "action",
-      "html": "<em><strong>Action:</strong> Walk the students back to T18A210.</em>"
-     },
      {
       "cat": "walktalk",
       "html": "<em><strong>Walk & Talk:</strong> Share about student life: your CCA, friends, or a favourite spot on campus.</em>"
@@ -3543,15 +3515,15 @@ window.TOUR_SCRIPTS = {
    "Tour Size": "20 (split into 2 groups of 10; groups swap at L2 and go to their own I&I booths)",
    "Frequency": "Every 30 min (round robin)",
    "Duration": "30 min: Briefing + Discovery (15 min), SP I&I (15 min)",
-   "Handover": "T18A210"
+   "Handover": "T11SQ"
   },
   "quickNotes": [
-   "<strong>Your group:</strong> Hangar-first group → L2 Hangar → drone course → SP I&I (your 2 booths) → T18A210 (ACERs).",
+   "<strong>Your group:</strong> Hangar-first group → L2 Hangar → drone course → SP I&I (your 2 booths) → T11SQ (ACERs).",
    "ACERs hand the students over to you at <strong>T18A210</strong>. Do a headcount.",
    "Use the <strong>L2 briefing room</strong> for Tour S3.",
-   "L2 only (no L4 for Tour S3). After the briefing, split into <strong>2 groups of 10</strong> that <strong>swap halfway</strong>: Hangar-first group does the <strong>hangar</strong> then the <strong>drone course</strong>; Drone-first group does the reverse. Each guide stays with their group to I&I and back to T18A210.",
+   "L2 only (no L4 for Tour S3). After the briefing, split into <strong>2 groups of 10</strong> that <strong>swap halfway</strong>: Hangar-first group does the <strong>hangar</strong> then the <strong>drone course</strong>; Drone-first group does the reverse. Each guide stays with their group to I&I.",
    "ACERs follow the group throughout the tour.",
-   "After all activities, do a headcount and hand the students back to the ACERs at <strong>T18A210</strong>.",
+   "After all activities, do a headcount and hand the students back to the ACERs at <strong>T11SQ</strong>.",
    "At SP I&I, take your group to the <strong>Hangar-first group's 2 booths</strong> (see I&I row), about 5 min each.",
    "Return to the holding area when done."
   ],
@@ -3726,13 +3698,9 @@ window.TOUR_SCRIPTS = {
    },
    {
     "seq": "7",
-    "time": "walk + 1 min",
-    "venue": "SP I&I → T18A210 Handover to ACERs",
+    "time": "1 min",
+    "venue": "SP I&I @ T11SQ — Handover to ACERs",
     "blocks": [
-     {
-      "cat": "action",
-      "html": "<em><strong>Action:</strong> Walk the students back to T18A210.</em>"
-     },
      {
       "cat": "walktalk",
       "html": "<em><strong>Walk & Talk:</strong> Share about student life: your CCA, friends, or a favourite spot on campus.</em>"
