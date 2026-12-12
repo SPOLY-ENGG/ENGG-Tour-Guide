@@ -239,7 +239,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "We're back at T1621 — that's a wrap! Here's a small door gift."
+      "html": "We're back at T1621 — that's a wrap!"
      },
      {
       "cat": "speak",
@@ -521,7 +521,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "We're back at T1621 — that's a wrap! Here's a small door gift."
+      "html": "We're back at T1621 — that's a wrap!"
      },
      {
       "cat": "speak",
@@ -758,7 +758,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "We're back at T1621 — that's a wrap! Here's a small door gift."
+      "html": "We're back at T1621 — that's a wrap!"
      },
      {
       "cat": "speak",
@@ -988,7 +988,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "We're back at T1621 — that's a wrap! Here's a small door gift."
+      "html": "We're back at T1621 — that's a wrap!"
      },
      {
       "cat": "speak",
@@ -1218,7 +1218,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "We're back at T1621 — that's a wrap! Here's a small door gift."
+      "html": "We're back at T1621 — that's a wrap!"
      },
      {
       "cat": "speak",
@@ -1448,7 +1448,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "We're back at T1621 — that's a wrap! Here's a small door gift."
+      "html": "We're back at T1621 — that's a wrap!"
      },
      {
       "cat": "speak",
@@ -1678,7 +1678,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "We're back at T1621 — that's a wrap! Here's a small door gift."
+      "html": "We're back at T1621 — that's a wrap!"
      },
      {
       "cat": "speak",
@@ -1908,7 +1908,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "We're back at T1621 — that's a wrap! Here's a small door gift."
+      "html": "We're back at T1621 — that's a wrap!"
      },
      {
       "cat": "speak",
@@ -2127,7 +2127,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "That's a wrap! Here's a small door gift."
+      "html": "That's a wrap!"
      },
      {
       "cat": "speak",
@@ -2346,7 +2346,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "That's a wrap! Here's a small door gift."
+      "html": "That's a wrap!"
      },
      {
       "cat": "speak",
@@ -2565,7 +2565,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "That's a wrap! Here's a small door gift."
+      "html": "That's a wrap!"
      },
      {
       "cat": "speak",
@@ -2784,7 +2784,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "That's a wrap! Here's a small door gift."
+      "html": "That's a wrap!"
      },
      {
       "cat": "speak",
@@ -3004,7 +3004,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "That's a wrap! Here's a small door gift."
+      "html": "That's a wrap!"
      },
      {
       "cat": "speak",
@@ -3224,7 +3224,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "That's a wrap! Here's a small door gift."
+      "html": "That's a wrap!"
      },
      {
       "cat": "speak",
@@ -3464,7 +3464,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "That's a wrap! Here's a small door gift."
+      "html": "That's a wrap!"
      },
      {
       "cat": "speak",
@@ -3711,7 +3711,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "That's a wrap! Here's a small door gift."
+      "html": "That's a wrap!"
      },
      {
       "cat": "speak",
