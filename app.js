@@ -141,7 +141,7 @@
   }
 
   function factsStrip(meta, scriptKey) {
-    var order = ['Dates', 'Tour Size', 'Frequency', 'Duration', 'Route', 'Handover'];
+    var order = ['Dates', 'Tour Size', 'Frequency', 'Duration', 'Route'];
     var html = '<div class="facts-strip">';
     order.forEach(function (key) {
       if (meta[key]) {
