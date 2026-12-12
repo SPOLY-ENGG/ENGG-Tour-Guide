@@ -34,7 +34,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "We will start with a short briefing, then discover our labs, visit the SP Industry & Innovation Showcase, and end back here at T1621."
+      "html": "We'll start with a briefing, then Discovery, then SP I&I, ending back here."
      },
      {
       "cat": "speak",
@@ -42,7 +42,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Introduce yourself: your course, year, and why you chose it.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Introduce yourself — course, year, why you chose it.</em>"
      },
      {
       "cat": "walktalk",
@@ -59,18 +59,18 @@ window.TOUR_SCRIPTS = {
       "cat": "bullets",
       "items": [
        "Welcome to the Aerohub, home of DARE (School of MAE) and DASE (School of EEE).",
-       "Safety: in an emergency, follow us to the nearest exit and assembly area. Please do not touch equipment unless invited."
+       "Safety: nearest exit/assembly area in an emergency. Don't touch equipment unless invited."
       ]
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Play the video and PPT (covers the school, all 8 courses, scholarships and the tour route).</em>"
+      "html": "<em><strong>Action:</strong> Play the video/PPT (school, courses, scholarships, route).</em>"
      },
      {
       "cat": "bullets",
       "items": [
        "Next: Aero Discovery. We split into 2 groups: one starts here on L4 at the A320 flight simulator, the other starts at the L2 hangar and drone course. Halfway through, the groups swap, so everyone sees both.",
-       "Have questions about any course? Ask us anytime along the way."
+       "Questions about any course? Ask anytime."
       ]
      }
     ]
@@ -176,15 +176,15 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "That's the end of Discovery. Next, we head to the SP Industry & Innovation Showcase at Eleven Square."
+      "html": "Discovery's done — next, SP I&I at Eleven Square."
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Share a project, lab or module you enjoyed, or what you hope to do for your Year 3 internship.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Share a project/lab you enjoyed, or your Year 3 internship plans.</em>"
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Point out places you pass and what students do there <mark>[fill in route landmarks, e.g. food court, library, study spots]</mark>.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Point out landmarks on the way <mark>[fill in]</mark>.</em>"
      }
     ]
    },
@@ -200,7 +200,7 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "Welcome to Eleven Square. This is Year 3: internships and final-year projects with industry."
+       "Welcome to Eleven Square — Year 3 internships and final-year industry projects."
       ]
      },
      {
@@ -216,7 +216,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Let each project team present (about 5 min per booth). Encourage visitors to ask questions.</em>"
+      "html": "<em><strong>Action:</strong> Each booth presents (~5 min). Encourage questions.</em>"
      }
     ]
    },
@@ -231,19 +231,19 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Share about student life: your CCA, friends, or a favourite spot on campus.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Share about student life — your CCA, friends, favourite spot.</em>"
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Ask visitors which course interests them, and share tips on choosing a course.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Ask which course interests them; share tips on choosing.</em>"
      },
      {
       "cat": "speak",
-      "html": "We're back at T1621, and that's the end of our tour. Here is a small door gift for you."
+      "html": "We're back at T1621 — that's a wrap! Here's a small door gift."
      },
      {
       "cat": "speak",
-      "html": "Our course counsellors and Engineering Monopoly are right here. For another engineering tour, join the queue at T1621."
+      "html": "Course counsellors and Engineering Monopoly are right here. For another tour, queue at T1621."
      },
      {
       "cat": "speak",
@@ -316,7 +316,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "We will start with a short briefing, then discover our labs, visit the SP Industry & Innovation Showcase, and end back here at T1621."
+      "html": "We'll start with a briefing, then Discovery, then SP I&I, ending back here."
      },
      {
       "cat": "speak",
@@ -324,7 +324,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Introduce yourself: your course, year, and why you chose it.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Introduce yourself — course, year, why you chose it.</em>"
      },
      {
       "cat": "walktalk",
@@ -341,18 +341,18 @@ window.TOUR_SCRIPTS = {
       "cat": "bullets",
       "items": [
        "Welcome to the Aerohub, home of DARE (School of MAE) and DASE (School of EEE).",
-       "Safety: in an emergency, follow us to the nearest exit and assembly area. Please do not touch equipment unless invited."
+       "Safety: nearest exit/assembly area in an emergency. Don't touch equipment unless invited."
       ]
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Play the video and PPT (covers the school, all 8 courses, scholarships and the tour route).</em>"
+      "html": "<em><strong>Action:</strong> Play the video/PPT (school, courses, scholarships, route).</em>"
      },
      {
       "cat": "bullets",
       "items": [
        "Next: Aero Discovery. We split into 2 groups: one starts here on L4 at the A320 flight simulator, the other starts at the L2 hangar and drone course. Halfway through, the groups swap, so everyone sees both.",
-       "Have questions about any course? Ask us anytime along the way."
+       "Questions about any course? Ask anytime."
       ]
      }
     ]
@@ -458,15 +458,15 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "That's the end of Discovery. Next, we head to the SP Industry & Innovation Showcase at Eleven Square."
+      "html": "Discovery's done — next, SP I&I at Eleven Square."
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Share a project, lab or module you enjoyed, or what you hope to do for your Year 3 internship.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Share a project/lab you enjoyed, or your Year 3 internship plans.</em>"
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Point out places you pass and what students do there <mark>[fill in route landmarks, e.g. food court, library, study spots]</mark>.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Point out landmarks on the way <mark>[fill in]</mark>.</em>"
      }
     ]
    },
@@ -482,7 +482,7 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "Welcome to Eleven Square. This is Year 3: internships and final-year projects with industry."
+       "Welcome to Eleven Square — Year 3 internships and final-year industry projects."
       ]
      },
      {
@@ -498,7 +498,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Let each project team present (about 5 min per booth). Encourage visitors to ask questions.</em>"
+      "html": "<em><strong>Action:</strong> Each booth presents (~5 min). Encourage questions.</em>"
      }
     ]
    },
@@ -513,19 +513,19 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Share about student life: your CCA, friends, or a favourite spot on campus.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Share about student life — your CCA, friends, favourite spot.</em>"
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Ask visitors which course interests them, and share tips on choosing a course.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Ask which course interests them; share tips on choosing.</em>"
      },
      {
       "cat": "speak",
-      "html": "We're back at T1621, and that's the end of our tour. Here is a small door gift for you."
+      "html": "We're back at T1621 — that's a wrap! Here's a small door gift."
      },
      {
       "cat": "speak",
-      "html": "Our course counsellors and Engineering Monopoly are right here. For another engineering tour, join the queue at T1621."
+      "html": "Course counsellors and Engineering Monopoly are right here. For another tour, queue at T1621."
      },
      {
       "cat": "speak",
@@ -598,7 +598,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "We will start with a short briefing, then discover our labs, visit the SP Industry & Innovation Showcase, and end back here at T1621."
+      "html": "We'll start with a briefing, then Discovery, then SP I&I, ending back here."
      },
      {
       "cat": "speak",
@@ -606,7 +606,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Introduce yourself: your course, year, and why you chose it.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Introduce yourself — course, year, why you chose it.</em>"
      },
      {
       "cat": "walktalk",
@@ -623,18 +623,18 @@ window.TOUR_SCRIPTS = {
       "cat": "bullets",
       "items": [
        "Welcome to the School of Electrical & Electronic Engineering (EEE).",
-       "Safety: in an emergency, follow us to the nearest exit and assembly area. Please do not touch equipment unless invited."
+       "Safety: nearest exit/assembly area in an emergency. Don't touch equipment unless invited."
       ]
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Play the video and PPT (covers the school, all 8 courses, scholarships and the tour route).</em>"
+      "html": "<em><strong>Action:</strong> Play the video/PPT (school, courses, scholarships, route).</em>"
      },
      {
       "cat": "bullets",
       "items": [
-       "Next: EEE Discovery at T12 Level 1. We split into 4 groups, and each group visits one room (DASE, DCPE, DEB or DEEE).",
-       "Have questions about any course? Ask us anytime along the way."
+       "Next: EEE Discovery at T12 Level 1 — 4 groups, 1 room each (DASE/DCPE/DEB/DEEE).",
+       "Questions about any course? Ask anytime."
       ]
      }
     ]
@@ -646,11 +646,11 @@ window.TOUR_SCRIPTS = {
     "blocks": [
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Split the group into 4 groups, one per room (DASE, DCPE, DEB, DEEE). Each guide stays with their group to I&I and back to T1621.</em>"
+      "html": "<em><strong>Action:</strong> Split into 4 groups, one per room (DASE/DCPE/DEB/DEEE). Guide stays with group to I&I and back.</em>"
      },
      {
       "cat": "speak",
-      "html": "We will now split into 4 groups. Please follow your guide to your Discovery room."
+      "html": "Splitting into 4 groups now — follow your guide to your Discovery room."
      },
      {
       "cat": "walktalk",
@@ -695,15 +695,15 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "That's the end of Discovery. Next, we head to the SP Industry & Innovation Showcase at Eleven Square."
+      "html": "Discovery's done — next, SP I&I at Eleven Square."
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Share a project, lab or module you enjoyed, or what you hope to do for your Year 3 internship.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Share a project/lab you enjoyed, or your Year 3 internship plans.</em>"
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Point out places you pass and what students do there <mark>[fill in route landmarks, e.g. food court, library, study spots]</mark>.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Point out landmarks on the way <mark>[fill in]</mark>.</em>"
      }
     ]
    },
@@ -719,7 +719,7 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "Welcome to Eleven Square. This is Year 3: internships and final-year projects with industry."
+       "Welcome to Eleven Square — Year 3 internships and final-year industry projects."
       ]
      },
      {
@@ -735,7 +735,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Let each project team present (about 5 min per booth). Encourage visitors to ask questions.</em>"
+      "html": "<em><strong>Action:</strong> Each booth presents (~5 min). Encourage questions.</em>"
      }
     ]
    },
@@ -750,19 +750,19 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Share about student life: your CCA, friends, or a favourite spot on campus.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Share about student life — your CCA, friends, favourite spot.</em>"
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Ask visitors which course interests them, and share tips on choosing a course.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Ask which course interests them; share tips on choosing.</em>"
      },
      {
       "cat": "speak",
-      "html": "We're back at T1621, and that's the end of our tour. Here is a small door gift for you."
+      "html": "We're back at T1621 — that's a wrap! Here's a small door gift."
      },
      {
       "cat": "speak",
-      "html": "Our course counsellors and Engineering Monopoly are right here. For another engineering tour, join the queue at T1621."
+      "html": "Course counsellors and Engineering Monopoly are right here. For another tour, queue at T1621."
      },
      {
       "cat": "speak",
@@ -828,7 +828,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "We will start with a short briefing, then discover our labs, visit the SP Industry & Innovation Showcase, and end back here at T1621."
+      "html": "We'll start with a briefing, then Discovery, then SP I&I, ending back here."
      },
      {
       "cat": "speak",
@@ -836,7 +836,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Introduce yourself: your course, year, and why you chose it.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Introduce yourself — course, year, why you chose it.</em>"
      },
      {
       "cat": "walktalk",
@@ -853,18 +853,18 @@ window.TOUR_SCRIPTS = {
       "cat": "bullets",
       "items": [
        "Welcome to the School of Electrical & Electronic Engineering (EEE).",
-       "Safety: in an emergency, follow us to the nearest exit and assembly area. Please do not touch equipment unless invited."
+       "Safety: nearest exit/assembly area in an emergency. Don't touch equipment unless invited."
       ]
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Play the video and PPT (covers the school, all 8 courses, scholarships and the tour route).</em>"
+      "html": "<em><strong>Action:</strong> Play the video/PPT (school, courses, scholarships, route).</em>"
      },
      {
       "cat": "bullets",
       "items": [
-       "Next: EEE Discovery at T12 Level 1. We split into 4 groups, and each group visits one room (DASE, DCPE, DEB or DEEE).",
-       "Have questions about any course? Ask us anytime along the way."
+       "Next: EEE Discovery at T12 Level 1 — 4 groups, 1 room each (DASE/DCPE/DEB/DEEE).",
+       "Questions about any course? Ask anytime."
       ]
      }
     ]
@@ -876,11 +876,11 @@ window.TOUR_SCRIPTS = {
     "blocks": [
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Split the group into 4 groups, one per room (DASE, DCPE, DEB, DEEE). Each guide stays with their group to I&I and back to T1621.</em>"
+      "html": "<em><strong>Action:</strong> Split into 4 groups, one per room (DASE/DCPE/DEB/DEEE). Guide stays with group to I&I and back.</em>"
      },
      {
       "cat": "speak",
-      "html": "We will now split into 4 groups. Please follow your guide to your Discovery room."
+      "html": "Splitting into 4 groups now — follow your guide to your Discovery room."
      },
      {
       "cat": "walktalk",
@@ -925,15 +925,15 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "That's the end of Discovery. Next, we head to the SP Industry & Innovation Showcase at Eleven Square."
+      "html": "Discovery's done — next, SP I&I at Eleven Square."
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Share a project, lab or module you enjoyed, or what you hope to do for your Year 3 internship.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Share a project/lab you enjoyed, or your Year 3 internship plans.</em>"
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Point out places you pass and what students do there <mark>[fill in route landmarks, e.g. food court, library, study spots]</mark>.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Point out landmarks on the way <mark>[fill in]</mark>.</em>"
      }
     ]
    },
@@ -949,7 +949,7 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "Welcome to Eleven Square. This is Year 3: internships and final-year projects with industry."
+       "Welcome to Eleven Square — Year 3 internships and final-year industry projects."
       ]
      },
      {
@@ -965,7 +965,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Let each project team present (about 5 min per booth). Encourage visitors to ask questions.</em>"
+      "html": "<em><strong>Action:</strong> Each booth presents (~5 min). Encourage questions.</em>"
      }
     ]
    },
@@ -980,19 +980,19 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Share about student life: your CCA, friends, or a favourite spot on campus.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Share about student life — your CCA, friends, favourite spot.</em>"
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Ask visitors which course interests them, and share tips on choosing a course.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Ask which course interests them; share tips on choosing.</em>"
      },
      {
       "cat": "speak",
-      "html": "We're back at T1621, and that's the end of our tour. Here is a small door gift for you."
+      "html": "We're back at T1621 — that's a wrap! Here's a small door gift."
      },
      {
       "cat": "speak",
-      "html": "Our course counsellors and Engineering Monopoly are right here. For another engineering tour, join the queue at T1621."
+      "html": "Course counsellors and Engineering Monopoly are right here. For another tour, queue at T1621."
      },
      {
       "cat": "speak",
@@ -1058,7 +1058,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "We will start with a short briefing, then discover our labs, visit the SP Industry & Innovation Showcase, and end back here at T1621."
+      "html": "We'll start with a briefing, then Discovery, then SP I&I, ending back here."
      },
      {
       "cat": "speak",
@@ -1066,7 +1066,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Introduce yourself: your course, year, and why you chose it.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Introduce yourself — course, year, why you chose it.</em>"
      },
      {
       "cat": "walktalk",
@@ -1083,18 +1083,18 @@ window.TOUR_SCRIPTS = {
       "cat": "bullets",
       "items": [
        "Welcome to the School of Electrical & Electronic Engineering (EEE).",
-       "Safety: in an emergency, follow us to the nearest exit and assembly area. Please do not touch equipment unless invited."
+       "Safety: nearest exit/assembly area in an emergency. Don't touch equipment unless invited."
       ]
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Play the video and PPT (covers the school, all 8 courses, scholarships and the tour route).</em>"
+      "html": "<em><strong>Action:</strong> Play the video/PPT (school, courses, scholarships, route).</em>"
      },
      {
       "cat": "bullets",
       "items": [
-       "Next: EEE Discovery at T12 Level 1. We split into 4 groups, and each group visits one room (DASE, DCPE, DEB or DEEE).",
-       "Have questions about any course? Ask us anytime along the way."
+       "Next: EEE Discovery at T12 Level 1 — 4 groups, 1 room each (DASE/DCPE/DEB/DEEE).",
+       "Questions about any course? Ask anytime."
       ]
      }
     ]
@@ -1106,11 +1106,11 @@ window.TOUR_SCRIPTS = {
     "blocks": [
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Split the group into 4 groups, one per room (DASE, DCPE, DEB, DEEE). Each guide stays with their group to I&I and back to T1621.</em>"
+      "html": "<em><strong>Action:</strong> Split into 4 groups, one per room (DASE/DCPE/DEB/DEEE). Guide stays with group to I&I and back.</em>"
      },
      {
       "cat": "speak",
-      "html": "We will now split into 4 groups. Please follow your guide to your Discovery room."
+      "html": "Splitting into 4 groups now — follow your guide to your Discovery room."
      },
      {
       "cat": "walktalk",
@@ -1155,15 +1155,15 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "That's the end of Discovery. Next, we head to the SP Industry & Innovation Showcase at Eleven Square."
+      "html": "Discovery's done — next, SP I&I at Eleven Square."
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Share a project, lab or module you enjoyed, or what you hope to do for your Year 3 internship.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Share a project/lab you enjoyed, or your Year 3 internship plans.</em>"
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Point out places you pass and what students do there <mark>[fill in route landmarks, e.g. food court, library, study spots]</mark>.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Point out landmarks on the way <mark>[fill in]</mark>.</em>"
      }
     ]
    },
@@ -1179,7 +1179,7 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "Welcome to Eleven Square. This is Year 3: internships and final-year projects with industry."
+       "Welcome to Eleven Square — Year 3 internships and final-year industry projects."
       ]
      },
      {
@@ -1195,7 +1195,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Let each project team present (about 5 min per booth). Encourage visitors to ask questions.</em>"
+      "html": "<em><strong>Action:</strong> Each booth presents (~5 min). Encourage questions.</em>"
      }
     ]
    },
@@ -1210,19 +1210,19 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Share about student life: your CCA, friends, or a favourite spot on campus.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Share about student life — your CCA, friends, favourite spot.</em>"
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Ask visitors which course interests them, and share tips on choosing a course.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Ask which course interests them; share tips on choosing.</em>"
      },
      {
       "cat": "speak",
-      "html": "We're back at T1621, and that's the end of our tour. Here is a small door gift for you."
+      "html": "We're back at T1621 — that's a wrap! Here's a small door gift."
      },
      {
       "cat": "speak",
-      "html": "Our course counsellors and Engineering Monopoly are right here. For another engineering tour, join the queue at T1621."
+      "html": "Course counsellors and Engineering Monopoly are right here. For another tour, queue at T1621."
      },
      {
       "cat": "speak",
@@ -1288,7 +1288,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "We will start with a short briefing, then discover our labs, visit the SP Industry & Innovation Showcase, and end back here at T1621."
+      "html": "We'll start with a briefing, then Discovery, then SP I&I, ending back here."
      },
      {
       "cat": "speak",
@@ -1296,7 +1296,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Introduce yourself: your course, year, and why you chose it.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Introduce yourself — course, year, why you chose it.</em>"
      },
      {
       "cat": "walktalk",
@@ -1313,18 +1313,18 @@ window.TOUR_SCRIPTS = {
       "cat": "bullets",
       "items": [
        "Welcome to the School of Electrical & Electronic Engineering (EEE).",
-       "Safety: in an emergency, follow us to the nearest exit and assembly area. Please do not touch equipment unless invited."
+       "Safety: nearest exit/assembly area in an emergency. Don't touch equipment unless invited."
       ]
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Play the video and PPT (covers the school, all 8 courses, scholarships and the tour route).</em>"
+      "html": "<em><strong>Action:</strong> Play the video/PPT (school, courses, scholarships, route).</em>"
      },
      {
       "cat": "bullets",
       "items": [
-       "Next: EEE Discovery at T12 Level 1. We split into 4 groups, and each group visits one room (DASE, DCPE, DEB or DEEE).",
-       "Have questions about any course? Ask us anytime along the way."
+       "Next: EEE Discovery at T12 Level 1 — 4 groups, 1 room each (DASE/DCPE/DEB/DEEE).",
+       "Questions about any course? Ask anytime."
       ]
      }
     ]
@@ -1336,11 +1336,11 @@ window.TOUR_SCRIPTS = {
     "blocks": [
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Split the group into 4 groups, one per room (DASE, DCPE, DEB, DEEE). Each guide stays with their group to I&I and back to T1621.</em>"
+      "html": "<em><strong>Action:</strong> Split into 4 groups, one per room (DASE/DCPE/DEB/DEEE). Guide stays with group to I&I and back.</em>"
      },
      {
       "cat": "speak",
-      "html": "We will now split into 4 groups. Please follow your guide to your Discovery room."
+      "html": "Splitting into 4 groups now — follow your guide to your Discovery room."
      },
      {
       "cat": "walktalk",
@@ -1351,7 +1351,7 @@ window.TOUR_SCRIPTS = {
    {
     "seq": "3",
     "time": "5 min",
-    "venue": "DEEE Discovery @ T12101D Check: CHINT switchboard / EV charger were in T12101C last year",
+    "venue": "DEEE Discovery @ T12101D",
     "blocks": [
      {
       "cat": "heading",
@@ -1385,15 +1385,15 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "That's the end of Discovery. Next, we head to the SP Industry & Innovation Showcase at Eleven Square."
+      "html": "Discovery's done — next, SP I&I at Eleven Square."
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Share a project, lab or module you enjoyed, or what you hope to do for your Year 3 internship.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Share a project/lab you enjoyed, or your Year 3 internship plans.</em>"
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Point out places you pass and what students do there <mark>[fill in route landmarks, e.g. food court, library, study spots]</mark>.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Point out landmarks on the way <mark>[fill in]</mark>.</em>"
      }
     ]
    },
@@ -1409,7 +1409,7 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "Welcome to Eleven Square. This is Year 3: internships and final-year projects with industry."
+       "Welcome to Eleven Square — Year 3 internships and final-year industry projects."
       ]
      },
      {
@@ -1425,7 +1425,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Let each project team present (about 5 min per booth). Encourage visitors to ask questions.</em>"
+      "html": "<em><strong>Action:</strong> Each booth presents (~5 min). Encourage questions.</em>"
      }
     ]
    },
@@ -1440,19 +1440,19 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Share about student life: your CCA, friends, or a favourite spot on campus.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Share about student life — your CCA, friends, favourite spot.</em>"
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Ask visitors which course interests them, and share tips on choosing a course.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Ask which course interests them; share tips on choosing.</em>"
      },
      {
       "cat": "speak",
-      "html": "We're back at T1621, and that's the end of our tour. Here is a small door gift for you."
+      "html": "We're back at T1621 — that's a wrap! Here's a small door gift."
      },
      {
       "cat": "speak",
-      "html": "Our course counsellors and Engineering Monopoly are right here. For another engineering tour, join the queue at T1621."
+      "html": "Course counsellors and Engineering Monopoly are right here. For another tour, queue at T1621."
      },
      {
       "cat": "speak",
@@ -1518,7 +1518,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "We will start with a short briefing, then discover our labs, visit the SP Industry & Innovation Showcase, and end back here at T1621."
+      "html": "We'll start with a briefing, then Discovery, then SP I&I, ending back here."
      },
      {
       "cat": "speak",
@@ -1526,7 +1526,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Introduce yourself: your course, year, and why you chose it.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Introduce yourself — course, year, why you chose it.</em>"
      },
      {
       "cat": "walktalk",
@@ -1543,18 +1543,18 @@ window.TOUR_SCRIPTS = {
       "cat": "bullets",
       "items": [
        "Welcome to the School of Mechanical & Aeronautical Engineering (MAE).",
-       "Safety: in an emergency, follow us to the nearest exit and assembly area. Please do not touch equipment unless invited."
+       "Safety: nearest exit/assembly area in an emergency. Don't touch equipment unless invited."
       ]
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Play the video and PPT (covers the school, all 8 courses, scholarships and the tour route).</em>"
+      "html": "<em><strong>Action:</strong> Play the video/PPT (school, courses, scholarships, route).</em>"
      },
      {
       "cat": "bullets",
       "items": [
        "Next: MAE Discovery at the AMC. We split into 2 groups: one visits the DMRO showcase, the other the DME showcase.",
-       "Have questions about any course? Ask us anytime along the way."
+       "Questions about any course? Ask anytime."
       ]
      }
     ]
@@ -1615,15 +1615,15 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "That's the end of Discovery. Next, we head to the SP Industry & Innovation Showcase at Eleven Square."
+      "html": "Discovery's done — next, SP I&I at Eleven Square."
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Share a project, lab or module you enjoyed, or what you hope to do for your Year 3 internship.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Share a project/lab you enjoyed, or your Year 3 internship plans.</em>"
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Point out places you pass and what students do there <mark>[fill in route landmarks, e.g. food court, library, study spots]</mark>.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Point out landmarks on the way <mark>[fill in]</mark>.</em>"
      }
     ]
    },
@@ -1639,7 +1639,7 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "Welcome to Eleven Square. This is Year 3: internships and final-year projects with industry."
+       "Welcome to Eleven Square — Year 3 internships and final-year industry projects."
       ]
      },
      {
@@ -1655,7 +1655,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Let each project team present (about 5 min per booth). Encourage visitors to ask questions.</em>"
+      "html": "<em><strong>Action:</strong> Each booth presents (~5 min). Encourage questions.</em>"
      }
     ]
    },
@@ -1670,19 +1670,19 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Share about student life: your CCA, friends, or a favourite spot on campus.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Share about student life — your CCA, friends, favourite spot.</em>"
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Ask visitors which course interests them, and share tips on choosing a course.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Ask which course interests them; share tips on choosing.</em>"
      },
      {
       "cat": "speak",
-      "html": "We're back at T1621, and that's the end of our tour. Here is a small door gift for you."
+      "html": "We're back at T1621 — that's a wrap! Here's a small door gift."
      },
      {
       "cat": "speak",
-      "html": "Our course counsellors and Engineering Monopoly are right here. For another engineering tour, join the queue at T1621."
+      "html": "Course counsellors and Engineering Monopoly are right here. For another tour, queue at T1621."
      },
      {
       "cat": "speak",
@@ -1748,7 +1748,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "We will start with a short briefing, then discover our labs, visit the SP Industry & Innovation Showcase, and end back here at T1621."
+      "html": "We'll start with a briefing, then Discovery, then SP I&I, ending back here."
      },
      {
       "cat": "speak",
@@ -1756,7 +1756,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Introduce yourself: your course, year, and why you chose it.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Introduce yourself — course, year, why you chose it.</em>"
      },
      {
       "cat": "walktalk",
@@ -1773,18 +1773,18 @@ window.TOUR_SCRIPTS = {
       "cat": "bullets",
       "items": [
        "Welcome to the School of Mechanical & Aeronautical Engineering (MAE).",
-       "Safety: in an emergency, follow us to the nearest exit and assembly area. Please do not touch equipment unless invited."
+       "Safety: nearest exit/assembly area in an emergency. Don't touch equipment unless invited."
       ]
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Play the video and PPT (covers the school, all 8 courses, scholarships and the tour route).</em>"
+      "html": "<em><strong>Action:</strong> Play the video/PPT (school, courses, scholarships, route).</em>"
      },
      {
       "cat": "bullets",
       "items": [
        "Next: MAE Discovery at the AMC. We split into 2 groups: one visits the DMRO showcase, the other the DME showcase.",
-       "Have questions about any course? Ask us anytime along the way."
+       "Questions about any course? Ask anytime."
       ]
      }
     ]
@@ -1845,15 +1845,15 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "That's the end of Discovery. Next, we head to the SP Industry & Innovation Showcase at Eleven Square."
+      "html": "Discovery's done — next, SP I&I at Eleven Square."
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Share a project, lab or module you enjoyed, or what you hope to do for your Year 3 internship.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Share a project/lab you enjoyed, or your Year 3 internship plans.</em>"
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Point out places you pass and what students do there <mark>[fill in route landmarks, e.g. food court, library, study spots]</mark>.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Point out landmarks on the way <mark>[fill in]</mark>.</em>"
      }
     ]
    },
@@ -1869,7 +1869,7 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "Welcome to Eleven Square. This is Year 3: internships and final-year projects with industry."
+       "Welcome to Eleven Square — Year 3 internships and final-year industry projects."
       ]
      },
      {
@@ -1885,7 +1885,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Let each project team present (about 5 min per booth). Encourage visitors to ask questions.</em>"
+      "html": "<em><strong>Action:</strong> Each booth presents (~5 min). Encourage questions.</em>"
      }
     ]
    },
@@ -1900,19 +1900,19 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Share about student life: your CCA, friends, or a favourite spot on campus.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Share about student life — your CCA, friends, favourite spot.</em>"
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Ask visitors which course interests them, and share tips on choosing a course.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Ask which course interests them; share tips on choosing.</em>"
      },
      {
       "cat": "speak",
-      "html": "We're back at T1621, and that's the end of our tour. Here is a small door gift for you."
+      "html": "We're back at T1621 — that's a wrap! Here's a small door gift."
      },
      {
       "cat": "speak",
-      "html": "Our course counsellors and Engineering Monopoly are right here. For another engineering tour, join the queue at T1621."
+      "html": "Course counsellors and Engineering Monopoly are right here. For another tour, queue at T1621."
      },
      {
       "cat": "speak",
@@ -1979,7 +1979,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "We'll start with a short briefing, then discover our labs and visit the SP Industry & Innovation Showcase."
+      "html": "We'll start with a briefing, then Discovery, then SP I&I."
      }
     ]
    },
@@ -1992,17 +1992,17 @@ window.TOUR_SCRIPTS = {
       "cat": "bullets",
       "items": [
        "Welcome to the School of Electrical & Electronic Engineering (EEE).",
-       "Safety: in an emergency, follow us to the nearest exit and assembly area. Please do not touch equipment unless invited."
+       "Safety: nearest exit/assembly area in an emergency. Don't touch equipment unless invited."
       ]
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Play the video and PPT (covers the school, all 8 courses, scholarships and the tour route).</em>"
+      "html": "<em><strong>Action:</strong> Play the video/PPT (school, courses, scholarships, route).</em>"
      },
      {
       "cat": "bullets",
       "items": [
-       "Next: EEE Discovery. We split into 4 groups of 10: DASE, DCPE and DEB visit their rooms at T12 Level 1, and DEEE visits the Biomedical Lab (T12A607).",
+       "Next: EEE Discovery — DASE/DCPE/DEB at T12 Level 1, DEEE at the Biomedical Lab (T12A607).",
        "Questions about any course? Ask us anytime."
       ]
      }
@@ -2015,7 +2015,7 @@ window.TOUR_SCRIPTS = {
     "blocks": [
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Split into 4 groups of 10, one per room. Each guide stays with their group to I&I and back to LT12A.</em>"
+      "html": "<em><strong>Action:</strong> Split into 4 groups of 10, one per room. Guide stays with group through to I&I.</em>"
      },
      {
       "cat": "speak",
@@ -2023,7 +2023,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Introduce yourself: your course, year, and why you chose it.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Introduce yourself — course, year, why you chose it.</em>"
      },
      {
       "cat": "walktalk",
@@ -2068,15 +2068,15 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "That's the end of Discovery. Next, the SP Industry & Innovation Showcase at Eleven Square."
+      "html": "Discovery's done — next, SP I&I at Eleven Square."
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Share a project, lab or module you enjoyed, or what you hope to do for your Year 3 internship.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Share a project/lab you enjoyed, or your Year 3 internship plans.</em>"
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Point out places you pass and what students do there <mark>[fill in route landmarks, e.g. food court, library, study spots]</mark>.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Point out landmarks on the way <mark>[fill in]</mark>.</em>"
      }
     ]
    },
@@ -2092,7 +2092,7 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "Welcome to Eleven Square. This is Year 3: internships and final-year projects with industry."
+       "Welcome to Eleven Square — Year 3 internships and final-year industry projects."
       ]
      },
      {
@@ -2108,7 +2108,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Let each project team present (about 5 min per booth). Encourage students to ask questions.</em>"
+      "html": "<em><strong>Action:</strong> Each booth presents (~5 min). Encourage questions.</em>"
      }
     ]
    },
@@ -2119,19 +2119,19 @@ window.TOUR_SCRIPTS = {
     "blocks": [
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Share about student life: your CCA, friends, or a favourite spot on campus.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Share about student life — your CCA, friends, favourite spot.</em>"
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Ask students which course interests them, and share tips on choosing a course.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Ask which course interests them; share tips on choosing.</em>"
      },
      {
       "cat": "speak",
-      "html": "That's the end of our tour. Here is a small door gift for you."
+      "html": "That's a wrap! Here's a small door gift."
      },
      {
       "cat": "speak",
-      "html": "Thank you! You're all welcome to come back to explore more after your school's programme, and we hope to see you as an SP student!"
+      "html": "Thank you! Feel free to explore more after your programme — hope to see you as an SP student!"
      },
      {
       "cat": "action",
@@ -2198,7 +2198,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "We'll start with a short briefing, then discover our labs and visit the SP Industry & Innovation Showcase."
+      "html": "We'll start with a briefing, then Discovery, then SP I&I."
      }
     ]
    },
@@ -2211,17 +2211,17 @@ window.TOUR_SCRIPTS = {
       "cat": "bullets",
       "items": [
        "Welcome to the School of Electrical & Electronic Engineering (EEE).",
-       "Safety: in an emergency, follow us to the nearest exit and assembly area. Please do not touch equipment unless invited."
+       "Safety: nearest exit/assembly area in an emergency. Don't touch equipment unless invited."
       ]
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Play the video and PPT (covers the school, all 8 courses, scholarships and the tour route).</em>"
+      "html": "<em><strong>Action:</strong> Play the video/PPT (school, courses, scholarships, route).</em>"
      },
      {
       "cat": "bullets",
       "items": [
-       "Next: EEE Discovery. We split into 4 groups of 10: DASE, DCPE and DEB visit their rooms at T12 Level 1, and DEEE visits the Biomedical Lab (T12A607).",
+       "Next: EEE Discovery — DASE/DCPE/DEB at T12 Level 1, DEEE at the Biomedical Lab (T12A607).",
        "Questions about any course? Ask us anytime."
       ]
      }
@@ -2234,7 +2234,7 @@ window.TOUR_SCRIPTS = {
     "blocks": [
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Split into 4 groups of 10, one per room. Each guide stays with their group to I&I and back to LT12A.</em>"
+      "html": "<em><strong>Action:</strong> Split into 4 groups of 10, one per room. Guide stays with group through to I&I.</em>"
      },
      {
       "cat": "speak",
@@ -2242,7 +2242,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Introduce yourself: your course, year, and why you chose it.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Introduce yourself — course, year, why you chose it.</em>"
      },
      {
       "cat": "walktalk",
@@ -2287,15 +2287,15 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "That's the end of Discovery. Next, the SP Industry & Innovation Showcase at Eleven Square."
+      "html": "Discovery's done — next, SP I&I at Eleven Square."
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Share a project, lab or module you enjoyed, or what you hope to do for your Year 3 internship.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Share a project/lab you enjoyed, or your Year 3 internship plans.</em>"
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Point out places you pass and what students do there <mark>[fill in route landmarks, e.g. food court, library, study spots]</mark>.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Point out landmarks on the way <mark>[fill in]</mark>.</em>"
      }
     ]
    },
@@ -2311,7 +2311,7 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "Welcome to Eleven Square. This is Year 3: internships and final-year projects with industry."
+       "Welcome to Eleven Square — Year 3 internships and final-year industry projects."
       ]
      },
      {
@@ -2327,7 +2327,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Let each project team present (about 5 min per booth). Encourage students to ask questions.</em>"
+      "html": "<em><strong>Action:</strong> Each booth presents (~5 min). Encourage questions.</em>"
      }
     ]
    },
@@ -2338,19 +2338,19 @@ window.TOUR_SCRIPTS = {
     "blocks": [
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Share about student life: your CCA, friends, or a favourite spot on campus.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Share about student life — your CCA, friends, favourite spot.</em>"
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Ask students which course interests them, and share tips on choosing a course.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Ask which course interests them; share tips on choosing.</em>"
      },
      {
       "cat": "speak",
-      "html": "That's the end of our tour. Here is a small door gift for you."
+      "html": "That's a wrap! Here's a small door gift."
      },
      {
       "cat": "speak",
-      "html": "Thank you! You're all welcome to come back to explore more after your school's programme, and we hope to see you as an SP student!"
+      "html": "Thank you! Feel free to explore more after your programme — hope to see you as an SP student!"
      },
      {
       "cat": "action",
@@ -2417,7 +2417,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "We'll start with a short briefing, then discover our labs and visit the SP Industry & Innovation Showcase."
+      "html": "We'll start with a briefing, then Discovery, then SP I&I."
      }
     ]
    },
@@ -2430,17 +2430,17 @@ window.TOUR_SCRIPTS = {
       "cat": "bullets",
       "items": [
        "Welcome to the School of Electrical & Electronic Engineering (EEE).",
-       "Safety: in an emergency, follow us to the nearest exit and assembly area. Please do not touch equipment unless invited."
+       "Safety: nearest exit/assembly area in an emergency. Don't touch equipment unless invited."
       ]
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Play the video and PPT (covers the school, all 8 courses, scholarships and the tour route).</em>"
+      "html": "<em><strong>Action:</strong> Play the video/PPT (school, courses, scholarships, route).</em>"
      },
      {
       "cat": "bullets",
       "items": [
-       "Next: EEE Discovery. We split into 4 groups of 10: DASE, DCPE and DEB visit their rooms at T12 Level 1, and DEEE visits the Biomedical Lab (T12A607).",
+       "Next: EEE Discovery — DASE/DCPE/DEB at T12 Level 1, DEEE at the Biomedical Lab (T12A607).",
        "Questions about any course? Ask us anytime."
       ]
      }
@@ -2453,7 +2453,7 @@ window.TOUR_SCRIPTS = {
     "blocks": [
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Split into 4 groups of 10, one per room. Each guide stays with their group to I&I and back to LT12A.</em>"
+      "html": "<em><strong>Action:</strong> Split into 4 groups of 10, one per room. Guide stays with group through to I&I.</em>"
      },
      {
       "cat": "speak",
@@ -2461,7 +2461,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Introduce yourself: your course, year, and why you chose it.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Introduce yourself — course, year, why you chose it.</em>"
      },
      {
       "cat": "walktalk",
@@ -2506,15 +2506,15 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "That's the end of Discovery. Next, the SP Industry & Innovation Showcase at Eleven Square."
+      "html": "Discovery's done — next, SP I&I at Eleven Square."
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Share a project, lab or module you enjoyed, or what you hope to do for your Year 3 internship.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Share a project/lab you enjoyed, or your Year 3 internship plans.</em>"
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Point out places you pass and what students do there <mark>[fill in route landmarks, e.g. food court, library, study spots]</mark>.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Point out landmarks on the way <mark>[fill in]</mark>.</em>"
      }
     ]
    },
@@ -2530,7 +2530,7 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "Welcome to Eleven Square. This is Year 3: internships and final-year projects with industry."
+       "Welcome to Eleven Square — Year 3 internships and final-year industry projects."
       ]
      },
      {
@@ -2546,7 +2546,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Let each project team present (about 5 min per booth). Encourage students to ask questions.</em>"
+      "html": "<em><strong>Action:</strong> Each booth presents (~5 min). Encourage questions.</em>"
      }
     ]
    },
@@ -2557,19 +2557,19 @@ window.TOUR_SCRIPTS = {
     "blocks": [
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Share about student life: your CCA, friends, or a favourite spot on campus.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Share about student life — your CCA, friends, favourite spot.</em>"
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Ask students which course interests them, and share tips on choosing a course.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Ask which course interests them; share tips on choosing.</em>"
      },
      {
       "cat": "speak",
-      "html": "That's the end of our tour. Here is a small door gift for you."
+      "html": "That's a wrap! Here's a small door gift."
      },
      {
       "cat": "speak",
-      "html": "Thank you! You're all welcome to come back to explore more after your school's programme, and we hope to see you as an SP student!"
+      "html": "Thank you! Feel free to explore more after your programme — hope to see you as an SP student!"
      },
      {
       "cat": "action",
@@ -2636,7 +2636,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "We'll start with a short briefing, then discover our labs and visit the SP Industry & Innovation Showcase."
+      "html": "We'll start with a briefing, then Discovery, then SP I&I."
      }
     ]
    },
@@ -2649,17 +2649,17 @@ window.TOUR_SCRIPTS = {
       "cat": "bullets",
       "items": [
        "Welcome to the School of Electrical & Electronic Engineering (EEE).",
-       "Safety: in an emergency, follow us to the nearest exit and assembly area. Please do not touch equipment unless invited."
+       "Safety: nearest exit/assembly area in an emergency. Don't touch equipment unless invited."
       ]
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Play the video and PPT (covers the school, all 8 courses, scholarships and the tour route).</em>"
+      "html": "<em><strong>Action:</strong> Play the video/PPT (school, courses, scholarships, route).</em>"
      },
      {
       "cat": "bullets",
       "items": [
-       "Next: EEE Discovery. We split into 4 groups of 10: DASE, DCPE and DEB visit their rooms at T12 Level 1, and DEEE visits the Biomedical Lab (T12A607).",
+       "Next: EEE Discovery — DASE/DCPE/DEB at T12 Level 1, DEEE at the Biomedical Lab (T12A607).",
        "Questions about any course? Ask us anytime."
       ]
      }
@@ -2672,7 +2672,7 @@ window.TOUR_SCRIPTS = {
     "blocks": [
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Split into 4 groups of 10, one per room. Each guide stays with their group to I&I and back to LT12A.</em>"
+      "html": "<em><strong>Action:</strong> Split into 4 groups of 10, one per room. Guide stays with group through to I&I.</em>"
      },
      {
       "cat": "speak",
@@ -2680,7 +2680,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Introduce yourself: your course, year, and why you chose it.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Introduce yourself — course, year, why you chose it.</em>"
      },
      {
       "cat": "walktalk",
@@ -2725,15 +2725,15 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "That's the end of Discovery. Next, the SP Industry & Innovation Showcase at Eleven Square."
+      "html": "Discovery's done — next, SP I&I at Eleven Square."
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Share a project, lab or module you enjoyed, or what you hope to do for your Year 3 internship.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Share a project/lab you enjoyed, or your Year 3 internship plans.</em>"
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Point out places you pass and what students do there <mark>[fill in route landmarks, e.g. food court, library, study spots]</mark>.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Point out landmarks on the way <mark>[fill in]</mark>.</em>"
      }
     ]
    },
@@ -2749,7 +2749,7 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "Welcome to Eleven Square. This is Year 3: internships and final-year projects with industry."
+       "Welcome to Eleven Square — Year 3 internships and final-year industry projects."
       ]
      },
      {
@@ -2765,7 +2765,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Let each project team present (about 5 min per booth). Encourage students to ask questions.</em>"
+      "html": "<em><strong>Action:</strong> Each booth presents (~5 min). Encourage questions.</em>"
      }
     ]
    },
@@ -2776,19 +2776,19 @@ window.TOUR_SCRIPTS = {
     "blocks": [
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Share about student life: your CCA, friends, or a favourite spot on campus.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Share about student life — your CCA, friends, favourite spot.</em>"
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Ask students which course interests them, and share tips on choosing a course.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Ask which course interests them; share tips on choosing.</em>"
      },
      {
       "cat": "speak",
-      "html": "That's the end of our tour. Here is a small door gift for you."
+      "html": "That's a wrap! Here's a small door gift."
      },
      {
       "cat": "speak",
-      "html": "Thank you! You're all welcome to come back to explore more after your school's programme, and we hope to see you as an SP student!"
+      "html": "Thank you! Feel free to explore more after your programme — hope to see you as an SP student!"
      },
      {
       "cat": "action",
@@ -2856,11 +2856,11 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "We'll start with a short briefing, then discover our labs and visit the SP Industry & Innovation Showcase."
+      "html": "We'll start with a briefing, then Discovery, then SP I&I."
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Introduce yourself: your course, year, and why you chose it.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Introduce yourself — course, year, why you chose it.</em>"
      }
     ]
    },
@@ -2873,12 +2873,12 @@ window.TOUR_SCRIPTS = {
       "cat": "bullets",
       "items": [
        "Welcome to the School of Mechanical & Aeronautical Engineering (MAE).",
-       "Safety: in an emergency, follow us to the nearest exit and assembly area. Please do not touch equipment unless invited."
+       "Safety: nearest exit/assembly area in an emergency. Don't touch equipment unless invited."
       ]
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Play the video and PPT (covers the school, all 8 courses, scholarships and the tour route).</em>"
+      "html": "<em><strong>Action:</strong> Play the video/PPT (school, courses, scholarships, route).</em>"
      },
      {
       "cat": "bullets",
@@ -2896,7 +2896,7 @@ window.TOUR_SCRIPTS = {
     "blocks": [
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Split into 2 groups of 10: one to the DMRO Activity Showcase, the other to the DME Activity Showcase. Each guide stays with their group to I&I and back to W13, AMC.</em>"
+      "html": "<em><strong>Action:</strong> Split into 2 groups of 10 — DMRO / DME showcase. Guide stays with group through to I&I.</em>"
      },
      {
       "cat": "speak",
@@ -2945,15 +2945,15 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "That's the end of Discovery. Next, the SP Industry & Innovation Showcase at Eleven Square."
+      "html": "Discovery's done — next, SP I&I at Eleven Square."
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Share a project, lab or module you enjoyed, or what you hope to do for your Year 3 internship.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Share a project/lab you enjoyed, or your Year 3 internship plans.</em>"
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Point out places you pass and what students do there <mark>[fill in route landmarks, e.g. food court, library, study spots]</mark>.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Point out landmarks on the way <mark>[fill in]</mark>.</em>"
      }
     ]
    },
@@ -2969,7 +2969,7 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "Welcome to Eleven Square. This is Year 3: internships and final-year projects with industry."
+       "Welcome to Eleven Square — Year 3 internships and final-year industry projects."
       ]
      },
      {
@@ -2985,7 +2985,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Let each project team present (about 5 min per booth). Encourage students to ask questions.</em>"
+      "html": "<em><strong>Action:</strong> Each booth presents (~5 min). Encourage questions.</em>"
      }
     ]
    },
@@ -2996,19 +2996,19 @@ window.TOUR_SCRIPTS = {
     "blocks": [
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Share about student life: your CCA, friends, or a favourite spot on campus.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Share about student life — your CCA, friends, favourite spot.</em>"
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Ask students which course interests them, and share tips on choosing a course.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Ask which course interests them; share tips on choosing.</em>"
      },
      {
       "cat": "speak",
-      "html": "That's the end of our tour. Here is a small door gift for you."
+      "html": "That's a wrap! Here's a small door gift."
      },
      {
       "cat": "speak",
-      "html": "Thank you! You're all welcome to come back to explore more after your school's programme, and we hope to see you as an SP student!"
+      "html": "Thank you! Feel free to explore more after your programme — hope to see you as an SP student!"
      },
      {
       "cat": "action",
@@ -3076,11 +3076,11 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "We'll start with a short briefing, then discover our labs and visit the SP Industry & Innovation Showcase."
+      "html": "We'll start with a briefing, then Discovery, then SP I&I."
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Introduce yourself: your course, year, and why you chose it.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Introduce yourself — course, year, why you chose it.</em>"
      }
     ]
    },
@@ -3093,12 +3093,12 @@ window.TOUR_SCRIPTS = {
       "cat": "bullets",
       "items": [
        "Welcome to the School of Mechanical & Aeronautical Engineering (MAE).",
-       "Safety: in an emergency, follow us to the nearest exit and assembly area. Please do not touch equipment unless invited."
+       "Safety: nearest exit/assembly area in an emergency. Don't touch equipment unless invited."
       ]
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Play the video and PPT (covers the school, all 8 courses, scholarships and the tour route).</em>"
+      "html": "<em><strong>Action:</strong> Play the video/PPT (school, courses, scholarships, route).</em>"
      },
      {
       "cat": "bullets",
@@ -3116,7 +3116,7 @@ window.TOUR_SCRIPTS = {
     "blocks": [
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Split into 2 groups of 10: one to the DMRO Activity Showcase, the other to the DME Activity Showcase. Each guide stays with their group to I&I and back to W13, AMC.</em>"
+      "html": "<em><strong>Action:</strong> Split into 2 groups of 10 — DMRO / DME showcase. Guide stays with group through to I&I.</em>"
      },
      {
       "cat": "speak",
@@ -3165,15 +3165,15 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "That's the end of Discovery. Next, the SP Industry & Innovation Showcase at Eleven Square."
+      "html": "Discovery's done — next, SP I&I at Eleven Square."
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Share a project, lab or module you enjoyed, or what you hope to do for your Year 3 internship.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Share a project/lab you enjoyed, or your Year 3 internship plans.</em>"
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Point out places you pass and what students do there <mark>[fill in route landmarks, e.g. food court, library, study spots]</mark>.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Point out landmarks on the way <mark>[fill in]</mark>.</em>"
      }
     ]
    },
@@ -3189,7 +3189,7 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "Welcome to Eleven Square. This is Year 3: internships and final-year projects with industry."
+       "Welcome to Eleven Square — Year 3 internships and final-year industry projects."
       ]
      },
      {
@@ -3205,7 +3205,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Let each project team present (about 5 min per booth). Encourage students to ask questions.</em>"
+      "html": "<em><strong>Action:</strong> Each booth presents (~5 min). Encourage questions.</em>"
      }
     ]
    },
@@ -3216,19 +3216,19 @@ window.TOUR_SCRIPTS = {
     "blocks": [
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Share about student life: your CCA, friends, or a favourite spot on campus.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Share about student life — your CCA, friends, favourite spot.</em>"
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Ask students which course interests them, and share tips on choosing a course.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Ask which course interests them; share tips on choosing.</em>"
      },
      {
       "cat": "speak",
-      "html": "That's the end of our tour. Here is a small door gift for you."
+      "html": "That's a wrap! Here's a small door gift."
      },
      {
       "cat": "speak",
-      "html": "Thank you! You're all welcome to come back to explore more after your school's programme, and we hope to see you as an SP student!"
+      "html": "Thank you! Feel free to explore more after your programme — hope to see you as an SP student!"
      },
      {
       "cat": "action",
@@ -3296,11 +3296,11 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "We'll start with a short briefing, then discover our labs and visit the SP Industry & Innovation Showcase."
+      "html": "We'll start with a briefing, then Discovery, then SP I&I."
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Introduce yourself: your course, year, and why you chose it.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Introduce yourself — course, year, why you chose it.</em>"
      }
     ]
    },
@@ -3313,12 +3313,12 @@ window.TOUR_SCRIPTS = {
       "cat": "bullets",
       "items": [
        "Welcome to the Aerohub, home of SP's Diploma in Aeronautical Engineering (DARE).",
-       "Safety: in an emergency, follow us to the nearest exit and assembly area. Please do not touch equipment unless invited."
+       "Safety: nearest exit/assembly area in an emergency. Don't touch equipment unless invited."
       ]
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Play the video and PPT (covers the school, all 8 courses, scholarships and the tour route).</em>"
+      "html": "<em><strong>Action:</strong> Play the video/PPT (school, courses, scholarships, route).</em>"
      },
      {
       "cat": "bullets",
@@ -3336,7 +3336,7 @@ window.TOUR_SCRIPTS = {
     "blocks": [
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Split into 2 groups of 10: the Hangar-first group goes into the hangar, the Drone-first group goes to the drone course outside. Swap after about 4 min. Each guide stays with their group to I&I and back to T18A210.</em>"
+      "html": "<em><strong>Action:</strong> Split into 2 groups of 10 — Hangar-first / Drone-first, swap after ~4 min. Guide stays with group through to I&I.</em>"
      },
      {
       "cat": "speak",
@@ -3405,15 +3405,15 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "That's the end of Discovery. Next, the SP Industry & Innovation Showcase at Eleven Square."
+      "html": "Discovery's done — next, SP I&I at Eleven Square."
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Share a project, lab or module you enjoyed, or what you hope to do for your Year 3 internship.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Share a project/lab you enjoyed, or your Year 3 internship plans.</em>"
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Point out places you pass and what students do there <mark>[fill in route landmarks, e.g. food court, library, study spots]</mark>.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Point out landmarks on the way <mark>[fill in]</mark>.</em>"
      }
     ]
    },
@@ -3429,7 +3429,7 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "Welcome to Eleven Square. This is Year 3: internships and final-year projects with industry."
+       "Welcome to Eleven Square — Year 3 internships and final-year industry projects."
       ]
      },
      {
@@ -3445,7 +3445,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Let each project team present (about 5 min per booth). Encourage students to ask questions.</em>"
+      "html": "<em><strong>Action:</strong> Each booth presents (~5 min). Encourage questions.</em>"
      }
     ]
    },
@@ -3456,19 +3456,19 @@ window.TOUR_SCRIPTS = {
     "blocks": [
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Share about student life: your CCA, friends, or a favourite spot on campus.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Share about student life — your CCA, friends, favourite spot.</em>"
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Ask students which course interests them, and share tips on choosing a course.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Ask which course interests them; share tips on choosing.</em>"
      },
      {
       "cat": "speak",
-      "html": "That's the end of our tour. Here is a small door gift for you."
+      "html": "That's a wrap! Here's a small door gift."
      },
      {
       "cat": "speak",
-      "html": "Thank you! You're all welcome to come back to explore more after your school's programme, and we hope to see you as an SP student!"
+      "html": "Thank you! Feel free to explore more after your programme — hope to see you as an SP student!"
      },
      {
       "cat": "action",
@@ -3543,11 +3543,11 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "We'll start with a short briefing, then discover our labs and visit the SP Industry & Innovation Showcase."
+      "html": "We'll start with a briefing, then Discovery, then SP I&I."
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Introduce yourself: your course, year, and why you chose it.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Introduce yourself — course, year, why you chose it.</em>"
      }
     ]
    },
@@ -3560,12 +3560,12 @@ window.TOUR_SCRIPTS = {
       "cat": "bullets",
       "items": [
        "Welcome to the Aerohub, home of SP's Diploma in Aeronautical Engineering (DARE).",
-       "Safety: in an emergency, follow us to the nearest exit and assembly area. Please do not touch equipment unless invited."
+       "Safety: nearest exit/assembly area in an emergency. Don't touch equipment unless invited."
       ]
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Play the video and PPT (covers the school, all 8 courses, scholarships and the tour route).</em>"
+      "html": "<em><strong>Action:</strong> Play the video/PPT (school, courses, scholarships, route).</em>"
      },
      {
       "cat": "bullets",
@@ -3583,7 +3583,7 @@ window.TOUR_SCRIPTS = {
     "blocks": [
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Split into 2 groups of 10: the Hangar-first group goes into the hangar, the Drone-first group goes to the drone course outside. Swap after about 4 min. Each guide stays with their group to I&I and back to T18A210.</em>"
+      "html": "<em><strong>Action:</strong> Split into 2 groups of 10 — Hangar-first / Drone-first, swap after ~4 min. Guide stays with group through to I&I.</em>"
      },
      {
       "cat": "speak",
@@ -3652,15 +3652,15 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "That's the end of Discovery. Next, the SP Industry & Innovation Showcase at Eleven Square."
+      "html": "Discovery's done — next, SP I&I at Eleven Square."
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Share a project, lab or module you enjoyed, or what you hope to do for your Year 3 internship.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Share a project/lab you enjoyed, or your Year 3 internship plans.</em>"
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Point out places you pass and what students do there <mark>[fill in route landmarks, e.g. food court, library, study spots]</mark>.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Point out landmarks on the way <mark>[fill in]</mark>.</em>"
      }
     ]
    },
@@ -3676,7 +3676,7 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "Welcome to Eleven Square. This is Year 3: internships and final-year projects with industry."
+       "Welcome to Eleven Square — Year 3 internships and final-year industry projects."
       ]
      },
      {
@@ -3692,7 +3692,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Let each project team present (about 5 min per booth). Encourage students to ask questions.</em>"
+      "html": "<em><strong>Action:</strong> Each booth presents (~5 min). Encourage questions.</em>"
      }
     ]
    },
@@ -3703,19 +3703,19 @@ window.TOUR_SCRIPTS = {
     "blocks": [
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Share about student life: your CCA, friends, or a favourite spot on campus.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Share about student life — your CCA, friends, favourite spot.</em>"
      },
      {
       "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Ask students which course interests them, and share tips on choosing a course.</em>"
+      "html": "<em><strong>Walk & Talk:</strong> Ask which course interests them; share tips on choosing.</em>"
      },
      {
       "cat": "speak",
-      "html": "That's the end of our tour. Here is a small door gift for you."
+      "html": "That's a wrap! Here's a small door gift."
      },
      {
       "cat": "speak",
-      "html": "Thank you! You're all welcome to come back to explore more after your school's programme, and we hope to see you as an SP student!"
+      "html": "Thank you! Feel free to explore more after your programme — hope to see you as an SP student!"
      },
      {
       "cat": "action",
