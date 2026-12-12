@@ -216,7 +216,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Each booth presents (~5 min). Encourage questions.</em>"
+      "html": "<em><strong>Action:</strong> At each booth, have the project members explain their project (~5 min). Encourage questions.</em>"
      }
     ]
    },
@@ -498,7 +498,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Each booth presents (~5 min). Encourage questions.</em>"
+      "html": "<em><strong>Action:</strong> At each booth, have the project members explain their project (~5 min). Encourage questions.</em>"
      }
     ]
    },
@@ -735,7 +735,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Each booth presents (~5 min). Encourage questions.</em>"
+      "html": "<em><strong>Action:</strong> At each booth, have the project members explain their project (~5 min). Encourage questions.</em>"
      }
     ]
    },
@@ -965,7 +965,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Each booth presents (~5 min). Encourage questions.</em>"
+      "html": "<em><strong>Action:</strong> At each booth, have the project members explain their project (~5 min). Encourage questions.</em>"
      }
     ]
    },
@@ -1195,7 +1195,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Each booth presents (~5 min). Encourage questions.</em>"
+      "html": "<em><strong>Action:</strong> At each booth, have the project members explain their project (~5 min). Encourage questions.</em>"
      }
     ]
    },
@@ -1425,7 +1425,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Each booth presents (~5 min). Encourage questions.</em>"
+      "html": "<em><strong>Action:</strong> At each booth, have the project members explain their project (~5 min). Encourage questions.</em>"
      }
     ]
    },
@@ -1655,7 +1655,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Each booth presents (~5 min). Encourage questions.</em>"
+      "html": "<em><strong>Action:</strong> At each booth, have the project members explain their project (~5 min). Encourage questions.</em>"
      }
     ]
    },
@@ -1885,7 +1885,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Each booth presents (~5 min). Encourage questions.</em>"
+      "html": "<em><strong>Action:</strong> At each booth, have the project members explain their project (~5 min). Encourage questions.</em>"
      }
     ]
    },
@@ -2108,7 +2108,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Each booth presents (~5 min). Encourage questions.</em>"
+      "html": "<em><strong>Action:</strong> At each booth, have the project members explain their project (~5 min). Encourage questions.</em>"
      }
     ]
    },
@@ -2327,7 +2327,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Each booth presents (~5 min). Encourage questions.</em>"
+      "html": "<em><strong>Action:</strong> At each booth, have the project members explain their project (~5 min). Encourage questions.</em>"
      }
     ]
    },
@@ -2546,7 +2546,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Each booth presents (~5 min). Encourage questions.</em>"
+      "html": "<em><strong>Action:</strong> At each booth, have the project members explain their project (~5 min). Encourage questions.</em>"
      }
     ]
    },
@@ -2765,7 +2765,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Each booth presents (~5 min). Encourage questions.</em>"
+      "html": "<em><strong>Action:</strong> At each booth, have the project members explain their project (~5 min). Encourage questions.</em>"
      }
     ]
    },
@@ -2985,7 +2985,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Each booth presents (~5 min). Encourage questions.</em>"
+      "html": "<em><strong>Action:</strong> At each booth, have the project members explain their project (~5 min). Encourage questions.</em>"
      }
     ]
    },
@@ -3205,7 +3205,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Each booth presents (~5 min). Encourage questions.</em>"
+      "html": "<em><strong>Action:</strong> At each booth, have the project members explain their project (~5 min). Encourage questions.</em>"
      }
     ]
    },
@@ -3445,7 +3445,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Each booth presents (~5 min). Encourage questions.</em>"
+      "html": "<em><strong>Action:</strong> At each booth, have the project members explain their project (~5 min). Encourage questions.</em>"
      }
     ]
    },
@@ -3692,7 +3692,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Each booth presents (~5 min). Encourage questions.</em>"
+      "html": "<em><strong>Action:</strong> At each booth, have the project members explain their project (~5 min). Encourage questions.</em>"
      }
     ]
    },
