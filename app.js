@@ -106,7 +106,6 @@
     var html = '';
     html += crumbs([{ label: t.label }]);
     html += '<h1>' + esc(t.icon) + ' ' + esc(t.label) + '</h1>';
-    html += '<p class="lede">' + esc(t.intro) + '</p>';
     html += '<div class="card-grid">';
     t.groups.forEach(function (g) {
       html += '<a class="pick-card tint-' + g.tint + '" href="#/' + typeId + '/' + g.id + '">';
