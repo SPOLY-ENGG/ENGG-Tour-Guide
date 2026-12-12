@@ -6,7 +6,7 @@ window.TOUR_SCRIPTS = {
   "meta": {
    "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
    "Tour Size": "40 (max)",
-   "Frequency": "Every 30 min, 16 runs (1000–1730 hrs)",
+   "Frequency": "Every 30 min, 15 runs (1000–1700 hrs)",
    "Duration": "30–40 min (Briefing + Discovery), then SP I&I",
    "Route": "T1621 → Briefing @ T18A405 → Aero Discovery @ L4 & L2 Hangar → SP I&I @ T11SQ → T1621"
   },
@@ -288,7 +288,7 @@ window.TOUR_SCRIPTS = {
   "meta": {
    "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
    "Tour Size": "40 (max)",
-   "Frequency": "Every 30 min, 16 runs (1000–1730 hrs)",
+   "Frequency": "Every 30 min, 15 runs (1000–1700 hrs)",
    "Duration": "30–40 min (Briefing + Discovery), then SP I&I",
    "Route": "T1621 → Briefing @ T18A405 → Aero Discovery @ L4 & L2 Hangar → SP I&I @ T11SQ → T1621"
   },
@@ -570,7 +570,7 @@ window.TOUR_SCRIPTS = {
   "meta": {
    "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
    "Tour Size": "25 (max)",
-   "Frequency": "Every 30 min, 16 runs (1000–1730 hrs)",
+   "Frequency": "Every 30 min, 15 runs (1000–1700 hrs)",
    "Duration": "30–40 min (Briefing + Discovery), then SP I&I",
    "Route": "T1621 → Briefing @ LT12C → EEE Discovery @ T12 Level 1 → SP I&I @ T11SQ → T1621"
   },
@@ -800,7 +800,7 @@ window.TOUR_SCRIPTS = {
   "meta": {
    "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
    "Tour Size": "25 (max)",
-   "Frequency": "Every 30 min, 16 runs (1000–1730 hrs)",
+   "Frequency": "Every 30 min, 15 runs (1000–1700 hrs)",
    "Duration": "30–40 min (Briefing + Discovery), then SP I&I",
    "Route": "T1621 → Briefing @ LT12C → EEE Discovery @ T12 Level 1 → SP I&I @ T11SQ → T1621"
   },
@@ -1030,7 +1030,7 @@ window.TOUR_SCRIPTS = {
   "meta": {
    "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
    "Tour Size": "25 (max)",
-   "Frequency": "Every 30 min, 16 runs (1000–1730 hrs)",
+   "Frequency": "Every 30 min, 15 runs (1000–1700 hrs)",
    "Duration": "30–40 min (Briefing + Discovery), then SP I&I",
    "Route": "T1621 → Briefing @ LT12C → EEE Discovery @ T12 Level 1 → SP I&I @ T11SQ → T1621"
   },
@@ -1260,7 +1260,7 @@ window.TOUR_SCRIPTS = {
   "meta": {
    "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
    "Tour Size": "25 (max)",
-   "Frequency": "Every 30 min, 16 runs (1000–1730 hrs)",
+   "Frequency": "Every 30 min, 15 runs (1000–1700 hrs)",
    "Duration": "30–40 min (Briefing + Discovery), then SP I&I",
    "Route": "T1621 → Briefing @ LT12C → EEE Discovery @ T12 Level 1 → SP I&I @ T11SQ → T1621"
   },
@@ -1490,7 +1490,7 @@ window.TOUR_SCRIPTS = {
   "meta": {
    "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
    "Tour Size": "25 (max)",
-   "Frequency": "Every 30 min, 16 runs (1000–1730 hrs)",
+   "Frequency": "Every 30 min, 15 runs (1000–1700 hrs)",
    "Duration": "30–40 min (Briefing + Discovery), then SP I&I",
    "Route": "T1621 → Briefing @ AMC → MAE Discovery @ AMC → SP I&I @ T11SQ → T1621"
   },
@@ -1720,7 +1720,7 @@ window.TOUR_SCRIPTS = {
   "meta": {
    "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
    "Tour Size": "25 (max)",
-   "Frequency": "Every 30 min, 16 runs (1000–1730 hrs)",
+   "Frequency": "Every 30 min, 15 runs (1000–1700 hrs)",
    "Duration": "30–40 min (Briefing + Discovery), then SP I&I",
    "Route": "T1621 → Briefing @ AMC → MAE Discovery @ AMC → SP I&I @ T11SQ → T1621"
   },
