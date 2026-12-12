@@ -202,14 +202,6 @@
     html += factsStrip(script.meta, sg.key);
     html += '</div>';
 
-    if (script.quickNotes && script.quickNotes.length) {
-      html += '<div class="quick-notes"><h2>Ambassador Quick Notes</h2><ul>';
-      script.quickNotes.forEach(function (qn, qi) {
-        html += '<li' + edAttr({ ep: 'quicknote', 'ep-idx': qi, 'ep-script': sg.key }) + '>' + qn + '</li>';
-      });
-      html += '</ul></div>';
-    }
-
     (script.steps || []).forEach(function (step, i) {
       html += renderStep(step, i, sg.key);
     });
@@ -282,9 +274,6 @@
       return;
     } else if (kind === 'fact') {
       script.meta[el.getAttribute('data-ep-key')] = el.textContent.trim();
-      saveScriptOverride(scriptKey, script);
-    } else if (kind === 'quicknote') {
-      script.quickNotes[+el.getAttribute('data-ep-idx')] = el.innerHTML;
       saveScriptOverride(scriptKey, script);
     } else if (kind === 'step-venue') {
       script.steps[+el.getAttribute('data-ep-step')].venue = el.textContent.trim();
