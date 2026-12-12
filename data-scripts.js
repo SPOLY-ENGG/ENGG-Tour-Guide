@@ -2,7 +2,7 @@
 // Do not hand-edit — regenerate from the source docs if content changes.
 window.TOUR_SCRIPTS = {
  "Public - Aero Discovery - L2-first Group": {
-  "title": "Aero Discovery Tour (DARE • DASE) – Aerohub T18A405 → L4 & L2 (swap) → SP I&I (T11SQ) → T1621 – L2-first Group",
+  "title": "Aero Discovery Tour (DARE • DASE) – Aerohub T18A405 → L4 & L2 (swap) → SP I&I (T11SQ) → T1621",
   "meta": {
    "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
    "Tour Size": "40 (max)",
@@ -284,7 +284,7 @@ window.TOUR_SCRIPTS = {
   ]
  },
  "Public - Aero Discovery - L4-first Group": {
-  "title": "Aero Discovery Tour (DARE • DASE) – Aerohub T18A405 → L4 & L2 (swap) → SP I&I (T11SQ) → T1621 – L4-first Group",
+  "title": "Aero Discovery Tour (DARE • DASE) – Aerohub T18A405 → L4 & L2 (swap) → SP I&I (T11SQ) → T1621",
   "meta": {
    "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
    "Tour Size": "40 (max)",
@@ -566,7 +566,7 @@ window.TOUR_SCRIPTS = {
   ]
  },
  "Public - EEE Discovery - DASE Group": {
-  "title": "EEE Discovery Tour (DEEE • DCPE • DEB • DASE) – LT12C → T12 Level 1 → SP I&I (T11SQ) → T1621 – DASE Group",
+  "title": "EEE Discovery Tour (DEEE • DCPE • DEB • DASE) – LT12C → T12 Level 1 → SP I&I (T11SQ) → T1621",
   "meta": {
    "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
    "Tour Size": "25 (max)",
@@ -796,7 +796,7 @@ window.TOUR_SCRIPTS = {
   ]
  },
  "Public - EEE Discovery - DCPE Group": {
-  "title": "EEE Discovery Tour (DEEE • DCPE • DEB • DASE) – LT12C → T12 Level 1 → SP I&I (T11SQ) → T1621 – DCPE Group",
+  "title": "EEE Discovery Tour (DEEE • DCPE • DEB • DASE) – LT12C → T12 Level 1 → SP I&I (T11SQ) → T1621",
   "meta": {
    "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
    "Tour Size": "25 (max)",
@@ -1026,7 +1026,7 @@ window.TOUR_SCRIPTS = {
   ]
  },
  "Public - EEE Discovery - DEB Group": {
-  "title": "EEE Discovery Tour (DEEE • DCPE • DEB • DASE) – LT12C → T12 Level 1 → SP I&I (T11SQ) → T1621 – DEB Group",
+  "title": "EEE Discovery Tour (DEEE • DCPE • DEB • DASE) – LT12C → T12 Level 1 → SP I&I (T11SQ) → T1621",
   "meta": {
    "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
    "Tour Size": "25 (max)",
@@ -1256,7 +1256,7 @@ window.TOUR_SCRIPTS = {
   ]
  },
  "Public - EEE Discovery - DEEE Group": {
-  "title": "EEE Discovery Tour (DEEE • DCPE • DEB • DASE) – LT12C → T12 Level 1 → SP I&I (T11SQ) → T1621 – DEEE Group",
+  "title": "EEE Discovery Tour (DEEE • DCPE • DEB • DASE) – LT12C → T12 Level 1 → SP I&I (T11SQ) → T1621",
   "meta": {
    "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
    "Tour Size": "25 (max)",
@@ -1486,7 +1486,7 @@ window.TOUR_SCRIPTS = {
   ]
  },
  "Public - MAE Discovery - DME Group": {
-  "title": "MAE Discovery Tour (DMRO • DME • CEP) – Advanced Manufacturing Centre (W13) → SP I&I (T11SQ) → T1621 – DME Group",
+  "title": "MAE Discovery Tour (DMRO • DME • CEP) – Advanced Manufacturing Centre (W13) → SP I&I (T11SQ) → T1621",
   "meta": {
    "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
    "Tour Size": "25 (max)",
@@ -1716,7 +1716,7 @@ window.TOUR_SCRIPTS = {
   ]
  },
  "Public - MAE Discovery - DMRO Group": {
-  "title": "MAE Discovery Tour (DMRO • DME • CEP) – Advanced Manufacturing Centre (W13) → SP I&I (T11SQ) → T1621 – DMRO Group",
+  "title": "MAE Discovery Tour (DMRO • DME • CEP) – Advanced Manufacturing Centre (W13) → SP I&I (T11SQ) → T1621",
   "meta": {
    "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
    "Tour Size": "25 (max)",
@@ -1946,7 +1946,7 @@ window.TOUR_SCRIPTS = {
   ]
  },
  "Sec - Tour S1 - EEE Discovery - DASE Group": {
-  "title": "Tour S1: EEE Discovery (DEEE • DCPE • DEB • DASE) – LT12A → T12 Level 1 → SP I&I – DASE Group",
+  "title": "Tour S1: EEE Discovery (DEEE • DCPE • DEB • DASE) – LT12A → T12 Level 1 → SP I&I",
   "meta": {
    "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
    "Tour Size": "40 (4 groups of 10; 1 group per Discovery room and for I&I)",
@@ -2165,7 +2165,7 @@ window.TOUR_SCRIPTS = {
   ]
  },
  "Sec - Tour S1 - EEE Discovery - DCPE Group": {
-  "title": "Tour S1: EEE Discovery (DEEE • DCPE • DEB • DASE) – LT12A → T12 Level 1 → SP I&I – DCPE Group",
+  "title": "Tour S1: EEE Discovery (DEEE • DCPE • DEB • DASE) – LT12A → T12 Level 1 → SP I&I",
   "meta": {
    "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
    "Tour Size": "40 (4 groups of 10; 1 group per Discovery room and for I&I)",
@@ -2384,7 +2384,7 @@ window.TOUR_SCRIPTS = {
   ]
  },
  "Sec - Tour S1 - EEE Discovery - DEB Group": {
-  "title": "Tour S1: EEE Discovery (DEEE • DCPE • DEB • DASE) – LT12A → T12 Level 1 → SP I&I – DEB Group",
+  "title": "Tour S1: EEE Discovery (DEEE • DCPE • DEB • DASE) – LT12A → T12 Level 1 → SP I&I",
   "meta": {
    "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
    "Tour Size": "40 (4 groups of 10; 1 group per Discovery room and for I&I)",
@@ -2603,7 +2603,7 @@ window.TOUR_SCRIPTS = {
   ]
  },
  "Sec - Tour S1 - EEE Discovery - DEEE Group": {
-  "title": "Tour S1: EEE Discovery (DEEE • DCPE • DEB • DASE) – LT12A → T12A607 Biomedical Lab → SP I&I – DEEE Group",
+  "title": "Tour S1: EEE Discovery (DEEE • DCPE • DEB • DASE) – LT12A → T12A607 Biomedical Lab → SP I&I",
   "meta": {
    "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
    "Tour Size": "40 (4 groups of 10; 1 group per Discovery room and for I&I)",
@@ -2822,7 +2822,7 @@ window.TOUR_SCRIPTS = {
   ]
  },
  "Sec - Tour S2 - MAE Discovery - DME Group": {
-  "title": "Tour S2: MAE Discovery (DMRO • DME) – AMC (W13) → SP I&I – DME Group",
+  "title": "Tour S2: MAE Discovery (DMRO • DME) – AMC (W13) → SP I&I",
   "meta": {
    "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
    "Tour Size": "20 (split into 2 groups of 10: 1 group per showcase and for I&I)",
@@ -3042,7 +3042,7 @@ window.TOUR_SCRIPTS = {
   ]
  },
  "Sec - Tour S2 - MAE Discovery - DMRO Group": {
-  "title": "Tour S2: MAE Discovery (DMRO • DME) – AMC (W13) → SP I&I – DMRO Group",
+  "title": "Tour S2: MAE Discovery (DMRO • DME) – AMC (W13) → SP I&I",
   "meta": {
    "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
    "Tour Size": "20 (split into 2 groups of 10: 1 group per showcase and for I&I)",
@@ -3262,7 +3262,7 @@ window.TOUR_SCRIPTS = {
   ]
  },
  "Sec - Tour S3 - DARE Discovery - Drone-first Group": {
-  "title": "Tour S3: DARE Discovery – Aerohub L2 (T18A210) → Hangar & Drone Course → SP I&I – Drone-first Group",
+  "title": "Tour S3: DARE Discovery – Aerohub L2 (T18A210) → Hangar & Drone Course → SP I&I",
   "meta": {
    "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
    "Tour Size": "20 (split into 2 groups of 10; groups swap at L2 and go to their own I&I booths)",
@@ -3509,7 +3509,7 @@ window.TOUR_SCRIPTS = {
   ]
  },
  "Sec - Tour S3 - DARE Discovery - Hangar-first Group": {
-  "title": "Tour S3: DARE Discovery – Aerohub L2 (T18A210) → Hangar & Drone Course → SP I&I – Hangar-first Group",
+  "title": "Tour S3: DARE Discovery – Aerohub L2 (T18A210) → Hangar & Drone Course → SP I&I",
   "meta": {
    "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
    "Tour Size": "20 (split into 2 groups of 10; groups swap at L2 and go to their own I&I booths)",
