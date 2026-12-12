@@ -88,14 +88,12 @@
   function renderHome() {
     var html = '';
     html += '<h1>🛫 SPOH 2027 — Engineering Tour Guide</h1>';
-    html += '<p class="lede">Pick which kind of tour you’re guiding today to get the tour info, step-by-step script and ambassador notes for your assigned sub-group.</p>';
     html += '<div class="type-grid">';
     ['public', 'sec'].forEach(function (typeId) {
       var t = STRUCTURE[typeId];
       html += '<a class="type-card tint-' + (t.tint || 1) + '" href="#/' + typeId + '">';
       html += '<span class="icon">' + t.icon + '</span>';
       html += '<h2>' + esc(t.label) + '</h2>';
-      html += '<p>' + esc(t.intro) + '</p>';
       html += '</a>';
     });
     html += '</div>';
