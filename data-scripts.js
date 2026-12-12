@@ -12,7 +12,7 @@ window.TOUR_SCRIPTS = {
   },
   "quickNotes": [
    "<strong>Your group:</strong> L2-first group → L2 Hangar + drone course → L4 Flight Simulator → SP I&I (your 2 booths) → T1621.",
-   "Pick up at the Tour pull-up banner, T1621 (or Auditorium Lounge). Allow 5–10 min to walk over.",
+   "Pick up at T1621 (or Auditorium Lounge). Allow 5–10 min to walk over.",
    "Walk-ins at the Aerohub: invite them to wait for the next briefing, then join the group for Aero Discovery.",
    "After the briefing, split into <strong>2 groups</strong> that <strong>swap halfway</strong>: the L4-first group does the <strong>L4 Flight Simulator</strong> (T18A405) then the <strong>L2 Hangar</strong> (T18A212) and drone course; the L2-first group does the reverse. Each guide stays with their group to I&I and back to T1621.",
    "At SP I&I, take your group to the <strong>L2-first group's 2 booths</strong> (see I&I row), about 5 min each.",
@@ -26,7 +26,7 @@ window.TOUR_SCRIPTS = {
     "blocks": [
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Collect group at the Tour pull-up banner, T1621. Headcount.</em>"
+      "html": "<em><strong>Action:</strong> Collect group at T1621. Headcount.</em>"
      },
      {
       "cat": "speak",
@@ -243,7 +243,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "Our course counsellors and Engineering Monopoly are right here. For another engineering tour, join the queue at the Tour pull-up banner."
+      "html": "Our course counsellors and Engineering Monopoly are right here. For another engineering tour, join the queue at T1621."
      },
      {
       "cat": "speak",
@@ -294,7 +294,7 @@ window.TOUR_SCRIPTS = {
   },
   "quickNotes": [
    "<strong>Your group:</strong> L4-first group → L4 Flight Simulator → L2 Hangar + drone course → SP I&I (your 2 booths) → T1621.",
-   "Pick up at the Tour pull-up banner, T1621 (or Auditorium Lounge). Allow 5–10 min to walk over.",
+   "Pick up at T1621 (or Auditorium Lounge). Allow 5–10 min to walk over.",
    "Walk-ins at the Aerohub: invite them to wait for the next briefing, then join the group for Aero Discovery.",
    "After the briefing, split into <strong>2 groups</strong> that <strong>swap halfway</strong>: the L4-first group does the <strong>L4 Flight Simulator</strong> (T18A405) then the <strong>L2 Hangar</strong> (T18A212) and drone course; the L2-first group does the reverse. Each guide stays with their group to I&I and back to T1621.",
    "At SP I&I, take your group to the <strong>L4-first group's 2 booths</strong> (see I&I row), about 5 min each.",
@@ -308,7 +308,7 @@ window.TOUR_SCRIPTS = {
     "blocks": [
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Collect group at the Tour pull-up banner, T1621. Headcount.</em>"
+      "html": "<em><strong>Action:</strong> Collect group at T1621. Headcount.</em>"
      },
      {
       "cat": "speak",
@@ -525,7 +525,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "Our course counsellors and Engineering Monopoly are right here. For another engineering tour, join the queue at the Tour pull-up banner."
+      "html": "Our course counsellors and Engineering Monopoly are right here. For another engineering tour, join the queue at T1621."
      },
      {
       "cat": "speak",
@@ -576,7 +576,7 @@ window.TOUR_SCRIPTS = {
   },
   "quickNotes": [
    "<strong>Your group:</strong> DASE group → DASE Discovery (T12101A) → SP I&I (your 2 booths) → T1621.",
-   "Pick up at the Tour pull-up banner, T1621 (or Auditorium Lounge). Allow 5–10 min to walk over.",
+   "Pick up at T1621 (or Auditorium Lounge). Allow 5–10 min to walk over.",
    "Walk-ins at T12 Level 1: invite them to wait for the next briefing, then split the group into 4 groups, one group per room.",
    "Discovery rooms: <strong>DASE</strong> T12101A, <strong>DCPE</strong> T12101B, <strong>DEB</strong> T12101C, <strong>DEEE</strong> T12101D. Each room takes guided groups and walk-ins.",
    "At SP I&I, take your group to the <strong>DASE group's 2 booths</strong> (see I&I row), about 5 min each.",
@@ -590,7 +590,7 @@ window.TOUR_SCRIPTS = {
     "blocks": [
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Collect group at the Tour pull-up banner, T1621. Headcount.</em>"
+      "html": "<em><strong>Action:</strong> Collect group at T1621. Headcount.</em>"
      },
      {
       "cat": "speak",
@@ -762,7 +762,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "Our course counsellors and Engineering Monopoly are right here. For another engineering tour, join the queue at the Tour pull-up banner."
+      "html": "Our course counsellors and Engineering Monopoly are right here. For another engineering tour, join the queue at T1621."
      },
      {
       "cat": "speak",
@@ -806,7 +806,7 @@ window.TOUR_SCRIPTS = {
   },
   "quickNotes": [
    "<strong>Your group:</strong> DCPE group → DCPE Discovery (T12101B) → SP I&I (your 2 booths) → T1621.",
-   "Pick up at the Tour pull-up banner, T1621 (or Auditorium Lounge). Allow 5–10 min to walk over.",
+   "Pick up at T1621 (or Auditorium Lounge). Allow 5–10 min to walk over.",
    "Walk-ins at T12 Level 1: invite them to wait for the next briefing, then split the group into 4 groups, one group per room.",
    "Discovery rooms: <strong>DASE</strong> T12101A, <strong>DCPE</strong> T12101B, <strong>DEB</strong> T12101C, <strong>DEEE</strong> T12101D. Each room takes guided groups and walk-ins.",
    "At SP I&I, take your group to the <strong>DCPE group's 2 booths</strong> (see I&I row), about 5 min each.",
@@ -820,7 +820,7 @@ window.TOUR_SCRIPTS = {
     "blocks": [
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Collect group at the Tour pull-up banner, T1621. Headcount.</em>"
+      "html": "<em><strong>Action:</strong> Collect group at T1621. Headcount.</em>"
      },
      {
       "cat": "speak",
@@ -992,7 +992,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "Our course counsellors and Engineering Monopoly are right here. For another engineering tour, join the queue at the Tour pull-up banner."
+      "html": "Our course counsellors and Engineering Monopoly are right here. For another engineering tour, join the queue at T1621."
      },
      {
       "cat": "speak",
@@ -1036,7 +1036,7 @@ window.TOUR_SCRIPTS = {
   },
   "quickNotes": [
    "<strong>Your group:</strong> DEB group → DEB Discovery (T12101C) → SP I&I (your 2 booths) → T1621.",
-   "Pick up at the Tour pull-up banner, T1621 (or Auditorium Lounge). Allow 5–10 min to walk over.",
+   "Pick up at T1621 (or Auditorium Lounge). Allow 5–10 min to walk over.",
    "Walk-ins at T12 Level 1: invite them to wait for the next briefing, then split the group into 4 groups, one group per room.",
    "Discovery rooms: <strong>DASE</strong> T12101A, <strong>DCPE</strong> T12101B, <strong>DEB</strong> T12101C, <strong>DEEE</strong> T12101D. Each room takes guided groups and walk-ins.",
    "At SP I&I, take your group to the <strong>DEB group's 2 booths</strong> (see I&I row), about 5 min each.",
@@ -1050,7 +1050,7 @@ window.TOUR_SCRIPTS = {
     "blocks": [
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Collect group at the Tour pull-up banner, T1621. Headcount.</em>"
+      "html": "<em><strong>Action:</strong> Collect group at T1621. Headcount.</em>"
      },
      {
       "cat": "speak",
@@ -1222,7 +1222,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "Our course counsellors and Engineering Monopoly are right here. For another engineering tour, join the queue at the Tour pull-up banner."
+      "html": "Our course counsellors and Engineering Monopoly are right here. For another engineering tour, join the queue at T1621."
      },
      {
       "cat": "speak",
@@ -1266,7 +1266,7 @@ window.TOUR_SCRIPTS = {
   },
   "quickNotes": [
    "<strong>Your group:</strong> DEEE group → DEEE Discovery (T12101D) → SP I&I (your 2 booths) → T1621.",
-   "Pick up at the Tour pull-up banner, T1621 (or Auditorium Lounge). Allow 5–10 min to walk over.",
+   "Pick up at T1621 (or Auditorium Lounge). Allow 5–10 min to walk over.",
    "Walk-ins at T12 Level 1: invite them to wait for the next briefing, then split the group into 4 groups, one group per room.",
    "Discovery rooms: <strong>DASE</strong> T12101A, <strong>DCPE</strong> T12101B, <strong>DEB</strong> T12101C, <strong>DEEE</strong> T12101D. Each room takes guided groups and walk-ins.",
    "At SP I&I, take your group to the <strong>DEEE group's 2 booths</strong> (see I&I row), about 5 min each.",
@@ -1280,7 +1280,7 @@ window.TOUR_SCRIPTS = {
     "blocks": [
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Collect group at the Tour pull-up banner, T1621. Headcount.</em>"
+      "html": "<em><strong>Action:</strong> Collect group at T1621. Headcount.</em>"
      },
      {
       "cat": "speak",
@@ -1452,7 +1452,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "Our course counsellors and Engineering Monopoly are right here. For another engineering tour, join the queue at the Tour pull-up banner."
+      "html": "Our course counsellors and Engineering Monopoly are right here. For another engineering tour, join the queue at T1621."
      },
      {
       "cat": "speak",
@@ -1496,7 +1496,7 @@ window.TOUR_SCRIPTS = {
   },
   "quickNotes": [
    "<strong>Your group:</strong> DME group → DME Activity Showcase (AMC) → SP I&I (your 2 booths) → T1621.",
-   "Pick up at the Tour pull-up banner, T1621 (or Auditorium Lounge). Allow 5–10 min to walk over.",
+   "Pick up at T1621 (or Auditorium Lounge). Allow 5–10 min to walk over.",
    "Walk-ins at the AMC: invite them to wait for the next briefing, then join the group for MAE Discovery.",
    "After the briefing, split into <strong>2 groups</strong>: one to the <strong>DMRO Activity Showcase</strong>, the other to the <strong>DME Activity Showcase</strong>. Each guide stays with their group to I&I and back to T1621.",
    "At SP I&I, take your group to the <strong>DME group's 2 booths</strong> (see I&I row), about 5 min each.",
@@ -1510,7 +1510,7 @@ window.TOUR_SCRIPTS = {
     "blocks": [
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Collect group at the Tour pull-up banner, T1621. Headcount.</em>"
+      "html": "<em><strong>Action:</strong> Collect group at T1621. Headcount.</em>"
      },
      {
       "cat": "speak",
@@ -1682,7 +1682,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "Our course counsellors and Engineering Monopoly are right here. For another engineering tour, join the queue at the Tour pull-up banner."
+      "html": "Our course counsellors and Engineering Monopoly are right here. For another engineering tour, join the queue at T1621."
      },
      {
       "cat": "speak",
@@ -1726,7 +1726,7 @@ window.TOUR_SCRIPTS = {
   },
   "quickNotes": [
    "<strong>Your group:</strong> DMRO group → DMRO Activity Showcase (AMC) → SP I&I (your 2 booths) → T1621.",
-   "Pick up at the Tour pull-up banner, T1621 (or Auditorium Lounge). Allow 5–10 min to walk over.",
+   "Pick up at T1621 (or Auditorium Lounge). Allow 5–10 min to walk over.",
    "Walk-ins at the AMC: invite them to wait for the next briefing, then join the group for MAE Discovery.",
    "After the briefing, split into <strong>2 groups</strong>: one to the <strong>DMRO Activity Showcase</strong>, the other to the <strong>DME Activity Showcase</strong>. Each guide stays with their group to I&I and back to T1621.",
    "At SP I&I, take your group to the <strong>DMRO group's 2 booths</strong> (see I&I row), about 5 min each.",
@@ -1740,7 +1740,7 @@ window.TOUR_SCRIPTS = {
     "blocks": [
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Collect group at the Tour pull-up banner, T1621. Headcount.</em>"
+      "html": "<em><strong>Action:</strong> Collect group at T1621. Headcount.</em>"
      },
      {
       "cat": "speak",
@@ -1912,7 +1912,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "Our course counsellors and Engineering Monopoly are right here. For another engineering tour, join the queue at the Tour pull-up banner."
+      "html": "Our course counsellors and Engineering Monopoly are right here. For another engineering tour, join the queue at T1621."
      },
      {
       "cat": "speak",
