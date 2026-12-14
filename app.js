@@ -2,6 +2,7 @@
   var appEl = document.getElementById('app');
   var STRUCTURE = window.TOUR_STRUCTURE;
   var SCRIPTS = window.TOUR_SCRIPTS;
+  var II_MAP = window.II_MAP;
 
   var EDIT_PASSWORD = 'ENGG$888';
   var STRUCT_STORAGE_KEY = 'etg.edits.structure.v1';
@@ -178,6 +179,27 @@
     return html;
   }
 
+  function renderIIMap(scriptKey) {
+    if (!II_MAP) return '';
+    var codes = II_MAP.tourBooths[scriptKey];
+    if (!codes || !codes.length) return '';
+    var html = '<div class="ii-map"><h2>📍 Find Your Booths at I&I</h2>';
+    html += '<p class="ii-map-hint">Your 2 booths are circled on the SP I&I floor plan (Eleven Square, T11SQ).</p>';
+    html += '<div class="ii-map-wrap"><img src="' + II_MAP.image + '" alt="SP I&I floor plan">';
+    codes.forEach(function (code, i) {
+      var pos = II_MAP.boothPositions[code];
+      if (!pos) return;
+      html += '<span class="ii-map-marker" style="left:' + pos.xPct + '%; top:' + pos.yPct + '%;" title="Booth ' + (i + 1) + ': ' + esc(code) + '">' + (i + 1) + '</span>';
+    });
+    html += '</div>';
+    html += '<div class="ii-map-legend">';
+    codes.forEach(function (code, i) {
+      html += '<span class="ii-map-legend-item"><span class="ii-map-dot">' + (i + 1) + '</span>Booth ' + (i + 1) + ': ' + esc(code) + '</span>';
+    });
+    html += '</div></div>';
+    return html;
+  }
+
   function renderScript(typeId, groupId, subId) {
     var t = STRUCTURE[typeId];
     if (!t) { renderNotFound(); return; }
@@ -205,6 +227,8 @@
     (script.steps || []).forEach(function (step, i) {
       html += renderStep(step, i, sg.key);
     });
+
+    html += renderIIMap(sg.key);
 
     if (script.faq && script.faq.length) {
       html += '<div class="faq"><h2>Additional Info for Ambassadors <span style="font-weight:400;color:var(--text-muted);font-size:0.85rem;">(for answering questions)</span></h2>';

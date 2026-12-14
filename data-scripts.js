@@ -210,8 +210,8 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> DI20M – AI-Enabled Vision Inspection System for Precision Components",
-       "<strong>Booth 2:</strong> DI16E – Autonomous Robotics Manufacturing System for Product Assembly and Material Transport"
+       "<strong>Booth 1:</strong> AI03E – AI for Engaged Learning in Engineering Modules",
+       "<strong>Booth 2:</strong> AI02E – AeroInnovate: Inside the Avionics Powering Tomorrow's Drones"
       ]
      },
      {
@@ -492,8 +492,8 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> SI18M – Project Skyscrub",
-       "<strong>Booth 2:</strong> SI11E – Aircraft Documentation Platform using Generative AI"
+       "<strong>Booth 1:</strong> DI01MI – Changi Airport Airside Driving Virtual Reality program",
+       "<strong>Booth 2:</strong> DI02MI – AI-Enabled Vision Inspection System for Precision Components"
       ]
      },
      {
@@ -729,8 +729,8 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> DI09E – Guided 360 Bridging Virtual Practice to Real-World Independence",
-       "<strong>Booth 2:</strong> DI12E – Pre-Submission Citation Verification for Singapore Legal Documents"
+       "<strong>Booth 1:</strong> DI12EI – Guided 360: Practise in VR, Thrive in Real Life",
+       "<strong>Booth 2:</strong> DI17EI – One Team, Many Robots: The Future of Smart Factories"
       ]
      },
      {
@@ -959,8 +959,8 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> DI15E – Integrated Smart Power Digital Twin Platform",
-       "<strong>Booth 2:</strong> DI16E – Autonomous Robotics Manufacturing System for Product Assembly and Material Transport"
+       "<strong>Booth 1:</strong> SI12EI – From Power Station to Your Plug: Real Engineering in 3D",
+       "<strong>Booth 2:</strong> SI11EI – Smart Bins: Real-Time Waste Tracking"
       ]
      },
      {
@@ -1189,8 +1189,8 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> DI10E – EyeBot",
-       "<strong>Booth 2:</strong> DI13E – Embodied AI: Industrial Robots with VLA Intelligence"
+       "<strong>Booth 1:</strong> DI13EI – EyeBot: Your AI Buddy for Eye Care",
+       "<strong>Booth 2:</strong> DI16EI – Talk to the Robot: Embodied AI That Thinks Before It Moves"
       ]
      },
      {
@@ -1419,8 +1419,8 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> SI11E – Aircraft Documentation Platform using Generative AI",
-       "<strong>Booth 2:</strong> SI14E – Smart Dustbin with Weighing System"
+       "<strong>Booth 1:</strong> DI15EI – Meet CiteCheck SG: Legal Citation Checking Under 5 Minutes",
+       "<strong>Booth 2:</strong> DI14EI – 5 Mins to 30 Secs: GenAI That Speeds Up Aircraft Repairs"
       ]
      },
      {
@@ -1649,8 +1649,8 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> SI21M – CircularAM: Recycling of 3D-printed plastic",
-       "<strong>Booth 2:</strong> DI23M – AI-driven Robotic Arm"
+       "<strong>Booth 1:</strong> SI02MI – CircularAM: Recycling of 3D-printed plastic",
+       "<strong>Booth 2:</strong> SI01MI – Project Skyscrub"
       ]
      },
      {
@@ -1879,8 +1879,8 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> DI22M – BIM MEP Project: Integration of 3D Scanning and Revit Models",
-       "<strong>Booth 2:</strong> DI20M – AI-Enabled Vision Inspection System for Precision Components"
+       "<strong>Booth 1:</strong> DI04MI – AI-driven Robotic Arm",
+       "<strong>Booth 2:</strong> DI03MI – BIM MEP Project: Integration of 3D Scanning and Revit Models"
       ]
      },
      {
@@ -2102,8 +2102,8 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> DI09E – Guided 360 Bridging Virtual Practice to Real-World Independence",
-       "<strong>Booth 2:</strong> DI10E – EyeBot"
+       "<strong>Booth 1:</strong> DI15EI – Meet CiteCheck SG: Legal Citation Checking Under 5 Minutes",
+       "<strong>Booth 2:</strong> DI14EI – 5 Mins to 30 Secs: GenAI That Speeds Up Aircraft Repairs"
       ]
      },
      {
@@ -2321,8 +2321,8 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> DI12E – Pre-Submission Citation Verification for Singapore Legal Documents",
-       "<strong>Booth 2:</strong> DI13E – Embodied AI: Industrial Robots with VLA Intelligence"
+       "<strong>Booth 1:</strong> DI13EI – EyeBot: Your AI Buddy for Eye Care",
+       "<strong>Booth 2:</strong> DI16EI – Talk to the Robot: Embodied AI That Thinks Before It Moves"
       ]
      },
      {
@@ -2540,8 +2540,8 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> DI15E – Integrated Smart Power Digital Twin Platform",
-       "<strong>Booth 2:</strong> DI09E – Guided 360 Bridging Virtual Practice to Real-World Independence"
+       "<strong>Booth 1:</strong> SI12EI – From Power Station to Your Plug: Real Engineering in 3D",
+       "<strong>Booth 2:</strong> SI11EI – Smart Bins: Real-Time Waste Tracking"
       ]
      },
      {
@@ -2759,8 +2759,8 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> DI16E – Autonomous Robotics Manufacturing System for Product Assembly and Material Transport",
-       "<strong>Booth 2:</strong> DI12E – Pre-Submission Citation Verification for Singapore Legal Documents"
+       "<strong>Booth 1:</strong> DI12EI – Guided 360: Practise in VR, Thrive in Real Life",
+       "<strong>Booth 2:</strong> DI17EI – One Team, Many Robots: The Future of Smart Factories"
       ]
      },
      {
@@ -2979,8 +2979,8 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> SI21M – CircularAM: Recycling of 3D-printed plastic",
-       "<strong>Booth 2:</strong> DI22M – BIM MEP Project: Integration of 3D Scanning and Revit Models"
+       "<strong>Booth 1:</strong> SI01MI – Project Skyscrub",
+       "<strong>Booth 2:</strong> SI02MI – CircularAM: Recycling of 3D-printed plastic"
       ]
      },
      {
@@ -3199,8 +3199,8 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> SI18M – Project Skyscrub",
-       "<strong>Booth 2:</strong> DI20M – AI-Enabled Vision Inspection System for Precision Components"
+       "<strong>Booth 1:</strong> DI04MI – AI-driven Robotic Arm",
+       "<strong>Booth 2:</strong> DI03MI – BIM MEP Project: Integration of 3D Scanning and Revit Models"
       ]
      },
      {
@@ -3439,8 +3439,8 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> DI23M – AI-driven Robotic Arm",
-       "<strong>Booth 2:</strong> DI16E – Autonomous Robotics Manufacturing System for Product Assembly and Material Transport"
+       "<strong>Booth 1:</strong> AI03E – AI for Engaged Learning in Engineering Modules",
+       "<strong>Booth 2:</strong> AI02E – AeroInnovate: Inside the Avionics Powering Tomorrow's Drones"
       ]
      },
      {
@@ -3686,8 +3686,8 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> SI18M – Project Skyscrub",
-       "<strong>Booth 2:</strong> SI11E – Aircraft Documentation Platform using Generative AI"
+       "<strong>Booth 1:</strong> DI01MI – Changi Airport Airside Driving Virtual Reality program",
+       "<strong>Booth 2:</strong> DI02MI – AI-Enabled Vision Inspection System for Precision Components"
       ]
      },
      {
