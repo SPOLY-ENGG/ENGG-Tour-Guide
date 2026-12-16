@@ -34,10 +34,9 @@ window.TOUR_STRUCTURE = {
         id: 'aero',
         name: 'Aero Discovery',
         tint: 3,
-        summary: '2 sub-groups, swap halfway (L4 / L2) · Briefing at T18A405',
+        summary: '1 group, no split · L4 then L2 · Briefing at T18A405',
         subgroups: [
-          { id: 'l4-first', name: 'L4-first group', stop: 'L4 Flight Sim → L2 Hangar + drones', key: 'Public - Aero Discovery - L4-first Group' },
-          { id: 'l2-first', name: 'L2-first group', stop: 'L2 Hangar + drones → L4 Flight Sim', key: 'Public - Aero Discovery - L2-first Group' },
+          { id: 'group', name: 'Aero Discovery group', stop: 'L4 Flight Sim → L2 Hangar + drones', key: 'Public - Aero Discovery - Aero Discovery Group' },
         ],
       },
     ],
@@ -76,8 +75,8 @@ window.TOUR_STRUCTURE = {
         tint: 3,
         summary: '20 students, L2 only · 2 groups of 10, swap · T18A210 → T11SQ',
         subgroups: [
-          { id: 'hangar-first', name: 'Hangar-first group', stop: 'L2 Hangar → drone course', key: 'Sec - Tour S3 - DARE Discovery - Hangar-first Group' },
-          { id: 'drone-first', name: 'Drone-first group', stop: 'Drone course → L2 Hangar', key: 'Sec - Tour S3 - DARE Discovery - Drone-first Group' },
+          { id: 'group-1', name: 'Group 1', stop: 'L2 Hangar → drone course', key: 'Sec - Tour S3 - DARE Discovery - Group 1' },
+          { id: 'group-2', name: 'Group 2', stop: 'Drone course → L2 Hangar', key: 'Sec - Tour S3 - DARE Discovery - Group 2' },
         ],
       },
     ],

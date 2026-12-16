@@ -1,570 +1,6 @@
 // Auto-generated from the supplied SPOH2027_Tour_Scripts.zip docx files.
 // Do not hand-edit — regenerate from the source docs if content changes.
 window.TOUR_SCRIPTS = {
- "Public - Aero Discovery - L2-first Group": {
-  "title": "Aero Discovery Tour (DARE • DASE) – Aerohub T18A405 → L4 & L2 (swap) → SP I&I (T11SQ) → T1621",
-  "meta": {
-   "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
-   "Tour Size": "40 (max)",
-   "Frequency": "Every 30 min, 15 runs (1000–1700 hrs)",
-   "Duration": "30–40 min (Briefing + Discovery), then SP I&I",
-   "Route": "T1621 → Briefing @ T18A405 → Aero Discovery @ L4 & L2 Hangar → SP I&I @ T11SQ → T1621"
-  },
-  "quickNotes": [
-   "<strong>Your group:</strong> L2-first group → L2 Hangar + drone course → L4 Flight Simulator → SP I&I (your 2 booths) → T1621.",
-   "Pick up at T1621 (or Auditorium Lounge). Allow 5–10 min to walk over.",
-   "Walk-ins at the Aerohub: invite them to wait for the next briefing, then join the group for Aero Discovery.",
-   "After the briefing, split into <strong>2 groups</strong> that <strong>swap halfway</strong>: the L4-first group does the <strong>L4 Flight Simulator</strong> (T18A405) then the <strong>L2 Hangar</strong> (T18A212) and drone course; the L2-first group does the reverse. Each guide stays with their group to I&I and back to T1621.",
-   "At SP I&I, take your group to the <strong>L2-first group's 2 booths</strong> (see I&I row), about 5 min each.",
-   "Return to the holding area when done."
-  ],
-  "steps": [
-   {
-    "seq": "0",
-    "time": "2 min + walk",
-    "venue": "T1621 → Aerohub T18A405 (L4)",
-    "blocks": [
-     {
-      "cat": "action",
-      "html": "<em><strong>Action:</strong> Collect group at T1621. Headcount.</em>"
-     },
-     {
-      "cat": "speak",
-      "html": "Hi, I am __ and this is __, student ambassadors from the Schools of EEE and MAE."
-     },
-     {
-      "cat": "speak",
-      "html": "We'll start with a briefing, then Discovery, then SP I&I, ending back here."
-     },
-     {
-      "cat": "speak",
-      "html": "Please stay with the group. Let's head to the Aerohub, T18A405."
-     },
-     {
-      "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Introduce yourself — course, year, why you chose it.</em>"
-     },
-     {
-      "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Point out places you pass on the way to the Aerohub <mark>[fill in landmarks]</mark>.</em>"
-     }
-    ]
-   },
-   {
-    "seq": "1",
-    "time": "5–10 min, incl. video",
-    "venue": "Aero Discovery Briefing @ T18A405",
-    "blocks": [
-     {
-      "cat": "bullets",
-      "items": [
-       "Welcome to the Aerohub, home of DARE (School of MAE) and DASE (School of EEE).",
-       "Safety: nearest exit/assembly area in an emergency. Don't touch equipment unless invited."
-      ]
-     },
-     {
-      "cat": "action",
-      "html": "<em><strong>Action:</strong> Play the video/PPT (school, courses, scholarships, route).</em>"
-     },
-     {
-      "cat": "bullets",
-      "items": [
-       "Next: Aero Discovery. We split into 2 groups: one starts here on L4 at the A320 flight simulator, the other starts at the L2 hangar and drone course. Halfway through, the groups swap, so everyone sees both.",
-       "Questions about any course? Ask anytime."
-      ]
-     }
-    ]
-   },
-   {
-    "seq": "2",
-    "time": "1 min",
-    "venue": "T18A405 (2 groups, swap halfway)",
-    "blocks": [
-     {
-      "cat": "action",
-      "html": "<em><strong>Action:</strong> Split the group into 2: the L4-first group stays at the L4 Flight Simulator, the L2-first group goes down to the L2 Hangar. The groups swap after about 8 min. Each guide stays with their group to I&I and back to T1621.</em>"
-     },
-     {
-      "cat": "speak",
-      "html": "We will now split into 2 groups. Don't worry, you will see both levels: halfway through, the groups swap."
-     },
-     {
-      "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> L2-first group, on the way down: share what a lesson in the Aerohub is like, or your favourite aircraft here.</em>"
-     }
-    ]
-   },
-   {
-    "seq": "3",
-    "time": "8 min",
-    "venue": "Aero Discovery @ L2 Hangar (T18A212) + drone course outside (1st stop)",
-    "blocks": [
-     {
-      "cat": "heading",
-      "html": "<strong>Level 2: Hangar</strong>"
-     },
-     {
-      "cat": "bullets",
-      "items": [
-       "Real aircraft used in practical lessons: <strong>A-4SU Skyhawk</strong> (ex-RSAF), <strong>Hawker 700/800</strong>, <strong>King Air 90</strong>, plus the <strong>Super Puma</strong> helicopter.",
-       "Also here: DASE flight simulator, EASA-certified composite repair facility, AR/VR learning space and Year 3 project centre.",
-       "DARE: common MAE curriculum in Year 1, aero specialisation from Year 2, with 4 elective tracks: Aero Design & Manufacturing; Aerospace Emerging Technology; Aviation Management; Aircraft Maintenance & Composite Repair.",
-       "Prepares you for the CAAS SAR-66 licence exams.",
-       "Industry partners: ACRATS and JADE (co-located here), ST Engineering Aerospace and SIA Engineering Company; final-year projects are done with industry."
-      ]
-     },
-     {
-      "cat": "action",
-      "html": "<em><strong>Action:</strong> Photo time. Remind visitors to mind protruding aircraft parts.</em>"
-     },
-     {
-      "cat": "speak",
-      "html": "<strong>Outside the hangar: Drone Obstacle Course / Drone Soccer</strong>"
-     },
-     {
-      "cat": "bullets",
-      "items": [
-       "Our students compete in events like the Singapore Amazing Flying Machine Competition (SAFMC). Who wants to have a go?"
-      ]
-     },
-     {
-      "cat": "action",
-      "html": "<em><strong>Action:</strong> Brief on safety, then let visitors fly the course or play drone soccer.</em>"
-     }
-    ]
-   },
-   {
-    "seq": "4",
-    "time": "8 min",
-    "venue": "Aero Discovery @ L4 Flight Simulator (T18A405) (2nd stop)",
-    "blocks": [
-     {
-      "cat": "action",
-      "html": "<em><strong>Action:</strong> Swap: walk your group up to the L4 Flight Simulator (T18A405).</em>"
-     },
-     {
-      "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> On the way: share your favourite aircraft or a lesson you enjoyed in the Aerohub.</em>"
-     },
-     {
-      "cat": "heading",
-      "html": "<strong>Level 4: Flight Simulator</strong>"
-     },
-     {
-      "cat": "bullets",
-      "items": [
-       "Airbus <strong>A320 Flight Simulator and Maintenance Trainer</strong>, used to train DASE students.",
-       "It can simulate system faults, so students learn to understand pilot-reported faults before troubleshooting.",
-       "Also here: drone lab and VR flight simulator.",
-       "DASE: the electronics that fly the plane (autopilot, navigation, instruments). Love aircraft and electronics? DASE is for you."
-      ]
-     },
-     {
-      "cat": "action",
-      "html": "<em><strong>Action:</strong> Let visitors try the VR simulator / cockpit if available.</em>"
-     }
-    ]
-   },
-   {
-    "seq": "5",
-    "time": "walk",
-    "venue": "→ SP I&I @ T11SQ",
-    "blocks": [
-     {
-      "cat": "action",
-      "html": "<em><strong>Action:</strong> Each guide takes their own group to I&I.</em>"
-     },
-     {
-      "cat": "speak",
-      "html": "Discovery's done — next, SP I&I at Eleven Square."
-     },
-     {
-      "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Share a project/lab you enjoyed, or your Year 3 internship plans.</em>"
-     },
-     {
-      "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Point out landmarks on the way <mark>[fill in]</mark>.</em>"
-     }
-    ]
-   },
-   {
-    "seq": "6",
-    "time": "10–15 min",
-    "venue": "SP I&I @ T11SQ (L2-first group)",
-    "blocks": [
-     {
-      "cat": "action",
-      "html": "<em><strong>Action:</strong> Same guide conducts the I&I tour.</em>"
-     },
-     {
-      "cat": "bullets",
-      "items": [
-       "Welcome to Eleven Square — Year 3 internships and final-year industry projects."
-      ]
-     },
-     {
-      "cat": "heading",
-      "html": "<strong>L2-first group booths</strong>"
-     },
-     {
-      "cat": "bullets",
-      "items": [
-       "<strong>Booth 1:</strong> AI03E – AI for Engaged Learning in Engineering Modules",
-       "<strong>Booth 2:</strong> AI02E – AeroInnovate: Inside the Avionics Powering Tomorrow's Drones"
-      ]
-     },
-     {
-      "cat": "action",
-      "html": "<em><strong>Action:</strong> At each booth, have the project members explain their project (~5 min). Encourage questions.</em>"
-     }
-    ]
-   },
-   {
-    "seq": "7",
-    "time": "walk + 1 min",
-    "venue": "SP I&I → T1621 (tour ends)",
-    "blocks": [
-     {
-      "cat": "action",
-      "html": "<em><strong>Action:</strong> Walk the group back to T1621.</em>"
-     },
-     {
-      "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Share about student life — your CCA, friends, favourite spot.</em>"
-     },
-     {
-      "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Ask which course interests them; share tips on choosing.</em>"
-     },
-     {
-      "cat": "speak",
-      "html": "We're back at T1621 — that's a wrap!"
-     },
-     {
-      "cat": "speak",
-      "html": "Course counsellors and Engineering Monopoly are right here. For another tour, queue at T1621."
-     },
-     {
-      "cat": "speak",
-      "html": "Thank you, and we hope to see you as an SP student in April!"
-     }
-    ]
-   }
-  ],
-  "faq": [
-   {
-    "heading": "Our 8 engineering courses",
-    "items": [
-     "<strong>DEEE (S99):</strong> close to 70 years, 20,000+ graduates; power, electronics, chips, 5G; 7 Year-3 specialisations (Biomedical, IoT & Communication, Microelectronics, Power, Rapid Transit Technology, Robotics Intelligence, Sustainable Energy).",
-     "<strong>DCPE (S53):</strong> hardware + software; AI, IoT, cloud, cyber security; Year 2 path: Computer Engineering & Software, or Computer Networking & Security; aligned to Cisco and AWS certifications.",
-     "<strong>DEB (S42):</strong> engineering + business; modules from EEE, MAE and Business; overseas technopreneurship immersion in Japan or China; 22-week internship.",
-     "<strong>DASE (S90):</strong> aircraft electronics (avionics); CAAS-endorsed; A320 simulator; options for Private Pilot Licence and CAAS drone pilot licence.",
-     "<strong>DARE (S88):</strong> since 2002; SAR-147 Aerohub (4,660 sq m, 4 aircraft, 2 full-motion simulators); common MAE Year 1; 4 elective tracks; prepares for CAAS SAR-66 exams.",
-     "<strong>DME (S91):</strong> since 1958; most broad-based; 4 specialisations (Biomedical, Energy & Sustainability, Rapid Transit Technology, Smart Manufacturing & Robotics).",
-     "<strong>DMRO (S73):</strong> mechanical + electronics + programming to build robots and intelligent systems; dedicated DMRO Learning Space.",
-     "<strong>CEP (S40):</strong> try different disciplines in Semester 1, then choose 1 of the 7 diplomas."
-    ]
-   },
-   {
-    "heading": "Beyond the classroom",
-    "items": [
-     "Scholarships: e.g. SP Engineering Scholarship, A*STAR Science Award, DSTA, SAF and Home Team sponsorships.",
-     "University Accelerated Pathway Programme (UAPP) with NUS, NTU, SUTD or SIT (partners vary by course).",
-     "Student ambassadors and academic clubs."
-    ]
-   },
-   {
-    "heading": "DARE vs DASE",
-    "items": [
-     "<strong>DARE:</strong> the \"moving\" systems: engines, control surfaces, landing gear, hydraulics.",
-     "<strong>DASE:</strong> the electronic systems: autopilot, navigation, instruments."
-    ]
-   }
-  ]
- },
- "Public - Aero Discovery - L4-first Group": {
-  "title": "Aero Discovery Tour (DARE • DASE) – Aerohub T18A405 → L4 & L2 (swap) → SP I&I (T11SQ) → T1621",
-  "meta": {
-   "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
-   "Tour Size": "40 (max)",
-   "Frequency": "Every 30 min, 15 runs (1000–1700 hrs)",
-   "Duration": "30–40 min (Briefing + Discovery), then SP I&I",
-   "Route": "T1621 → Briefing @ T18A405 → Aero Discovery @ L4 & L2 Hangar → SP I&I @ T11SQ → T1621"
-  },
-  "quickNotes": [
-   "<strong>Your group:</strong> L4-first group → L4 Flight Simulator → L2 Hangar + drone course → SP I&I (your 2 booths) → T1621.",
-   "Pick up at T1621 (or Auditorium Lounge). Allow 5–10 min to walk over.",
-   "Walk-ins at the Aerohub: invite them to wait for the next briefing, then join the group for Aero Discovery.",
-   "After the briefing, split into <strong>2 groups</strong> that <strong>swap halfway</strong>: the L4-first group does the <strong>L4 Flight Simulator</strong> (T18A405) then the <strong>L2 Hangar</strong> (T18A212) and drone course; the L2-first group does the reverse. Each guide stays with their group to I&I and back to T1621.",
-   "At SP I&I, take your group to the <strong>L4-first group's 2 booths</strong> (see I&I row), about 5 min each.",
-   "Return to the holding area when done."
-  ],
-  "steps": [
-   {
-    "seq": "0",
-    "time": "2 min + walk",
-    "venue": "T1621 → Aerohub T18A405 (L4)",
-    "blocks": [
-     {
-      "cat": "action",
-      "html": "<em><strong>Action:</strong> Collect group at T1621. Headcount.</em>"
-     },
-     {
-      "cat": "speak",
-      "html": "Hi, I am __ and this is __, student ambassadors from the Schools of EEE and MAE."
-     },
-     {
-      "cat": "speak",
-      "html": "We'll start with a briefing, then Discovery, then SP I&I, ending back here."
-     },
-     {
-      "cat": "speak",
-      "html": "Please stay with the group. Let's head to the Aerohub, T18A405."
-     },
-     {
-      "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Introduce yourself — course, year, why you chose it.</em>"
-     },
-     {
-      "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Point out places you pass on the way to the Aerohub <mark>[fill in landmarks]</mark>.</em>"
-     }
-    ]
-   },
-   {
-    "seq": "1",
-    "time": "5–10 min, incl. video",
-    "venue": "Aero Discovery Briefing @ T18A405",
-    "blocks": [
-     {
-      "cat": "bullets",
-      "items": [
-       "Welcome to the Aerohub, home of DARE (School of MAE) and DASE (School of EEE).",
-       "Safety: nearest exit/assembly area in an emergency. Don't touch equipment unless invited."
-      ]
-     },
-     {
-      "cat": "action",
-      "html": "<em><strong>Action:</strong> Play the video/PPT (school, courses, scholarships, route).</em>"
-     },
-     {
-      "cat": "bullets",
-      "items": [
-       "Next: Aero Discovery. We split into 2 groups: one starts here on L4 at the A320 flight simulator, the other starts at the L2 hangar and drone course. Halfway through, the groups swap, so everyone sees both.",
-       "Questions about any course? Ask anytime."
-      ]
-     }
-    ]
-   },
-   {
-    "seq": "2",
-    "time": "1 min",
-    "venue": "T18A405 (2 groups, swap halfway)",
-    "blocks": [
-     {
-      "cat": "action",
-      "html": "<em><strong>Action:</strong> Split the group into 2: the L4-first group stays at the L4 Flight Simulator, the L2-first group goes down to the L2 Hangar. The groups swap after about 8 min. Each guide stays with their group to I&I and back to T1621.</em>"
-     },
-     {
-      "cat": "speak",
-      "html": "We will now split into 2 groups. Don't worry, you will see both levels: halfway through, the groups swap."
-     },
-     {
-      "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> L2-first group, on the way down: share what a lesson in the Aerohub is like, or your favourite aircraft here.</em>"
-     }
-    ]
-   },
-   {
-    "seq": "3",
-    "time": "8 min",
-    "venue": "Aero Discovery @ L4 Flight Simulator (T18A405) (1st stop)",
-    "blocks": [
-     {
-      "cat": "heading",
-      "html": "<strong>Level 4: Flight Simulator</strong>"
-     },
-     {
-      "cat": "bullets",
-      "items": [
-       "Airbus <strong>A320 Flight Simulator and Maintenance Trainer</strong>, used to train DASE students.",
-       "It can simulate system faults, so students learn to understand pilot-reported faults before troubleshooting.",
-       "Also here: drone lab and VR flight simulator.",
-       "DASE: the electronics that fly the plane (autopilot, navigation, instruments). Love aircraft and electronics? DASE is for you."
-      ]
-     },
-     {
-      "cat": "action",
-      "html": "<em><strong>Action:</strong> Let visitors try the VR simulator / cockpit if available.</em>"
-     }
-    ]
-   },
-   {
-    "seq": "4",
-    "time": "8 min",
-    "venue": "Aero Discovery @ L2 Hangar (T18A212) + drone course outside (2nd stop)",
-    "blocks": [
-     {
-      "cat": "action",
-      "html": "<em><strong>Action:</strong> Swap: walk your group down to the L2 Hangar.</em>"
-     },
-     {
-      "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> On the way: share your favourite aircraft or a lesson you enjoyed in the Aerohub.</em>"
-     },
-     {
-      "cat": "heading",
-      "html": "<strong>Level 2: Hangar</strong>"
-     },
-     {
-      "cat": "bullets",
-      "items": [
-       "Real aircraft used in practical lessons: <strong>A-4SU Skyhawk</strong> (ex-RSAF), <strong>Hawker 700/800</strong>, <strong>King Air 90</strong>, plus the <strong>Super Puma</strong> helicopter.",
-       "Also here: DASE flight simulator, EASA-certified composite repair facility, AR/VR learning space and Year 3 project centre.",
-       "DARE: common MAE curriculum in Year 1, aero specialisation from Year 2, with 4 elective tracks: Aero Design & Manufacturing; Aerospace Emerging Technology; Aviation Management; Aircraft Maintenance & Composite Repair.",
-       "Prepares you for the CAAS SAR-66 licence exams.",
-       "Industry partners: ACRATS and JADE (co-located here), ST Engineering Aerospace and SIA Engineering Company; final-year projects are done with industry."
-      ]
-     },
-     {
-      "cat": "action",
-      "html": "<em><strong>Action:</strong> Photo time. Remind visitors to mind protruding aircraft parts.</em>"
-     },
-     {
-      "cat": "speak",
-      "html": "<strong>Outside the hangar: Drone Obstacle Course / Drone Soccer</strong>"
-     },
-     {
-      "cat": "bullets",
-      "items": [
-       "Our students compete in events like the Singapore Amazing Flying Machine Competition (SAFMC). Who wants to have a go?"
-      ]
-     },
-     {
-      "cat": "action",
-      "html": "<em><strong>Action:</strong> Brief on safety, then let visitors fly the course or play drone soccer.</em>"
-     }
-    ]
-   },
-   {
-    "seq": "5",
-    "time": "walk",
-    "venue": "→ SP I&I @ T11SQ",
-    "blocks": [
-     {
-      "cat": "action",
-      "html": "<em><strong>Action:</strong> Each guide takes their own group to I&I.</em>"
-     },
-     {
-      "cat": "speak",
-      "html": "Discovery's done — next, SP I&I at Eleven Square."
-     },
-     {
-      "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Share a project/lab you enjoyed, or your Year 3 internship plans.</em>"
-     },
-     {
-      "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Point out landmarks on the way <mark>[fill in]</mark>.</em>"
-     }
-    ]
-   },
-   {
-    "seq": "6",
-    "time": "10–15 min",
-    "venue": "SP I&I @ T11SQ (L4-first group)",
-    "blocks": [
-     {
-      "cat": "action",
-      "html": "<em><strong>Action:</strong> Same guide conducts the I&I tour.</em>"
-     },
-     {
-      "cat": "bullets",
-      "items": [
-       "Welcome to Eleven Square — Year 3 internships and final-year industry projects."
-      ]
-     },
-     {
-      "cat": "heading",
-      "html": "<strong>L4-first group booths</strong>"
-     },
-     {
-      "cat": "bullets",
-      "items": [
-       "<strong>Booth 1:</strong> DI01MI – Changi Airport Airside Driving Virtual Reality program",
-       "<strong>Booth 2:</strong> DI02MI – AI-Enabled Vision Inspection System for Precision Components"
-      ]
-     },
-     {
-      "cat": "action",
-      "html": "<em><strong>Action:</strong> At each booth, have the project members explain their project (~5 min). Encourage questions.</em>"
-     }
-    ]
-   },
-   {
-    "seq": "7",
-    "time": "walk + 1 min",
-    "venue": "SP I&I → T1621 (tour ends)",
-    "blocks": [
-     {
-      "cat": "action",
-      "html": "<em><strong>Action:</strong> Walk the group back to T1621.</em>"
-     },
-     {
-      "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Share about student life — your CCA, friends, favourite spot.</em>"
-     },
-     {
-      "cat": "walktalk",
-      "html": "<em><strong>Walk & Talk:</strong> Ask which course interests them; share tips on choosing.</em>"
-     },
-     {
-      "cat": "speak",
-      "html": "We're back at T1621 — that's a wrap!"
-     },
-     {
-      "cat": "speak",
-      "html": "Course counsellors and Engineering Monopoly are right here. For another tour, queue at T1621."
-     },
-     {
-      "cat": "speak",
-      "html": "Thank you, and we hope to see you as an SP student in April!"
-     }
-    ]
-   }
-  ],
-  "faq": [
-   {
-    "heading": "Our 8 engineering courses",
-    "items": [
-     "<strong>DEEE (S99):</strong> close to 70 years, 20,000+ graduates; power, electronics, chips, 5G; 7 Year-3 specialisations (Biomedical, IoT & Communication, Microelectronics, Power, Rapid Transit Technology, Robotics Intelligence, Sustainable Energy).",
-     "<strong>DCPE (S53):</strong> hardware + software; AI, IoT, cloud, cyber security; Year 2 path: Computer Engineering & Software, or Computer Networking & Security; aligned to Cisco and AWS certifications.",
-     "<strong>DEB (S42):</strong> engineering + business; modules from EEE, MAE and Business; overseas technopreneurship immersion in Japan or China; 22-week internship.",
-     "<strong>DASE (S90):</strong> aircraft electronics (avionics); CAAS-endorsed; A320 simulator; options for Private Pilot Licence and CAAS drone pilot licence.",
-     "<strong>DARE (S88):</strong> since 2002; SAR-147 Aerohub (4,660 sq m, 4 aircraft, 2 full-motion simulators); common MAE Year 1; 4 elective tracks; prepares for CAAS SAR-66 exams.",
-     "<strong>DME (S91):</strong> since 1958; most broad-based; 4 specialisations (Biomedical, Energy & Sustainability, Rapid Transit Technology, Smart Manufacturing & Robotics).",
-     "<strong>DMRO (S73):</strong> mechanical + electronics + programming to build robots and intelligent systems; dedicated DMRO Learning Space.",
-     "<strong>CEP (S40):</strong> try different disciplines in Semester 1, then choose 1 of the 7 diplomas."
-    ]
-   },
-   {
-    "heading": "Beyond the classroom",
-    "items": [
-     "Scholarships: e.g. SP Engineering Scholarship, A*STAR Science Award, DSTA, SAF and Home Team sponsorships.",
-     "University Accelerated Pathway Programme (UAPP) with NUS, NTU, SUTD or SIT (partners vary by course).",
-     "Student ambassadors and academic clubs."
-    ]
-   },
-   {
-    "heading": "DARE vs DASE",
-    "items": [
-     "<strong>DARE:</strong> the \"moving\" systems: engines, control surfaces, landing gear, hydraulics.",
-     "<strong>DASE:</strong> the electronic systems: autopilot, navigation, instruments."
-    ]
-   }
-  ]
- },
  "Public - EEE Discovery - DASE Group": {
   "title": "EEE Discovery Tour (DEEE • DCPE • DEB • DASE) – LT12C → T12 Level 1 → SP I&I (T11SQ) → T1621",
   "meta": {
@@ -3261,58 +2697,64 @@ window.TOUR_SCRIPTS = {
    }
   ]
  },
- "Sec - Tour S3 - DARE Discovery - Drone-first Group": {
-  "title": "Tour S3: DARE Discovery – Aerohub L2 (T18A210) → Hangar & Drone Course → SP I&I",
+ "Public - Aero Discovery - Aero Discovery Group": {
+  "title": "Aero Discovery Tour (DARE • DASE) – Aerohub T18A405 → L4 & L2 → SP I&I (T11SQ) → T1621",
   "meta": {
    "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
-   "Tour Size": "20 (split into 2 groups of 10; groups swap at L2 and go to their own I&I booths)",
-   "Frequency": "Every 30 min (round robin)",
-   "Duration": "30 min: Briefing + Discovery (15 min), SP I&I (15 min)",
-   "Handover": "T11SQ"
+   "Tour Size": "40 (max)",
+   "Frequency": "Every 30 min, 15 runs (1000–1700 hrs)",
+   "Duration": "30–40 min (Briefing + Discovery), then SP I&I",
+   "Route": "T1621 → Briefing @ T18A405 → Aero Discovery @ L4 & L2 Hangar → SP I&I @ T11SQ → T1621"
   },
   "quickNotes": [
-   "<strong>Your group:</strong> Drone-first group → drone course → L2 Hangar → SP I&I (your 2 booths) → T11SQ (ACERs).",
-   "ACERs hand the students over to you at <strong>T18A210</strong>. Do a headcount.",
-   "Use the <strong>L2 briefing room</strong> for Tour S3.",
-   "L2 only (no L4 for Tour S3). After the briefing, split into <strong>2 groups of 10</strong> that <strong>swap halfway</strong>: Hangar-first group does the <strong>hangar</strong> then the <strong>drone course</strong>; Drone-first group does the reverse. Each guide stays with their group to I&I.",
-   "ACERs follow the group throughout the tour.",
-   "After all activities, do a headcount and hand the students back to the ACERs at <strong>T11SQ</strong>.",
-   "At SP I&I, take your group to the <strong>Drone-first group's 2 booths</strong> (see I&I row), about 5 min each.",
+   "<strong>Your group:</strong> Aero Discovery group → L4 Flight Simulator → L2 Hangar + drone course → SP I&I (your 2 booths) → T1621.",
+   "Pick up at T1621 (or Auditorium Lounge). Allow 5–10 min to walk over.",
+   "Walk-ins at the Aerohub: invite them to wait for the next briefing, then join the group for Aero Discovery.",
+   "After the briefing, the whole group does the <strong>L4 Flight Simulator</strong> (T18A405), then the <strong>L2 Hangar</strong> (T18A212) and drone course, about 8 min each. Your guide stays with the group throughout, to I&I and back to T1621.",
+   "At SP I&I, take your group to the <strong>Aero Discovery group's 2 booths</strong> (see I&I row), about 5 min each.",
    "Return to the holding area when done."
   ],
   "steps": [
    {
     "seq": "0",
-    "time": "1 min",
-    "venue": "T18A210 (handover point)",
+    "time": "2 min + walk",
+    "venue": "T1621 → Aerohub T18A405 (L4)",
     "blocks": [
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Receive the students from the ACERs. Headcount.</em>"
+      "html": "<em><strong>Action:</strong> Collect group at T1621. Headcount.</em>"
      },
      {
       "cat": "speak",
-      "html": "Hi everyone, I am __ and this is __, student ambassadors from the School of MAE."
+      "html": "Hi, I am __ and this is __, student ambassadors from the Schools of EEE and MAE."
      },
      {
       "cat": "speak",
-      "html": "We'll start with a briefing, then Discovery, then SP I&I."
+      "html": "We'll start with a briefing, then Discovery, then SP I&I, ending back here."
+     },
+     {
+      "cat": "speak",
+      "html": "Please stay with the group. Let's head to the Aerohub, T18A405."
      },
      {
       "cat": "walktalk",
       "html": "<em><strong>Walk & Talk:</strong> Introduce yourself — course, year, why you chose it.</em>"
+     },
+     {
+      "cat": "walktalk",
+      "html": "<em><strong>Walk & Talk:</strong> Point out places you pass on the way to the Aerohub <mark>[fill in landmarks]</mark>.</em>"
      }
     ]
    },
    {
     "seq": "1",
     "time": "5–10 min, incl. video",
-    "venue": "DARE Sec Sch Briefing @ Aerohub L2 Briefing Room (Tour S3)",
+    "venue": "Aero Discovery Briefing @ T18A405",
     "blocks": [
      {
       "cat": "bullets",
       "items": [
-       "Welcome to the Aerohub, home of SP's Diploma in Aeronautical Engineering (DARE).",
+       "Welcome to the Aerohub, home of DARE (School of MAE) and DASE (School of EEE).",
        "Safety: nearest exit/assembly area in an emergency. Don't touch equipment unless invited."
       ]
      },
@@ -3323,56 +2765,48 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "Next: DARE Discovery on Level 2. We split into 2 groups of 10: one starts at the hangar, the other at the drone course, then the groups swap.",
-       "Questions about any course? Ask us anytime."
+       "Next: Aero Discovery. The whole group does the L4 Flight Simulator here, then heads down to the L2 Hangar and drone course.",
+       "Questions about any course? Ask anytime."
       ]
      }
     ]
    },
    {
     "seq": "2",
-    "time": "1 min",
-    "venue": "T18A210 (2 groups, swap halfway)",
+    "time": "8 min",
+    "venue": "Aero Discovery @ L4 Flight Simulator (T18A405)",
     "blocks": [
      {
-      "cat": "action",
-      "html": "<em><strong>Action:</strong> Split into 2 groups of 10 — Hangar-first / Drone-first, swap after ~4 min. Guide stays with group through to I&I.</em>"
+      "cat": "heading",
+      "html": "<strong>Level 4: Flight Simulator</strong>"
      },
      {
-      "cat": "speak",
-      "html": "Please follow your guide. Halfway through, the groups swap, so you will see both."
+      "cat": "bullets",
+      "items": [
+       "Airbus <strong>A320 Flight Simulator and Maintenance Trainer</strong>, used to train DASE students.",
+       "It can simulate system faults, so students learn to understand pilot-reported faults before troubleshooting.",
+       "Also here: drone lab and VR flight simulator.",
+       "DASE: the electronics that fly the plane (autopilot, navigation, instruments). Love aircraft and electronics? DASE is for you."
+      ]
+     },
+     {
+      "cat": "action",
+      "html": "<em><strong>Action:</strong> Let visitors try the VR simulator / cockpit if available.</em>"
      }
     ]
    },
    {
     "seq": "3",
-    "time": "4 min",
-    "venue": "Aero Discovery @ L2 Drone course (outside hangar) (1st stop)",
-    "blocks": [
-     {
-      "cat": "speak",
-      "html": "<strong>Outside the hangar: Drone Obstacle Course / Drone Soccer</strong>"
-     },
-     {
-      "cat": "bullets",
-      "items": [
-       "Our students compete in events like the Singapore Amazing Flying Machine Competition (SAFMC). Who wants to have a go?"
-      ]
-     },
-     {
-      "cat": "action",
-      "html": "<em><strong>Action:</strong> Brief on safety, then let visitors fly the course or play drone soccer.</em>"
-     }
-    ]
-   },
-   {
-    "seq": "4",
-    "time": "4 min",
-    "venue": "Aero Discovery @ L2 Hangar (T18A212) (2nd stop)",
+    "time": "8 min",
+    "venue": "Aero Discovery @ L2 Hangar (T18A212) + drone course outside",
     "blocks": [
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Swap: bring your group into the hangar.</em>"
+      "html": "<em><strong>Action:</strong> Walk the group down to the L2 Hangar.</em>"
+     },
+     {
+      "cat": "walktalk",
+      "html": "<em><strong>Walk & Talk:</strong> On the way: share your favourite aircraft or a lesson you enjoyed in the Aerohub.</em>"
      },
      {
       "cat": "heading",
@@ -3391,17 +2825,31 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "action",
       "html": "<em><strong>Action:</strong> Photo time. Remind visitors to mind protruding aircraft parts.</em>"
+     },
+     {
+      "cat": "speak",
+      "html": "<strong>Outside the hangar: Drone Obstacle Course / Drone Soccer</strong>"
+     },
+     {
+      "cat": "bullets",
+      "items": [
+       "Our students compete in events like the Singapore Amazing Flying Machine Competition (SAFMC). Who wants to have a go?"
+      ]
+     },
+     {
+      "cat": "action",
+      "html": "<em><strong>Action:</strong> Brief on safety, then let visitors fly the course or play drone soccer.</em>"
      }
     ]
    },
    {
-    "seq": "5",
+    "seq": "4",
     "time": "walk",
     "venue": "→ SP I&I @ T11SQ",
     "blocks": [
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Each guide takes their own group of 10 to I&I.</em>"
+      "html": "<em><strong>Action:</strong> Walk the group to I&I.</em>"
      },
      {
       "cat": "speak",
@@ -3418,9 +2866,9 @@ window.TOUR_SCRIPTS = {
     ]
    },
    {
-    "seq": "6",
-    "time": "10 min: 2 booths x 5 min",
-    "venue": "SP I&I @ T11SQ (Drone-first group)",
+    "seq": "5",
+    "time": "10–15 min",
+    "venue": "SP I&I @ T11SQ (Aero Discovery group)",
     "blocks": [
      {
       "cat": "action",
@@ -3434,13 +2882,13 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "heading",
-      "html": "<strong>Drone-first group booths</strong>"
+      "html": "<strong>Aero Discovery group booths</strong>"
      },
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> AI03E – AI for Engaged Learning in Engineering Modules",
-       "<strong>Booth 2:</strong> AI02E – AeroInnovate: Inside the Avionics Powering Tomorrow's Drones"
+       "<strong>Booth 1:</strong> DI01MI – Changi Airport Airside Driving Virtual Reality program",
+       "<strong>Booth 2:</strong> DI02MI – AI-Enabled Vision Inspection System for Precision Components"
       ]
      },
      {
@@ -3450,10 +2898,14 @@ window.TOUR_SCRIPTS = {
     ]
    },
    {
-    "seq": "7",
-    "time": "1 min",
-    "venue": "SP I&I @ T11SQ — Handover to ACERs",
+    "seq": "6",
+    "time": "walk + 1 min",
+    "venue": "SP I&I → T1621 (tour ends)",
     "blocks": [
+     {
+      "cat": "action",
+      "html": "<em><strong>Action:</strong> Walk the group back to T1621.</em>"
+     },
      {
       "cat": "walktalk",
       "html": "<em><strong>Walk & Talk:</strong> Share about student life — your CCA, friends, favourite spot.</em>"
@@ -3464,15 +2916,15 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "speak",
-      "html": "That's a wrap!"
+      "html": "We're back at T1621 — that's a wrap!"
      },
      {
       "cat": "speak",
-      "html": "Thank you! Feel free to explore more after your programme — hope to see you as an SP student!"
+      "html": "Course counsellors and Engineering Monopoly are right here. For another tour, queue at T1621."
      },
      {
-      "cat": "action",
-      "html": "<em><strong>Action:</strong> Headcount, then hand the students back to the ACERs.</em>"
+      "cat": "speak",
+      "html": "Thank you, and we hope to see you as an SP student in April!"
      }
     ]
    }
@@ -3508,7 +2960,7 @@ window.TOUR_SCRIPTS = {
    }
   ]
  },
- "Sec - Tour S3 - DARE Discovery - Hangar-first Group": {
+ "Sec - Tour S3 - DARE Discovery - Group 1": {
   "title": "Tour S3: DARE Discovery – Aerohub L2 (T18A210) → Hangar & Drone Course → SP I&I",
   "meta": {
    "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
@@ -3518,13 +2970,13 @@ window.TOUR_SCRIPTS = {
    "Handover": "T11SQ"
   },
   "quickNotes": [
-   "<strong>Your group:</strong> Hangar-first group → L2 Hangar → drone course → SP I&I (your 2 booths) → T11SQ (ACERs).",
+   "<strong>Your group:</strong> Group 1 → L2 Hangar → drone course → SP I&I (your 2 booths) → T11SQ (ACERs).",
    "ACERs hand the students over to you at <strong>T18A210</strong>. Do a headcount.",
    "Use the <strong>L2 briefing room</strong> for Tour S3.",
-   "L2 only (no L4 for Tour S3). After the briefing, split into <strong>2 groups of 10</strong> that <strong>swap halfway</strong>: Hangar-first group does the <strong>hangar</strong> then the <strong>drone course</strong>; Drone-first group does the reverse. Each guide stays with their group to I&I.",
+   "L2 only (no L4 for Tour S3). After the briefing, split into <strong>2 groups of 10</strong> that <strong>swap halfway</strong>: Group 1 does the <strong>hangar</strong> then the <strong>drone course</strong>; Group 2 does the reverse. Each guide stays with their group to I&I.",
    "ACERs follow the group throughout the tour.",
    "After all activities, do a headcount and hand the students back to the ACERs at <strong>T11SQ</strong>.",
-   "At SP I&I, take your group to the <strong>Hangar-first group's 2 booths</strong> (see I&I row), about 5 min each.",
+   "At SP I&I, take your group to the <strong>Group 1's 2 booths</strong> (see I&I row), about 5 min each.",
    "Return to the holding area when done."
   ],
   "steps": [
@@ -3583,7 +3035,7 @@ window.TOUR_SCRIPTS = {
     "blocks": [
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Split into 2 groups of 10 — Hangar-first / Drone-first, swap after ~4 min. Guide stays with group through to I&I.</em>"
+      "html": "<em><strong>Action:</strong> Split into 2 groups of 10 — Group 1 / Group 2, swap after ~4 min. Guide stays with group through to I&I.</em>"
      },
      {
       "cat": "speak",
@@ -3667,7 +3119,7 @@ window.TOUR_SCRIPTS = {
    {
     "seq": "6",
     "time": "10 min: 2 booths x 5 min",
-    "venue": "SP I&I @ T11SQ (Hangar-first group)",
+    "venue": "SP I&I @ T11SQ (Group 1)",
     "blocks": [
      {
       "cat": "action",
@@ -3681,13 +3133,260 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "heading",
-      "html": "<strong>Hangar-first group booths</strong>"
+      "html": "<strong>Group 1 booths</strong>"
      },
      {
       "cat": "bullets",
       "items": [
        "<strong>Booth 1:</strong> DI01MI – Changi Airport Airside Driving Virtual Reality program",
        "<strong>Booth 2:</strong> DI02MI – AI-Enabled Vision Inspection System for Precision Components"
+      ]
+     },
+     {
+      "cat": "action",
+      "html": "<em><strong>Action:</strong> At each booth, have the project members explain their project (~5 min). Encourage questions.</em>"
+     }
+    ]
+   },
+   {
+    "seq": "7",
+    "time": "1 min",
+    "venue": "SP I&I @ T11SQ — Handover to ACERs",
+    "blocks": [
+     {
+      "cat": "walktalk",
+      "html": "<em><strong>Walk & Talk:</strong> Share about student life — your CCA, friends, favourite spot.</em>"
+     },
+     {
+      "cat": "walktalk",
+      "html": "<em><strong>Walk & Talk:</strong> Ask which course interests them; share tips on choosing.</em>"
+     },
+     {
+      "cat": "speak",
+      "html": "That's a wrap!"
+     },
+     {
+      "cat": "speak",
+      "html": "Thank you! Feel free to explore more after your programme — hope to see you as an SP student!"
+     },
+     {
+      "cat": "action",
+      "html": "<em><strong>Action:</strong> Headcount, then hand the students back to the ACERs.</em>"
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "heading": "Our 8 engineering courses",
+    "items": [
+     "<strong>DEEE (S99):</strong> close to 70 years, 20,000+ graduates; power, electronics, chips, 5G; 7 Year-3 specialisations (Biomedical, IoT & Communication, Microelectronics, Power, Rapid Transit Technology, Robotics Intelligence, Sustainable Energy).",
+     "<strong>DCPE (S53):</strong> hardware + software; AI, IoT, cloud, cyber security; Year 2 path: Computer Engineering & Software, or Computer Networking & Security; aligned to Cisco and AWS certifications.",
+     "<strong>DEB (S42):</strong> engineering + business; modules from EEE, MAE and Business; overseas technopreneurship immersion in Japan or China; 22-week internship.",
+     "<strong>DASE (S90):</strong> aircraft electronics (avionics); CAAS-endorsed; A320 simulator; options for Private Pilot Licence and CAAS drone pilot licence.",
+     "<strong>DARE (S88):</strong> since 2002; SAR-147 Aerohub (4,660 sq m, 4 aircraft, 2 full-motion simulators); common MAE Year 1; 4 elective tracks; prepares for CAAS SAR-66 exams.",
+     "<strong>DME (S91):</strong> since 1958; most broad-based; 4 specialisations (Biomedical, Energy & Sustainability, Rapid Transit Technology, Smart Manufacturing & Robotics).",
+     "<strong>DMRO (S73):</strong> mechanical + electronics + programming to build robots and intelligent systems; dedicated DMRO Learning Space.",
+     "<strong>CEP (S40):</strong> try different disciplines in Semester 1, then choose 1 of the 7 diplomas."
+    ]
+   },
+   {
+    "heading": "Beyond the classroom",
+    "items": [
+     "Scholarships: e.g. SP Engineering Scholarship, A*STAR Science Award, DSTA, SAF and Home Team sponsorships.",
+     "University Accelerated Pathway Programme (UAPP) with NUS, NTU, SUTD or SIT (partners vary by course).",
+     "Student ambassadors and academic clubs."
+    ]
+   },
+   {
+    "heading": "DARE vs DASE",
+    "items": [
+     "<strong>DARE:</strong> the \"moving\" systems: engines, control surfaces, landing gear, hydraulics.",
+     "<strong>DASE:</strong> the electronic systems: autopilot, navigation, instruments."
+    ]
+   }
+  ]
+ },
+ "Sec - Tour S3 - DARE Discovery - Group 2": {
+  "title": "Tour S3: DARE Discovery – Aerohub L2 (T18A210) → Hangar & Drone Course → SP I&I",
+  "meta": {
+   "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
+   "Tour Size": "20 (split into 2 groups of 10; groups swap at L2 and go to their own I&I booths)",
+   "Frequency": "Every 30 min (round robin)",
+   "Duration": "30 min: Briefing + Discovery (15 min), SP I&I (15 min)",
+   "Handover": "T11SQ"
+  },
+  "quickNotes": [
+   "<strong>Your group:</strong> Group 2 → drone course → L2 Hangar → SP I&I (your 2 booths) → T11SQ (ACERs).",
+   "ACERs hand the students over to you at <strong>T18A210</strong>. Do a headcount.",
+   "Use the <strong>L2 briefing room</strong> for Tour S3.",
+   "L2 only (no L4 for Tour S3). After the briefing, split into <strong>2 groups of 10</strong> that <strong>swap halfway</strong>: Group 1 does the <strong>hangar</strong> then the <strong>drone course</strong>; Group 2 does the reverse. Each guide stays with their group to I&I.",
+   "ACERs follow the group throughout the tour.",
+   "After all activities, do a headcount and hand the students back to the ACERs at <strong>T11SQ</strong>.",
+   "At SP I&I, take your group to the <strong>Group 2's 2 booths</strong> (see I&I row), about 5 min each.",
+   "Return to the holding area when done."
+  ],
+  "steps": [
+   {
+    "seq": "0",
+    "time": "1 min",
+    "venue": "T18A210 (handover point)",
+    "blocks": [
+     {
+      "cat": "action",
+      "html": "<em><strong>Action:</strong> Receive the students from the ACERs. Headcount.</em>"
+     },
+     {
+      "cat": "speak",
+      "html": "Hi everyone, I am __ and this is __, student ambassadors from the School of MAE."
+     },
+     {
+      "cat": "speak",
+      "html": "We'll start with a briefing, then Discovery, then SP I&I."
+     },
+     {
+      "cat": "walktalk",
+      "html": "<em><strong>Walk & Talk:</strong> Introduce yourself — course, year, why you chose it.</em>"
+     }
+    ]
+   },
+   {
+    "seq": "1",
+    "time": "5–10 min, incl. video",
+    "venue": "DARE Sec Sch Briefing @ Aerohub L2 Briefing Room (Tour S3)",
+    "blocks": [
+     {
+      "cat": "bullets",
+      "items": [
+       "Welcome to the Aerohub, home of SP's Diploma in Aeronautical Engineering (DARE).",
+       "Safety: nearest exit/assembly area in an emergency. Don't touch equipment unless invited."
+      ]
+     },
+     {
+      "cat": "action",
+      "html": "<em><strong>Action:</strong> Play the video/PPT (school, courses, scholarships, route).</em>"
+     },
+     {
+      "cat": "bullets",
+      "items": [
+       "Next: DARE Discovery on Level 2. We split into 2 groups of 10: one starts at the hangar, the other at the drone course, then the groups swap.",
+       "Questions about any course? Ask us anytime."
+      ]
+     }
+    ]
+   },
+   {
+    "seq": "2",
+    "time": "1 min",
+    "venue": "T18A210 (2 groups, swap halfway)",
+    "blocks": [
+     {
+      "cat": "action",
+      "html": "<em><strong>Action:</strong> Split into 2 groups of 10 — Group 1 / Group 2, swap after ~4 min. Guide stays with group through to I&I.</em>"
+     },
+     {
+      "cat": "speak",
+      "html": "Please follow your guide. Halfway through, the groups swap, so you will see both."
+     }
+    ]
+   },
+   {
+    "seq": "3",
+    "time": "4 min",
+    "venue": "Aero Discovery @ L2 Drone course (outside hangar) (1st stop)",
+    "blocks": [
+     {
+      "cat": "speak",
+      "html": "<strong>Outside the hangar: Drone Obstacle Course / Drone Soccer</strong>"
+     },
+     {
+      "cat": "bullets",
+      "items": [
+       "Our students compete in events like the Singapore Amazing Flying Machine Competition (SAFMC). Who wants to have a go?"
+      ]
+     },
+     {
+      "cat": "action",
+      "html": "<em><strong>Action:</strong> Brief on safety, then let visitors fly the course or play drone soccer.</em>"
+     }
+    ]
+   },
+   {
+    "seq": "4",
+    "time": "4 min",
+    "venue": "Aero Discovery @ L2 Hangar (T18A212) (2nd stop)",
+    "blocks": [
+     {
+      "cat": "action",
+      "html": "<em><strong>Action:</strong> Swap: bring your group into the hangar.</em>"
+     },
+     {
+      "cat": "heading",
+      "html": "<strong>Level 2: Hangar</strong>"
+     },
+     {
+      "cat": "bullets",
+      "items": [
+       "Real aircraft used in practical lessons: <strong>A-4SU Skyhawk</strong> (ex-RSAF), <strong>Hawker 700/800</strong>, <strong>King Air 90</strong>, plus the <strong>Super Puma</strong> helicopter.",
+       "Also here: DASE flight simulator, EASA-certified composite repair facility, AR/VR learning space and Year 3 project centre.",
+       "DARE: common MAE curriculum in Year 1, aero specialisation from Year 2, with 4 elective tracks: Aero Design & Manufacturing; Aerospace Emerging Technology; Aviation Management; Aircraft Maintenance & Composite Repair.",
+       "Prepares you for the CAAS SAR-66 licence exams.",
+       "Industry partners: ACRATS and JADE (co-located here), ST Engineering Aerospace and SIA Engineering Company; final-year projects are done with industry."
+      ]
+     },
+     {
+      "cat": "action",
+      "html": "<em><strong>Action:</strong> Photo time. Remind visitors to mind protruding aircraft parts.</em>"
+     }
+    ]
+   },
+   {
+    "seq": "5",
+    "time": "walk",
+    "venue": "→ SP I&I @ T11SQ",
+    "blocks": [
+     {
+      "cat": "action",
+      "html": "<em><strong>Action:</strong> Each guide takes their own group of 10 to I&I.</em>"
+     },
+     {
+      "cat": "speak",
+      "html": "Discovery's done — next, SP I&I at Eleven Square."
+     },
+     {
+      "cat": "walktalk",
+      "html": "<em><strong>Walk & Talk:</strong> Share a project/lab you enjoyed, or your Year 3 internship plans.</em>"
+     },
+     {
+      "cat": "walktalk",
+      "html": "<em><strong>Walk & Talk:</strong> Point out landmarks on the way <mark>[fill in]</mark>.</em>"
+     }
+    ]
+   },
+   {
+    "seq": "6",
+    "time": "10 min: 2 booths x 5 min",
+    "venue": "SP I&I @ T11SQ (Group 2)",
+    "blocks": [
+     {
+      "cat": "action",
+      "html": "<em><strong>Action:</strong> Same guide conducts the I&I tour.</em>"
+     },
+     {
+      "cat": "bullets",
+      "items": [
+       "Welcome to Eleven Square — Year 3 internships and final-year industry projects."
+      ]
+     },
+     {
+      "cat": "heading",
+      "html": "<strong>Group 2 booths</strong>"
+     },
+     {
+      "cat": "bullets",
+      "items": [
+       "<strong>Booth 1:</strong> AI03E – AI for Engaged Learning in Engineering Modules",
+       "<strong>Booth 2:</strong> AI02E – AeroInnovate: Inside the Avionics Powering Tomorrow's Drones"
       ]
      },
      {
