@@ -1029,7 +1029,6 @@ window.TOUR_SCRIPTS = {
        "DME: most broad-based engineering course, in demand across all sectors.",
        "4 specialisations: Biomedical; Energy & Sustainability; Rapid Transit Technology; Smart Manufacturing & Robotics.",
        "AMC set-up: automated storage and retrieval → robotic assembly → AI 3D inspection, built with partners such as Bosch Rexroth, ABB and Siemens.",
-       "Newest: AI-driven 3D vision cobot that sorts by size and colour.",
        "Want to keep all doors open? DME is for you.",
        "<mark>Station activity TBC, e.g. 3D-printed keychain</mark>"
       ]
@@ -2359,7 +2358,6 @@ window.TOUR_SCRIPTS = {
        "DME: most broad-based engineering course, in demand across all sectors.",
        "4 specialisations: Biomedical; Energy & Sustainability; Rapid Transit Technology; Smart Manufacturing & Robotics.",
        "AMC set-up: automated storage and retrieval → robotic assembly → AI 3D inspection, built with partners such as Bosch Rexroth, ABB and Siemens.",
-       "Newest: AI-driven 3D vision cobot that sorts by size and colour.",
        "Want to keep all doors open? DME is for you.",
        "<mark>Station activity TBC, e.g. 3D-printed keychain</mark>"
       ]
