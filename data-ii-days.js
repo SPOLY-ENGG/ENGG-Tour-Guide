@@ -3,7 +3,7 @@
 // Keys are the same script keys as window.TOUR_SCRIPTS. The page picks the day
 // from today's Singapore date (or the admin test-date override) and shows that
 // day's 2 booths in the I&I step and circled on the floor-plan map.
-// `tours` lists which tour types run that day (6 Jan Sec only, 9 Jan Public only).
+// `tours` lists which tour types run that day (currently Public and Sec on all 4 days).
 // Booth codes are the V7 floor-plan codes, matched by project title (the sheet's
 // daily tabs sometimes carry register codes such as DI11EI/SI13EI instead).
 // Public Aero is one group (L4 then L2): it uses the sheet's "L4-first" row.
@@ -13,35 +13,25 @@ window.II_DAYS = {
       "date": "2027-01-06",
       "label": "Day 1",
       "short": "Wed 6 Jan",
-      "tours": [
-        "sec"
-      ]
+      "tours": ["public", "sec"]
     },
     {
       "date": "2027-01-07",
       "label": "Day 2",
       "short": "Thu 7 Jan",
-      "tours": [
-        "public",
-        "sec"
-      ]
+      "tours": ["public", "sec"]
     },
     {
       "date": "2027-01-08",
       "label": "Day 3",
       "short": "Fri 8 Jan",
-      "tours": [
-        "public",
-        "sec"
-      ]
+      "tours": ["public", "sec"]
     },
     {
       "date": "2027-01-09",
       "label": "Day 4",
       "short": "Sat 9 Jan",
-      "tours": [
-        "public"
-      ]
+      "tours": ["public", "sec"]
     }
   ],
   "booths": {
