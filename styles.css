@@ -613,3 +613,4 @@ body.is-editing .edit-toggle { background: var(--accent); border-color: var(--ac
 .type-card.not-running { opacity: 0.55; position: relative; }
 .not-running-tag { display: inline-block; margin-top: 0.4rem; padding: 0.15rem 0.7rem; border-radius: var(--radius-pill); background: var(--tint-3-bg); border: 1px solid var(--tint-3-border); color: var(--tint-3-ink); font-size: 0.78rem; font-weight: 700; }
 .no-tour-notice { margin: 0.4rem 0 1rem; padding: 0.7rem 1rem; border-radius: var(--radius); background: var(--tint-3-bg); border: 1px solid var(--tint-3-border); color: var(--tint-3-ink); font-weight: 700; }
+.pill-link[hidden] { display: none; }

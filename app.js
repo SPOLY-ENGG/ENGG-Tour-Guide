@@ -92,6 +92,9 @@
     var r = resolveDay();
     var el = document.getElementById('dayBadge');
     el.textContent = '📅 ' + dayText(r);
+    document.querySelectorAll('[data-type-pill]').forEach(function (a) {
+      a.hidden = !typeRunsToday(a.getAttribute('data-type-pill'));
+    });
     el.className = 'day-badge' + (r.mode === 'test' ? ' is-test' : '') + (r.mode === 'offday' ? ' is-off' : '');
   }
   function typeRunsToday(typeId) {
@@ -150,7 +153,7 @@
     var dr = resolveDay();
     html += '<div class="day-banner' + (dr.mode === 'test' ? ' is-test' : '') + (dr.mode === 'offday' ? ' is-off' : '') + '">📅 ' + esc(dayText(dr)) + '<small>' + esc(runningText(dr)) + ' I&I booths follow this day.</small></div>';
     html += '<div class="type-grid">';
-    ['public', 'sec'].forEach(function (typeId) {
+    ['public', 'sec'].filter(typeRunsToday).forEach(function (typeId) {
       var t = STRUCTURE[typeId];
       html += '<a class="type-card tint-' + (t.tint || 1) + (typeRunsToday(typeId) ? '' : ' not-running') + '" href="#/' + typeId + '">';
       html += '<span class="icon">' + t.icon + '</span>';
