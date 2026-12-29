@@ -2,28 +2,33 @@
 // tours. Keys are the same script keys as window.TOUR_SCRIPTS. The page picks
 // the day from today's Singapore date (or the admin test-date override) and
 // shows that day's 2 booths in the I&I step and on the floor-plan map.
-// Until per-day sheets are supplied, every day carries the same assignment.
+// Each day's `tours` lists which tour types run that day (6 Jan Sec only, 9 Jan
+// Public only). Until per-day sheets are supplied, every day carries the same assignment.
 window.II_DAYS = {
   days: [
     {
       "date": "2027-01-06",
       "label": "Day 1",
-      "short": "Wed 6 Jan"
+      "short": "Wed 6 Jan",
+      "tours": ["sec"]
     },
     {
       "date": "2027-01-07",
       "label": "Day 2",
-      "short": "Thu 7 Jan"
+      "short": "Thu 7 Jan",
+      "tours": ["public", "sec"]
     },
     {
       "date": "2027-01-08",
       "label": "Day 3",
-      "short": "Fri 8 Jan"
+      "short": "Fri 8 Jan",
+      "tours": ["public", "sec"]
     },
     {
       "date": "2027-01-09",
       "label": "Day 4",
-      "short": "Sat 9 Jan"
+      "short": "Sat 9 Jan",
+      "tours": ["public"]
     }
   ],
   booths: {

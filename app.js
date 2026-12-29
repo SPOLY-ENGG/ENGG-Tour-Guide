@@ -94,6 +94,19 @@
     el.textContent = '📅 ' + dayText(r);
     el.className = 'day-badge' + (r.mode === 'test' ? ' is-test' : '') + (r.mode === 'offday' ? ' is-off' : '');
   }
+  function typeRunsToday(typeId) {
+    return resolveDay().day.tours.indexOf(typeId) !== -1;
+  }
+  function typeName(typeId) { return typeId === 'public' ? 'Public' : 'Sec School'; }
+  function runningText(r) {
+    var t = r.day.tours;
+    return t.length === 2 ? 'Public and Sec School tours run today.' : 'Only the ' + typeName(t[0]) + ' tour runs today.';
+  }
+  function noTourNotice(typeId) {
+    if (typeRunsToday(typeId)) return '';
+    var d = resolveDay().day;
+    return '<div class="no-tour-notice">⚠ No ' + typeName(typeId) + ' tour on ' + esc(d.label + ' (' + d.short + ')') + '.</div>';
+  }
   function dayBoothsFor(scriptKey) {
     var cfg = II_DAYS.booths[resolveDay().day.date];
     return (cfg && cfg[scriptKey]) || null;
@@ -135,13 +148,14 @@
     var html = '';
     html += '<h1>🛫 SPOH 2027 — Engineering Tour Guide</h1>';
     var dr = resolveDay();
-    html += '<div class="day-banner' + (dr.mode === 'test' ? ' is-test' : '') + (dr.mode === 'offday' ? ' is-off' : '') + '">📅 ' + esc(dayText(dr)) + '<small>I&I booths follow this day.</small></div>';
+    html += '<div class="day-banner' + (dr.mode === 'test' ? ' is-test' : '') + (dr.mode === 'offday' ? ' is-off' : '') + '">📅 ' + esc(dayText(dr)) + '<small>' + esc(runningText(dr)) + ' I&I booths follow this day.</small></div>';
     html += '<div class="type-grid">';
     ['public', 'sec'].forEach(function (typeId) {
       var t = STRUCTURE[typeId];
-      html += '<a class="type-card tint-' + (t.tint || 1) + '" href="#/' + typeId + '">';
+      html += '<a class="type-card tint-' + (t.tint || 1) + (typeRunsToday(typeId) ? '' : ' not-running') + '" href="#/' + typeId + '">';
       html += '<span class="icon">' + t.icon + '</span>';
       html += '<h2>' + esc(t.label) + '</h2>';
+      if (!typeRunsToday(typeId)) html += '<span class="not-running-tag">No tour today</span>';
       html += '</a>';
     });
     html += '</div>';
@@ -154,6 +168,7 @@
     var html = '';
     html += crumbs([{ label: t.label }]);
     html += '<h1>' + esc(t.icon) + ' ' + esc(t.label) + '</h1>';
+    html += noTourNotice(typeId);
     html += '<div class="card-grid">';
     t.groups.forEach(function (g) {
       html += '<a class="pick-card tint-' + g.tint + '" href="#/' + typeId + '/' + g.id + '">';
@@ -176,6 +191,7 @@
       { label: g.name },
     ]);
     html += '<h1>' + esc(g.name) + '</h1>';
+    html += noTourNotice(typeId);
     html += '<p class="lede">' + esc(g.summary) + '</p>';
     html += '<div class="card-grid">';
     g.subgroups.forEach(function (sg) {
@@ -281,6 +297,7 @@
       { label: g.name, href: '#/' + typeId + '/' + groupId },
       { label: sg.name },
     ]);
+    html += noTourNotice(typeId);
     html += '<div class="script-header">';
     html += '<h1>' + esc(script.title) + '</h1>';
     html += factsStrip(script.meta, sg.key);

@@ -609,3 +609,7 @@ body.is-editing .edit-toggle { background: var(--accent); border-color: var(--ac
 .day-test { margin: 0.6rem 0; }
 .day-test label { display: block; font-weight: 700; margin-bottom: 0.25rem; }
 .day-test select { width: 100%; padding: 0.4rem; border-radius: var(--radius-sm); border: 1px solid var(--border); font: inherit; }
+
+.type-card.not-running { opacity: 0.55; position: relative; }
+.not-running-tag { display: inline-block; margin-top: 0.4rem; padding: 0.15rem 0.7rem; border-radius: var(--radius-pill); background: var(--tint-3-bg); border: 1px solid var(--tint-3-border); color: var(--tint-3-ink); font-size: 0.78rem; font-weight: 700; }
+.no-tour-notice { margin: 0.4rem 0 1rem; padding: 0.7rem 1rem; border-radius: var(--radius); background: var(--tint-3-bg); border: 1px solid var(--tint-3-border); color: var(--tint-3-ink); font-weight: 700; }
