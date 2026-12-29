@@ -576,3 +576,36 @@ body.is-editing .edit-toggle { background: var(--accent); border-color: var(--ac
   font-size: 0.78rem;
 }
 .edit-panel-reset:hover { color: var(--accent); border-color: var(--accent); }
+
+/* I&I day indicator + admin test-date picker */
+.day-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.35rem 0.8rem;
+  border-radius: var(--radius-pill);
+  background: var(--tint-2-bg);
+  border: 1px solid var(--tint-2-border);
+  color: var(--tint-2-ink);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+.day-badge.is-test { background: var(--accent); border-color: var(--accent); color: var(--accent-contrast); }
+.day-badge.is-off { background: var(--tint-3-bg); border-color: var(--tint-3-border); color: var(--tint-3-ink); }
+
+.day-banner {
+  margin: 0.4rem 0 1.2rem;
+  padding: 0.9rem 1.1rem;
+  border-radius: var(--radius);
+  background: var(--tint-2-bg);
+  border: 1px solid var(--tint-2-border);
+  color: var(--tint-2-ink);
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+.day-banner small { display: block; margin-top: 0.15rem; font-weight: 500; font-size: 0.8rem; opacity: 0.85; }
+.day-banner.is-test { background: var(--accent); border-color: var(--accent); color: var(--accent-contrast); }
+.day-banner.is-off { background: var(--tint-3-bg); border-color: var(--tint-3-border); color: var(--tint-3-ink); }
+
+.day-test { margin: 0.6rem 0; }
+.day-test label { display: block; font-weight: 700; margin-bottom: 0.25rem; }
+.day-test select { width: 100%; padding: 0.4rem; border-radius: var(--radius-sm); border: 1px solid var(--border); font: inherit; }

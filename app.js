@@ -3,6 +3,8 @@
   var STRUCTURE = window.TOUR_STRUCTURE;
   var SCRIPTS = window.TOUR_SCRIPTS;
   var II_MAP = window.II_MAP;
+  var II_DAYS = window.II_DAYS;
+  var DAY_OVERRIDE_KEY = 'etg.dayOverride.v1';
 
   var EDIT_PASSWORD = 'ENGG$888';
   var STRUCT_STORAGE_KEY = 'etg.edits.structure.v1';
@@ -54,6 +56,49 @@
     saveJSON(SCRIPT_STORAGE_KEY, scriptOverrides);
   }
 
+
+  // ---- Event day: auto from today's Singapore date, or an admin test override ----
+  function sgToday() {
+    return new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Singapore' }).format(new Date());
+  }
+  function dayByDate(date) {
+    return II_DAYS.days.filter(function (d) { return d.date === date; })[0] || null;
+  }
+  function getDayOverride() {
+    try { return localStorage.getItem(DAY_OVERRIDE_KEY) || ''; } catch (e) { return ''; }
+  }
+  function setDayOverride(date) {
+    try {
+      if (date) localStorage.setItem(DAY_OVERRIDE_KEY, date);
+      else localStorage.removeItem(DAY_OVERRIDE_KEY);
+    } catch (e) { /* ignore */ }
+  }
+  // { day, mode: 'test' | 'auto' | 'offday' } — day is always a configured day
+  // (off-event dates fall back to Day 1's configuration).
+  function resolveDay() {
+    var ov = dayByDate(getDayOverride());
+    if (ov) return { day: ov, mode: 'test' };
+    var today = dayByDate(sgToday());
+    if (today) return { day: today, mode: 'auto' };
+    return { day: II_DAYS.days[0], mode: 'offday' };
+  }
+  function dayText(r) {
+    var d = r.day;
+    if (r.mode === 'test') return 'TEST · ' + d.label + ' · ' + d.short;
+    if (r.mode === 'offday') return 'Not an event day · showing ' + d.label + ' (' + d.short + ')';
+    return 'Today: ' + d.label + ' · ' + d.short;
+  }
+  function renderDayBadge() {
+    var r = resolveDay();
+    var el = document.getElementById('dayBadge');
+    el.textContent = '📅 ' + dayText(r);
+    el.className = 'day-badge' + (r.mode === 'test' ? ' is-test' : '') + (r.mode === 'offday' ? ' is-off' : '');
+  }
+  function dayBoothsFor(scriptKey) {
+    var cfg = II_DAYS.booths[resolveDay().day.date];
+    return (cfg && cfg[scriptKey]) || null;
+  }
+
   function esc(s) {
     return String(s == null ? '' : s)
       .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -89,6 +134,8 @@
   function renderHome() {
     var html = '';
     html += '<h1>🛫 SPOH 2027 — Engineering Tour Guide</h1>';
+    var dr = resolveDay();
+    html += '<div class="day-banner' + (dr.mode === 'test' ? ' is-test' : '') + (dr.mode === 'offday' ? ' is-off' : '') + '">📅 ' + esc(dayText(dr)) + '<small>I&I booths follow this day.</small></div>';
     html += '<div class="type-grid">';
     ['public', 'sec'].forEach(function (typeId) {
       var t = STRUCTURE[typeId];
@@ -168,6 +215,7 @@
       if (b.cat === 'bullets') {
         html += '<div class="block block-bullets"><ul>';
         (b.items || []).forEach(function (it, ii) {
+          if (b.dayBooths) { html += '<li>' + it + '</li>'; return; }
           html += '<li' + edAttr({ ep: 'bullet', 'ep-step': i, 'ep-block': bi, 'ep-item': ii, 'ep-script': scriptKey }) + '>' + it + '</li>';
         });
         html += '</ul></div>';
@@ -181,10 +229,11 @@
 
   function renderIIMap(scriptKey) {
     if (!II_MAP) return '';
-    var codes = II_MAP.tourBooths[scriptKey];
-    if (!codes || !codes.length) return '';
+    var booths = dayBoothsFor(scriptKey);
+    if (!booths || !booths.length) return '';
+    var codes = booths.map(function (b) { return b.code; });
     var html = '<div class="ii-map"><h2>📍 Find Your Booths at I&I</h2>';
-    html += '<p class="ii-map-hint">Your 2 booths are circled on the SP I&I floor plan (Eleven Square, T11SQ).</p>';
+    html += '<p class="ii-map-hint">Your 2 booths for ' + esc(resolveDay().day.label + ' (' + resolveDay().day.short + ')') + ' are circled on the SP I&I floor plan (Eleven Square, T11SQ).</p>';
     html += '<div class="ii-map-wrap"><img src="' + II_MAP.image + '" alt="SP I&I floor plan">';
     codes.forEach(function (code, i) {
       var pos = II_MAP.boothPositions[code];
@@ -211,6 +260,19 @@
     if (!script) {
       appEl.innerHTML = '<p>Script data not found for "' + esc(sg.key) + '".</p>';
       return;
+    }
+
+    var dayBooths = dayBoothsFor(sg.key);
+    if (dayBooths) {
+      script = JSON.parse(JSON.stringify(script));
+      script.steps.forEach(function (st) {
+        (st.blocks || []).forEach(function (b) {
+          if (b.cat === 'bullets' && (b.items || []).some(function (it) { return it.indexOf('Booth 1:') !== -1; })) {
+            b.items = dayBooths.map(function (bt, n) { return '<strong>Booth ' + (n + 1) + ':</strong> ' + esc(bt.code) + ' – ' + esc(bt.title); });
+            b.dayBooths = true;
+          }
+        });
+      });
     }
 
     var html = '';
@@ -273,6 +335,7 @@
     } else {
       renderNotFound();
     }
+    renderDayBadge();
     window.scrollTo(0, 0);
   }
 
@@ -389,6 +452,28 @@
       handleEditSave(el);
     }
   });
+
+  // Admin test-date picker (inside the edit panel, so it needs the edit password).
+  var dayTestSelect = document.getElementById('dayTestSelect');
+  dayTestSelect.innerHTML = '<option value="">Auto (today\'s date)</option>' + II_DAYS.days.map(function (d) {
+    return '<option value="' + d.date + '">' + esc(d.label + ' · ' + d.short) + '</option>';
+  }).join('');
+  dayTestSelect.value = getDayOverride();
+  dayTestSelect.addEventListener('change', function () {
+    setDayOverride(dayTestSelect.value);
+    route();
+  });
+  editResetBtn.addEventListener('click', function () { setDayOverride(''); });
+
+  // Roll over to the next day's configuration at midnight without a reload.
+  var shownDay = resolveDay().day.date;
+  setInterval(function () {
+    var d = resolveDay().day.date;
+    if (d !== shownDay) {
+      shownDay = d;
+      if (!editUnlocked) route(); else renderDayBadge();
+    }
+  }, 60000);
 
   window.addEventListener('hashchange', route);
   window.addEventListener('DOMContentLoaded', route);

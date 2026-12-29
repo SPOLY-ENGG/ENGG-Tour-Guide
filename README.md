@@ -61,3 +61,7 @@ confirmed (see `SPOH2027_IandI_Booth_Assignment.xlsx`, Status column reads
 "Done" for all 16 rows) and the scripts show the real booth number + project
 title for each. If a booth is reassigned later, update the relevant step's
 text in the source docx and regenerate `data-scripts.js`.
+
+## I&I booths per day
+
+`data-ii-days.js` holds each event day's (6, 7, 8, 9 Jan 2027) I&I booths for every tour. The page picks the day from today's Singapore date and shows it in the header and on the front page; off-event dates show Day 1's configuration. After unlocking **✎ Edit**, the "I&I test date" picker overrides the day (this browser only; the header badge turns red "TEST") — pick "Auto" to go back.

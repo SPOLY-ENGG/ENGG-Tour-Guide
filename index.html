@@ -11,6 +11,7 @@
   <header class="site-header">
     <a class="brand" href="#/">🛫 ENGG Tour Guide</a>
     <div class="header-actions">
+      <span class="day-badge" id="dayBadge"></span>
       <a class="pill-link" href="#/public">👥 Public</a>
       <a class="pill-link" href="#/sec">🏫 Sec School</a>
       <button type="button" id="editToggleBtn" class="pill-link edit-toggle">✎ Edit</button>
@@ -29,6 +30,10 @@
       <button type="button" id="editPanelCloseBtn" class="edit-panel-close" aria-label="Exit edit mode">✕</button>
     </div>
     <p class="edit-panel-hint">Click any highlighted text to retype it. Changes auto-save in this browser only — copy the text below back into the source files to make them the default for everyone.</p>
+    <div class="day-test">
+      <label for="dayTestSelect">I&amp;I test date (this browser only)</label>
+      <select id="dayTestSelect"></select>
+    </div>
     <div id="editPanelBody"></div>
     <button type="button" id="editResetBtn" class="edit-panel-reset">Reset all edits (this browser)</button>
   </div>
@@ -36,6 +41,7 @@
   <script src="data-structure.js"></script>
   <script src="data-scripts.js"></script>
   <script src="data-ii-map.js"></script>
+  <script src="data-ii-days.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
