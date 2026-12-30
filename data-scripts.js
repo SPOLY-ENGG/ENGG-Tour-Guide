@@ -1,10 +1,10 @@
-// Auto-generated from the supplied SPOH2027_Tour_Scripts.zip docx files.
-// Do not hand-edit — regenerate from the source docs if content changes.
+// Auto-generated from the supplied Tour Script docx files (12_Tour_Script.zip) with the
+// requested wording edits applied. Booth numbers come from data-ii-days.js, not this file.
 window.TOUR_SCRIPTS = {
  "Public - EEE Discovery - DASE Group": {
   "title": "EEE Discovery Tour (DEEE • DCPE • DEB • DASE) – LT12C → T12 Level 1 → SP I&I (T11SQ) → T1621",
   "meta": {
-   "Dates": "Thu 7 – Sat 9 Jan 2027",
+   "Dates": "Thu 7 & Fri 8 Jan 2027 (full day); Sat 9 Jan 2027 (AM 11am–3pm, PM 3–5pm)",
    "Tour Size": "25 (max)",
    "Frequency": "Every 30 min",
    "Duration": "30–40 min (Briefing + Discovery), then SP I&I",
@@ -165,8 +165,7 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> DI12EI – Guided 360: Practise in VR, Thrive in Real Life",
-       "<strong>Booth 2:</strong> DI17EI – One Team, Many Robots: The Future of Smart Factories"
+       "<strong>Booths:</strong> See the day’s page in the Tours Overview pack (booths change by day and, on Wed and Sat, between AM and PM)."
       ]
      },
      {
@@ -234,7 +233,7 @@ window.TOUR_SCRIPTS = {
  "Public - EEE Discovery - DCPE Group": {
   "title": "EEE Discovery Tour (DEEE • DCPE • DEB • DASE) – LT12C → T12 Level 1 → SP I&I (T11SQ) → T1621",
   "meta": {
-   "Dates": "Thu 7 – Sat 9 Jan 2027",
+   "Dates": "Thu 7 & Fri 8 Jan 2027 (full day); Sat 9 Jan 2027 (AM 11am–3pm, PM 3–5pm)",
    "Tour Size": "25 (max)",
    "Frequency": "Every 30 min",
    "Duration": "30–40 min (Briefing + Discovery), then SP I&I",
@@ -395,8 +394,7 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> SI12EI – From Power Station to Your Plug: Real Engineering in 3D",
-       "<strong>Booth 2:</strong> SI11EI – Smart Bins: Real-Time Waste Tracking"
+       "<strong>Booths:</strong> See the day’s page in the Tours Overview pack (booths change by day and, on Wed and Sat, between AM and PM)."
       ]
      },
      {
@@ -464,7 +462,7 @@ window.TOUR_SCRIPTS = {
  "Public - EEE Discovery - DEB Group": {
   "title": "EEE Discovery Tour (DEEE • DCPE • DEB • DASE) – LT12C → T12 Level 1 → SP I&I (T11SQ) → T1621",
   "meta": {
-   "Dates": "Thu 7 – Sat 9 Jan 2027",
+   "Dates": "Thu 7 & Fri 8 Jan 2027 (full day); Sat 9 Jan 2027 (AM 11am–3pm, PM 3–5pm)",
    "Tour Size": "25 (max)",
    "Frequency": "Every 30 min",
    "Duration": "30–40 min (Briefing + Discovery), then SP I&I",
@@ -625,8 +623,7 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> DI13EI – EyeBot: Your AI Buddy for Eye Care",
-       "<strong>Booth 2:</strong> DI16EI – Talk to the Robot: Embodied AI That Thinks Before It Moves"
+       "<strong>Booths:</strong> See the day’s page in the Tours Overview pack (booths change by day and, on Wed and Sat, between AM and PM)."
       ]
      },
      {
@@ -694,7 +691,7 @@ window.TOUR_SCRIPTS = {
  "Public - EEE Discovery - DEEE Group": {
   "title": "EEE Discovery Tour (DEEE • DCPE • DEB • DASE) – LT12C → T12 Level 1 → SP I&I (T11SQ) → T1621",
   "meta": {
-   "Dates": "Thu 7 – Sat 9 Jan 2027",
+   "Dates": "Thu 7 & Fri 8 Jan 2027 (full day); Sat 9 Jan 2027 (AM 11am–3pm, PM 3–5pm)",
    "Tour Size": "25 (max)",
    "Frequency": "Every 30 min",
    "Duration": "30–40 min (Briefing + Discovery), then SP I&I",
@@ -855,8 +852,7 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> DI15EI – Meet CiteCheck SG: Legal Citation Checking Under 5 Minutes",
-       "<strong>Booth 2:</strong> DI14EI – 5 Mins to 30 Secs: GenAI That Speeds Up Aircraft Repairs"
+       "<strong>Booths:</strong> See the day’s page in the Tours Overview pack (booths change by day and, on Wed and Sat, between AM and PM)."
       ]
      },
      {
@@ -924,7 +920,7 @@ window.TOUR_SCRIPTS = {
  "Public - MAE Discovery - DME Group": {
   "title": "MAE Discovery Tour (DMRO • DME • CEP) – Advanced Manufacturing Centre (W13) → SP I&I (T11SQ) → T1621",
   "meta": {
-   "Dates": "Thu 7 – Sat 9 Jan 2027",
+   "Dates": "Thu 7 & Fri 8 Jan 2027 (full day); Sat 9 Jan 2027 (AM 11am–3pm, PM 3–5pm)",
    "Tour Size": "25 (max)",
    "Frequency": "Every 30 min",
    "Duration": "30–40 min (Briefing + Discovery), then SP I&I",
@@ -1084,8 +1080,7 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> SI02MI – CircularAM: Recycling of 3D-printed plastic",
-       "<strong>Booth 2:</strong> SI01MI – Project Skyscrub"
+       "<strong>Booths:</strong> See the day’s page in the Tours Overview pack (booths change by day and, on Wed and Sat, between AM and PM)."
       ]
      },
      {
@@ -1153,7 +1148,7 @@ window.TOUR_SCRIPTS = {
  "Public - MAE Discovery - DMRO Group": {
   "title": "MAE Discovery Tour (DMRO • DME • CEP) – Advanced Manufacturing Centre (W13) → SP I&I (T11SQ) → T1621",
   "meta": {
-   "Dates": "Thu 7 – Sat 9 Jan 2027",
+   "Dates": "Thu 7 & Fri 8 Jan 2027 (full day); Sat 9 Jan 2027 (AM 11am–3pm, PM 3–5pm)",
    "Tour Size": "25 (max)",
    "Frequency": "Every 30 min",
    "Duration": "30–40 min (Briefing + Discovery), then SP I&I",
@@ -1314,8 +1309,7 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> DI04MI – AI-driven Robotic Arm",
-       "<strong>Booth 2:</strong> DI03MI – BIM MEP Project: Integration of 3D Scanning and Revit Models"
+       "<strong>Booths:</strong> See the day’s page in the Tours Overview pack (booths change by day and, on Wed and Sat, between AM and PM)."
       ]
      },
      {
@@ -1383,7 +1377,7 @@ window.TOUR_SCRIPTS = {
  "Sec - Tour S1 - EEE Discovery - DASE Group": {
   "title": "Tour S1: EEE Discovery (DEEE • DCPE • DEB • DASE) – LT12A → T12 Level 1 → SP I&I",
   "meta": {
-   "Dates": "Wed 6 – Fri 8 Jan 2027",
+   "Dates": "Wed 6 Jan 2027 (AM 11am–3pm, PM 3–5pm); Thu 7 & Fri 8 Jan 2027 (full day)",
    "Tour Size": "40 (4 groups of 10; 1 group per Discovery room and for I&I)",
    "Frequency": "Every 30 min (round robin)",
    "Duration": "30 min: Briefing + Discovery (15 min), SP I&I (15 min)",
@@ -1537,8 +1531,7 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> DI15EI – Meet CiteCheck SG: Legal Citation Checking Under 5 Minutes",
-       "<strong>Booth 2:</strong> DI14EI – 5 Mins to 30 Secs: GenAI That Speeds Up Aircraft Repairs"
+       "<strong>Booths:</strong> See the day’s page in the Tours Overview pack (booths change by day and, on Wed and Sat, between AM and PM)."
       ]
      },
      {
@@ -1602,7 +1595,7 @@ window.TOUR_SCRIPTS = {
  "Sec - Tour S1 - EEE Discovery - DCPE Group": {
   "title": "Tour S1: EEE Discovery (DEEE • DCPE • DEB • DASE) – LT12A → T12 Level 1 → SP I&I",
   "meta": {
-   "Dates": "Wed 6 – Fri 8 Jan 2027",
+   "Dates": "Wed 6 Jan 2027 (AM 11am–3pm, PM 3–5pm); Thu 7 & Fri 8 Jan 2027 (full day)",
    "Tour Size": "40 (4 groups of 10; 1 group per Discovery room and for I&I)",
    "Frequency": "Every 30 min (round robin)",
    "Duration": "30 min: Briefing + Discovery (15 min), SP I&I (15 min)",
@@ -1756,8 +1749,7 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> DI13EI – EyeBot: Your AI Buddy for Eye Care",
-       "<strong>Booth 2:</strong> DI16EI – Talk to the Robot: Embodied AI That Thinks Before It Moves"
+       "<strong>Booths:</strong> See the day’s page in the Tours Overview pack (booths change by day and, on Wed and Sat, between AM and PM)."
       ]
      },
      {
@@ -1821,7 +1813,7 @@ window.TOUR_SCRIPTS = {
  "Sec - Tour S1 - EEE Discovery - DEB Group": {
   "title": "Tour S1: EEE Discovery (DEEE • DCPE • DEB • DASE) – LT12A → T12 Level 1 → SP I&I",
   "meta": {
-   "Dates": "Wed 6 – Fri 8 Jan 2027",
+   "Dates": "Wed 6 Jan 2027 (AM 11am–3pm, PM 3–5pm); Thu 7 & Fri 8 Jan 2027 (full day)",
    "Tour Size": "40 (4 groups of 10; 1 group per Discovery room and for I&I)",
    "Frequency": "Every 30 min (round robin)",
    "Duration": "30 min: Briefing + Discovery (15 min), SP I&I (15 min)",
@@ -1975,8 +1967,7 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> SI12EI – From Power Station to Your Plug: Real Engineering in 3D",
-       "<strong>Booth 2:</strong> SI11EI – Smart Bins: Real-Time Waste Tracking"
+       "<strong>Booths:</strong> See the day’s page in the Tours Overview pack (booths change by day and, on Wed and Sat, between AM and PM)."
       ]
      },
      {
@@ -2040,7 +2031,7 @@ window.TOUR_SCRIPTS = {
  "Sec - Tour S1 - EEE Discovery - DEEE Group": {
   "title": "Tour S1: EEE Discovery (DEEE • DCPE • DEB • DASE) – LT12A → T12A607 Biomedical Lab → SP I&I",
   "meta": {
-   "Dates": "Wed 6 – Fri 8 Jan 2027",
+   "Dates": "Wed 6 Jan 2027 (AM 11am–3pm, PM 3–5pm); Thu 7 & Fri 8 Jan 2027 (full day)",
    "Tour Size": "40 (4 groups of 10; 1 group per Discovery room and for I&I)",
    "Frequency": "Every 30 min (round robin)",
    "Duration": "30 min: Briefing + Discovery (15 min), SP I&I (15 min)",
@@ -2194,8 +2185,7 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> DI12EI – Guided 360: Practise in VR, Thrive in Real Life",
-       "<strong>Booth 2:</strong> DI17EI – One Team, Many Robots: The Future of Smart Factories"
+       "<strong>Booths:</strong> See the day’s page in the Tours Overview pack (booths change by day and, on Wed and Sat, between AM and PM)."
       ]
      },
      {
@@ -2259,7 +2249,7 @@ window.TOUR_SCRIPTS = {
  "Sec - Tour S2 - MAE Discovery - DME Group": {
   "title": "Tour S2: MAE Discovery (DMRO • DME) – AMC (W13) → SP I&I",
   "meta": {
-   "Dates": "Wed 6 – Fri 8 Jan 2027",
+   "Dates": "Wed 6 Jan 2027 (AM 11am–3pm, PM 3–5pm); Thu 7 & Fri 8 Jan 2027 (full day)",
    "Tour Size": "20 (split into 2 groups of 10: 1 group per showcase and for I&I)",
    "Frequency": "Every 30 min (round robin)",
    "Duration": "30 min: Briefing + Discovery (15 min), SP I&I (15 min)",
@@ -2413,8 +2403,7 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> SI01MI – Project Skyscrub",
-       "<strong>Booth 2:</strong> SI02MI – CircularAM: Recycling of 3D-printed plastic"
+       "<strong>Booths:</strong> See the day’s page in the Tours Overview pack (booths change by day and, on Wed and Sat, between AM and PM)."
       ]
      },
      {
@@ -2478,7 +2467,7 @@ window.TOUR_SCRIPTS = {
  "Sec - Tour S2 - MAE Discovery - DMRO Group": {
   "title": "Tour S2: MAE Discovery (DMRO • DME) – AMC (W13) → SP I&I",
   "meta": {
-   "Dates": "Wed 6 – Fri 8 Jan 2027",
+   "Dates": "Wed 6 Jan 2027 (AM 11am–3pm, PM 3–5pm); Thu 7 & Fri 8 Jan 2027 (full day)",
    "Tour Size": "20 (split into 2 groups of 10: 1 group per showcase and for I&I)",
    "Frequency": "Every 30 min (round robin)",
    "Duration": "30 min: Briefing + Discovery (15 min), SP I&I (15 min)",
@@ -2633,8 +2622,7 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> DI04MI – AI-driven Robotic Arm",
-       "<strong>Booth 2:</strong> DI03MI – BIM MEP Project: Integration of 3D Scanning and Revit Models"
+       "<strong>Booths:</strong> See the day’s page in the Tours Overview pack (booths change by day and, on Wed and Sat, between AM and PM)."
       ]
      },
      {
@@ -2696,13 +2684,13 @@ window.TOUR_SCRIPTS = {
   ]
  },
  "Public - Aero Discovery - Aero Discovery Group": {
-  "title": "Aero Discovery Tour (DARE • DASE) – Aerohub T18A405 → L4 & L2 → SP I&I (T11SQ) → T1621",
+  "title": "Aero Discovery Tour (DARE • DASE) – Aerohub T18A405 (L4) → L2 Hangar → SP I&I (T11SQ) → T1621",
   "meta": {
-   "Dates": "Thu 7 – Sat 9 Jan 2027",
-   "Tour Size": "40 (max); the group splits in 2 halves at I&I only",
+   "Dates": "Thu 7 & Fri 8 Jan 2027 (full day); Sat 9 Jan 2027 (AM 11am–3pm, PM 3–5pm)",
+   "Tour Size": "40 (max)",
    "Frequency": "Every 30 min",
    "Duration": "30–40 min (Briefing + Discovery), then SP I&I",
-   "Route": "T1621 → Briefing @ T18A405 → Aero Discovery @ L4 & L2 Hangar → SP I&I @ T11SQ → T1621"
+   "Route": "T1621 → Briefing @ T18A405 → Aero Discovery @ L4 Flight Sim → L2 Hangar → SP I&I @ T11SQ → T1621"
   },
   "quickNotes": [
    "<strong>Your group:</strong> Aero Discovery group → L4 Flight Simulator → L2 Hangar + drone course → SP I&I (your 2 booths) → T1621.",
@@ -2763,7 +2751,7 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "Next: Aero Discovery. The whole group does the L4 Flight Simulator here, then heads down to the L2 Hangar and drone course.",
+       "Next: Aero Discovery. We start here on L4 at the A320 flight simulator, then head down to the L2 hangar and drone course.",
        "Questions about any course? Ask anytime."
       ]
      }
@@ -2772,7 +2760,7 @@ window.TOUR_SCRIPTS = {
    {
     "seq": "2",
     "time": "8 min",
-    "venue": "Aero Discovery @ L4 Flight Simulator (T18A405)",
+    "venue": "Aero Discovery @ L4 Flight Simulator (T18A405) (1st stop)",
     "blocks": [
      {
       "cat": "heading",
@@ -2796,7 +2784,7 @@ window.TOUR_SCRIPTS = {
    {
     "seq": "3",
     "time": "8 min",
-    "venue": "Aero Discovery @ L2 Hangar (T18A212) + drone course outside",
+    "venue": "Aero Discovery @ L2 Hangar (T18A212) + drone course outside (2nd stop)",
     "blocks": [
      {
       "cat": "action",
@@ -2847,7 +2835,7 @@ window.TOUR_SCRIPTS = {
     "blocks": [
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Walk the group to I&I.</em>"
+      "html": "<em><strong>Action:</strong> Take the group to I&I.</em>"
      },
      {
       "cat": "speak",
@@ -2880,13 +2868,12 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "heading",
-      "html": "<strong>Aero Discovery group booths</strong>"
+      "html": "<strong>I&I booths (two halves)</strong>"
      },
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> DI01MI – Changi Airport Airside Driving Virtual Reality program",
-       "<strong>Booth 2:</strong> DI02MI – AI-Enabled Vision Inspection System for Precision Components"
+       "<strong>Booths:</strong> See the day’s page in the Tours Overview pack (booths change by day and, on Wed and Sat, between AM and PM)."
       ]
      },
      {
@@ -2961,7 +2948,7 @@ window.TOUR_SCRIPTS = {
  "Sec - Tour S3 - DARE Discovery - Group 1": {
   "title": "Tour S3: DARE Discovery – Aerohub L2 (T18A210) → Hangar & Drone Course → SP I&I",
   "meta": {
-   "Dates": "Wed 6 – Fri 8 Jan 2027",
+   "Dates": "Wed 6 Jan 2027 (AM 11am–3pm, PM 3–5pm); Thu 7 & Fri 8 Jan 2027 (full day)",
    "Tour Size": "20 (split into 2 groups of 10; groups swap at L2 and go to their own I&I booths)",
    "Frequency": "Every 30 min (round robin)",
    "Duration": "30 min: Briefing + Discovery (15 min), SP I&I (15 min)",
@@ -3020,7 +3007,7 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "Next: DARE Discovery on Level 2. We split into 2 groups of 10: one starts at the hangar, the other at the drone course, then the groups swap.",
+       "Next: DARE Discovery on Level 2. We split into 2 groups of 10: Group 1 starts at the hangar, Group 2 at the drone course, then the groups swap.",
        "Questions about any course? Ask us anytime."
       ]
      }
@@ -3136,8 +3123,7 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> DI01MI – Changi Airport Airside Driving Virtual Reality program",
-       "<strong>Booth 2:</strong> DI02MI – AI-Enabled Vision Inspection System for Precision Components"
+       "<strong>Booths:</strong> See the day’s page in the Tours Overview pack (booths change by day and, on Wed and Sat, between AM and PM)."
       ]
      },
      {
@@ -3208,7 +3194,7 @@ window.TOUR_SCRIPTS = {
  "Sec - Tour S3 - DARE Discovery - Group 2": {
   "title": "Tour S3: DARE Discovery – Aerohub L2 (T18A210) → Hangar & Drone Course → SP I&I",
   "meta": {
-   "Dates": "Wed 6 – Fri 8 Jan 2027",
+   "Dates": "Wed 6 Jan 2027 (AM 11am–3pm, PM 3–5pm); Thu 7 & Fri 8 Jan 2027 (full day)",
    "Tour Size": "20 (split into 2 groups of 10; groups swap at L2 and go to their own I&I booths)",
    "Frequency": "Every 30 min (round robin)",
    "Duration": "30 min: Briefing + Discovery (15 min), SP I&I (15 min)",
@@ -3267,7 +3253,7 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "Next: DARE Discovery on Level 2. We split into 2 groups of 10: one starts at the hangar, the other at the drone course, then the groups swap.",
+       "Next: DARE Discovery on Level 2. We split into 2 groups of 10: Group 1 starts at the hangar, Group 2 at the drone course, then the groups swap.",
        "Questions about any course? Ask us anytime."
       ]
      }
@@ -3383,8 +3369,7 @@ window.TOUR_SCRIPTS = {
      {
       "cat": "bullets",
       "items": [
-       "<strong>Booth 1:</strong> AI03E – AI for Engaged Learning in Engineering Modules",
-       "<strong>Booth 2:</strong> AI02E – AeroInnovate: Inside the Avionics Powering Tomorrow's Drones"
+       "<strong>Booths:</strong> See the day’s page in the Tours Overview pack (booths change by day and, on Wed and Sat, between AM and PM)."
       ]
      },
      {

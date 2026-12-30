@@ -321,7 +321,7 @@
       });
       script.steps.forEach(function (st) {
         (st.blocks || []).forEach(function (b) {
-          if (b.cat === 'bullets' && (b.items || []).some(function (it) { return it.indexOf('Booth 1:') !== -1; })) {
+          if (b.cat === 'bullets' && (b.items || []).some(function (it) { return it.indexOf('Booth 1:') !== -1 || it.indexOf('<strong>Booths:</strong>') !== -1; })) {
             b.items = items;
             b.dayBooths = true;
           }
