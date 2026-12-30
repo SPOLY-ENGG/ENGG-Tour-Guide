@@ -61,32 +61,52 @@
   function sgToday() {
     return new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Singapore' }).format(new Date());
   }
+  function sgMinutes() {
+    var parts = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Singapore', hour: '2-digit', minute: '2-digit', hour12: false }).formatToParts(new Date());
+    var h = 0, m = 0;
+    parts.forEach(function (p) { if (p.type === 'hour') h = +p.value % 24; if (p.type === 'minute') m = +p.value; });
+    return h * 60 + m;
+  }
   function dayByDate(date) {
     return II_DAYS.days.filter(function (d) { return d.date === date; })[0] || null;
+  }
+  function sessionById(day, id) {
+    return day.sessions.filter(function (x) { return x.id === id; })[0] || null;
+  }
+  // The session running now: the last one whose start time has passed.
+  function autoSession(day) {
+    var now = sgMinutes(), cur = day.sessions[0];
+    day.sessions.forEach(function (x) { if (x.from <= now) cur = x; });
+    return cur;
   }
   function getDayOverride() {
     try { return localStorage.getItem(DAY_OVERRIDE_KEY) || ''; } catch (e) { return ''; }
   }
-  function setDayOverride(date) {
+  function setDayOverride(value) {
     try {
-      if (date) localStorage.setItem(DAY_OVERRIDE_KEY, date);
+      if (value) localStorage.setItem(DAY_OVERRIDE_KEY, value);
       else localStorage.removeItem(DAY_OVERRIDE_KEY);
     } catch (e) { /* ignore */ }
   }
-  // { day, mode: 'test' | 'auto' | 'offday' } — day is always a configured day
-  // (off-event dates fall back to Day 1's configuration).
+  // { day, session, mode: 'test' | 'auto' | 'offday' } — day is always a configured
+  // day (off-event dates fall back to Day 1's first session). A test override is
+  // "date|sessionId".
   function resolveDay() {
-    var ov = dayByDate(getDayOverride());
-    if (ov) return { day: ov, mode: 'test' };
+    var ov = getDayOverride().split('|');
+    var oday = dayByDate(ov[0]);
+    if (oday) return { day: oday, session: sessionById(oday, ov[1]) || oday.sessions[0], mode: 'test' };
     var today = dayByDate(sgToday());
-    if (today) return { day: today, mode: 'auto' };
-    return { day: II_DAYS.days[0], mode: 'offday' };
+    if (today) return { day: today, session: autoSession(today), mode: 'auto' };
+    return { day: II_DAYS.days[0], session: II_DAYS.days[0].sessions[0], mode: 'offday' };
+  }
+  function sessionSuffix(r) {
+    return r.day.sessions.length > 1 ? ' · ' + r.session.label : '';
   }
   function dayText(r) {
     var d = r.day;
-    if (r.mode === 'test') return 'TEST · ' + d.label + ' · ' + d.short;
-    if (r.mode === 'offday') return 'Not an event day · showing ' + d.label + ' (' + d.short + ')';
-    return 'Today: ' + d.label + ' · ' + d.short;
+    if (r.mode === 'test') return 'TEST · ' + d.label + ' · ' + d.short + sessionSuffix(r);
+    if (r.mode === 'offday') return 'Not an event day · showing ' + d.label + ' (' + d.short + ')' + sessionSuffix(r);
+    return 'Today: ' + d.label + ' · ' + d.short + sessionSuffix(r);
   }
   function renderDayBadge() {
     var r = resolveDay();
@@ -98,20 +118,19 @@
     el.className = 'day-badge' + (r.mode === 'test' ? ' is-test' : '') + (r.mode === 'offday' ? ' is-off' : '');
   }
   function typeRunsToday(typeId) {
-    return resolveDay().day.tours.indexOf(typeId) !== -1;
+    return resolveDay().session.tours.indexOf(typeId) !== -1;
   }
   function typeName(typeId) { return typeId === 'public' ? 'Public' : 'Sec School'; }
-  function runningText(r) {
-    var t = r.day.tours;
-    return t.length === 2 ? 'Public and Sec School tours run today.' : 'Only the ' + typeName(t[0]) + ' tour runs today.';
-  }
+  function runningText(r) { return r.session.note; }
   function noTourNotice(typeId) {
     if (typeRunsToday(typeId)) return '';
-    var d = resolveDay().day;
-    return '<div class="no-tour-notice">⚠ No ' + typeName(typeId) + ' tour on ' + esc(d.label + ' (' + d.short + ')') + '.</div>';
+    var r = resolveDay();
+    return '<div class="no-tour-notice">⚠ The ' + typeName(typeId) + ' Tour Guide scripts aren\'t in use on ' + esc(r.day.label + ' (' + r.day.short + ')' + sessionSuffix(r)) + '.</div>';
   }
   function dayBoothsFor(scriptKey) {
-    var cfg = II_DAYS.booths[resolveDay().day.date];
+    var r = resolveDay();
+    var cfg = II_DAYS.booths[r.day.date];
+    cfg = cfg && cfg[r.session.id];
     return (cfg && cfg[scriptKey]) || null;
   }
 
@@ -252,7 +271,7 @@
     if (!booths || !booths.length) return '';
     var codes = booths.map(function (b) { return b.code; });
     var html = '<div class="ii-map"><h2>📍 Find Your Booths at I&I</h2>';
-    html += '<p class="ii-map-hint">Your 2 booths for ' + esc(resolveDay().day.label + ' (' + resolveDay().day.short + ')') + ' are circled on the SP I&I floor plan (Eleven Square, T11SQ).</p>';
+    html += '<p class="ii-map-hint">Your 2 booths for ' + esc(resolveDay().day.label + ' (' + resolveDay().day.short + ')' + sessionSuffix(resolveDay())) + ' are circled on the SP I&I floor plan (Eleven Square, T11SQ).</p>';
     html += '<div class="ii-map-wrap"><img src="' + II_MAP.image + '" alt="SP I&I floor plan">';
     codes.forEach(function (code, i) {
       var pos = II_MAP.boothPositions[code];
@@ -475,8 +494,10 @@
 
   // Admin test-date picker (inside the edit panel, so it needs the edit password).
   var dayTestSelect = document.getElementById('dayTestSelect');
-  dayTestSelect.innerHTML = '<option value="">Auto (today\'s date)</option>' + II_DAYS.days.map(function (d) {
-    return '<option value="' + d.date + '">' + esc(d.label + ' · ' + d.short) + '</option>';
+  dayTestSelect.innerHTML = '<option value="">Auto (today\'s date and time)</option>' + II_DAYS.days.map(function (d) {
+    return d.sessions.map(function (x) {
+      return '<option value="' + d.date + '|' + x.id + '">' + esc(d.label + ' · ' + d.short + (d.sessions.length > 1 ? ' · ' + x.label : '')) + '</option>';
+    }).join('');
   }).join('');
   dayTestSelect.value = getDayOverride();
   dayTestSelect.addEventListener('change', function () {
@@ -485,10 +506,11 @@
   });
   editResetBtn.addEventListener('click', function () { setDayOverride(''); });
 
-  // Roll over to the next day's configuration at midnight without a reload.
-  var shownDay = resolveDay().day.date;
+  // Roll over to the next day or session (AM→PM) without a reload.
+  function dayKey() { var r = resolveDay(); return r.day.date + '|' + r.session.id; }
+  var shownDay = dayKey();
   setInterval(function () {
-    var d = resolveDay().day.date;
+    var d = dayKey();
     if (d !== shownDay) {
       shownDay = d;
       if (!editUnlocked) route(); else renderDayBadge();
