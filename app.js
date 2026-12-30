@@ -284,7 +284,6 @@
     });
     html += '</tbody><tfoot><tr><th colspan="3">Day total (' + rows.length + ' groups)</th><td>' + tp + '</td><td>' + ts + '</td><td>' + tt + '</td></tr></tfoot></table></div>';
     if (leaderUnlocked()) html += '<p class="signup-sub" id="leaderStatus">Student Leader mode: type the actual numbers, then press ✕ Student Leader to save.</p>';
-    else html += '<p class="signup-link"><a href="https://docs.google.com/spreadsheets/d/' + day.id + '" target="_blank" rel="noopener">Open ' + esc(day.label) + ' sheet ↗</a></p>';
     return html;
   }
   function startSecSignup() {
@@ -307,7 +306,7 @@
         el.innerHTML = secHtml(day, applyOverlay(r.day.date, rows), stamp);
       }).catch(function () {
         var el = document.getElementById('secSignupBox'); if (!el) return;
-        el.innerHTML = title + '<p class="signup-err">Couldn\'t read the ' + esc(day.label) + ' sheet — check it is shared “Anyone with the link: Viewer” and is a Google Sheet.</p><p class="signup-link"><a href="https://docs.google.com/spreadsheets/d/' + day.id + '" target="_blank" rel="noopener">Open ' + esc(day.label) + ' sheet ↗</a></p>';
+        el.innerHTML = title + '<p class="signup-err">Couldn\'t read the ' + esc(day.label) + ' sheet — check it is shared “Anyone with the link: Viewer” and is a Google Sheet.</p>';
       });
     }
     load();
