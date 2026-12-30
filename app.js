@@ -304,7 +304,7 @@
       fetchSecRows(day.id).then(function (rows) {
         var el = document.getElementById('secSignupBox'); if (!el) return;
         var n = new Date(), stamp = ('0' + n.getHours()).slice(-2) + ':' + ('0' + n.getMinutes()).slice(-2);
-        el.innerHTML = secHtml(day, rows, stamp);
+        el.innerHTML = secHtml(day, applyOverlay(r.day.date, rows), stamp);
       }).catch(function () {
         var el = document.getElementById('secSignupBox'); if (!el) return;
         el.innerHTML = title + '<p class="signup-err">Couldn\'t read the ' + esc(day.label) + ' sheet — check it is shared “Anyone with the link: Viewer” and is a Google Sheet.</p><p class="signup-link"><a href="https://docs.google.com/spreadsheets/d/' + day.id + '" target="_blank" rel="noopener">Open ' + esc(day.label) + ' sheet ↗</a></p>';
@@ -326,6 +326,23 @@
     b.classList.toggle('is-on', on);
     route();
   }
+  // Just-saved numbers are remembered for 10 min so the table never flashes back to stale sheet data.
+  function overlayGet() { try { return JSON.parse(localStorage.getItem('etg.savedAtt.v1') || '{}'); } catch (e) { return {}; } }
+  function overlaySet(date, sn, students, teachers) {
+    var o = overlayGet(), now = Date.now();
+    Object.keys(o).forEach(function (k) { if (now - o[k].ts > 600000) delete o[k]; });
+    o[date + '|' + sn] = { s: students, t: teachers, ts: now };
+    try { localStorage.setItem('etg.savedAtt.v1', JSON.stringify(o)); } catch (e) { /* ignore */ }
+  }
+  function applyOverlay(date, rows) {
+    var o = overlayGet(), now = Date.now();
+    rows.forEach(function (x) {
+      var e = o[date + '|' + x.sn];
+      if (!e || now - e.ts > 600000) return;
+      x.students = e.s === '' ? null : num(e.s); x.teachers = e.t === '' ? null : num(e.t);
+    });
+    return rows;
+  }
   function saveAttendance(sn, school, date) {
     var inputs = document.querySelectorAll('.leader-in[data-sn="' + sn + '"]');
     var v = {};
@@ -339,6 +356,7 @@
     }).then(function (r) { return r.json(); }).then(function (res) {
       if (!res.ok) throw new Error(res.error || 'Save failed');
       inputs.forEach(function (i) { i.setAttribute('data-orig', i.value.trim()); });
+      overlaySet(date, sn, v.students, v.teachers);
       status.textContent = 'Saved ' + school + '.'; status.className = 'signup-sub';
       return true;
     }).catch(function (err) {
