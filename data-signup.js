@@ -10,7 +10,7 @@ window.SIGNUP = {
   days: {
     '2027-01-07': { label: 'Day 1', id: '1E382TmwE0e2MHgF0fLw2eU1uC3uSq81ayrGnBNiacDk' },
     '2027-01-08': { label: 'Day 2', id: '1HwiyNOvhrO1V58uQFQiwa8s1Ge1G7GEJPIEVALIwH7Q' },
-    '2027-01-09': { label: 'Day 3', id: '13XgBQd8co3hegCz8WlAa1p1_m4fiGme0' },
+    '2027-01-09': { label: 'Day 3', id: '1W09puGe9KWEuPwk1D2BWL98ivwV05AVXuMFVeawg8uw' },
   },
   tours: [
     { tab: 'Public EEE', label: 'EEE', max: 25 },
