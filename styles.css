@@ -636,3 +636,7 @@ body.is-editing .edit-toggle { background: var(--accent); border-color: var(--ac
 
 .sec-table { font-size: 0.85rem; white-space: nowrap; }
 .sec-table td.left { text-align: left; }
+
+.leader-toggle.is-on, #leaderBtn.is-on { background: var(--tint-2-ink); border-color: var(--tint-2-ink); color: #fff; }
+.leader-in { width: 4.2rem; padding: 0.25rem; text-align: center; border: 1px solid var(--tint-2-border); border-radius: 6px; font: inherit; background: #fffdf2; }
+.leader-in:focus { outline: 2px solid var(--accent); }

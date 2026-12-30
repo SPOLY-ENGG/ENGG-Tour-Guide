@@ -262,7 +262,7 @@
         if (!/^\d+$/.test((r[0] || '').trim()) || !(r[1] || '').trim()) return;
         var filled = function (v) { return String(v || '').trim() !== ''; };
         out.push({
-          school: r[1].trim(), time: String(Math.round(num(r[2]))), tour: secTourName(r[3]),
+          sn: r[0].trim(), school: r[1].trim(), time: String(Math.round(num(r[2]))), tour: secTourName(r[3]),
           projected: num(r[4]) + num(r[5]),
           students: filled(r[6]) ? num(r[6]) : null, teachers: filled(r[7]) ? num(r[7]) : null,
         });
@@ -276,10 +276,15 @@
     var tp = 0, ts = 0, tt = 0;
     rows.forEach(function (x) {
       tp += x.projected; ts += x.students || 0; tt += x.teachers || 0;
-      html += '<tr><th>' + hhmm(x.time) + '</th><td class="left">' + esc(x.tour) + '</td><td class="left">' + esc(x.school) + '</td><td>' + x.projected + '</td><td class="' + (x.students === null ? 'zero' : 'has') + '">' + (x.students === null ? '–' : x.students) + '</td><td class="' + (x.teachers === null ? 'zero' : 'has') + '">' + (x.teachers === null ? '–' : x.teachers) + '</td></tr>';
+      var cell = function (v, field) {
+        if (!leaderUnlocked()) return '<td class="' + (v === null ? 'zero' : 'has') + '">' + (v === null ? '–' : v) + '</td>';
+        return '<td><input class="leader-in" type="number" min="0" inputmode="numeric" data-sn="' + esc(x.sn) + '" data-school="' + esc(x.school) + '" data-field="' + field + '" value="' + (v === null ? '' : v) + '"></td>';
+      };
+      html += '<tr><th>' + hhmm(x.time) + '</th><td class="left">' + esc(x.tour) + '</td><td class="left">' + esc(x.school) + '</td><td>' + x.projected + '</td>' + cell(x.students, 'students') + cell(x.teachers, 'teachers') + '</tr>';
     });
     html += '</tbody><tfoot><tr><th colspan="3">Day total (' + rows.length + ' groups)</th><td>' + tp + '</td><td>' + ts + '</td><td>' + tt + '</td></tr></tfoot></table></div>';
-    html += '<p class="signup-link"><a href="https://docs.google.com/spreadsheets/d/' + day.id + '" target="_blank" rel="noopener">Open ' + esc(day.label) + ' sheet ↗</a></p>';
+    if (leaderUnlocked()) html += '<p class="signup-sub" id="leaderStatus">Student Leader mode: type the actual numbers — each change saves to the sheet.</p>';
+    else html += '<p class="signup-link"><a href="https://docs.google.com/spreadsheets/d/' + day.id + '" target="_blank" rel="noopener">Open ' + esc(day.label) + ' sheet ↗</a></p>';
     return html;
   }
   function startSecSignup() {
@@ -294,6 +299,8 @@
     box.innerHTML = title + '<p class="signup-sub">Loading ' + esc(day.shown) + '…</p>';
     function load() {
       if (!document.getElementById('secSignupBox')) { clearInterval(signupTimer); signupTimer = null; return; }
+      var ae = document.activeElement;
+      if (ae && ae.classList && ae.classList.contains('leader-in')) return;
       fetchSecRows(day.id).then(function (rows) {
         var el = document.getElementById('secSignupBox'); if (!el) return;
         var n = new Date(), stamp = ('0' + n.getHours()).slice(-2) + ':' + ('0' + n.getMinutes()).slice(-2);
@@ -306,6 +313,48 @@
     load();
     signupTimer = setInterval(load, SIGNUP.refreshSeconds * 1000);
   }
+
+
+  // ---- Student Leader: key in actual attendance, written to the Google Sheet ----
+  function leaderUnlocked() {
+    try { return sessionStorage.getItem('etg.leader') === '1'; } catch (e) { return false; }
+  }
+  function setLeader(on) {
+    try { if (on) sessionStorage.setItem('etg.leader', '1'); else sessionStorage.removeItem('etg.leader'); } catch (e) { /* ignore */ }
+    var b = document.getElementById('leaderBtn');
+    b.textContent = on ? '✕ Student Leader' : '🎓 Student Leader';
+    b.classList.toggle('is-on', on);
+    route();
+  }
+  function saveAttendance(sn, school, date) {
+    var inputs = document.querySelectorAll('.leader-in[data-sn="' + sn + '"]');
+    var v = {};
+    inputs.forEach(function (i) { v[i.getAttribute('data-field')] = i.value.trim(); });
+    var status = document.getElementById('leaderStatus');
+    if (!SIGNUP.writeUrl) { status.textContent = 'Saving is not set up yet — the Google Apps Script link is missing.'; status.className = 'signup-err'; return Promise.resolve(); }
+    status.textContent = 'Saving…'; status.className = 'signup-sub';
+    return fetch(SIGNUP.writeUrl, {
+      method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify({ action: 'setSecAttendance', password: SIGNUP.leaderPassword, date: date, sn: sn, school: school, students: v.students, teachers: v.teachers }),
+    }).then(function (r) { return r.json(); }).then(function (res) {
+      if (!res.ok) throw new Error(res.error || 'Save failed');
+      status.textContent = 'Saved ' + school + '.'; status.className = 'signup-sub';
+    }).catch(function (err) {
+      status.textContent = 'Couldn\'t save: ' + err.message; status.className = 'signup-err';
+    });
+  }
+  document.getElementById('leaderBtn').addEventListener('click', function () {
+    if (leaderUnlocked()) { setLeader(false); return; }
+    var pw = window.prompt('Student Leader password:');
+    if (pw === null) return;
+    if (pw === SIGNUP.leaderPassword) setLeader(true); else window.alert('Incorrect password.');
+  });
+  document.addEventListener('change', function (e) {
+    var t = e.target;
+    if (!t.classList || !t.classList.contains('leader-in') || !leaderUnlocked()) return;
+    var date = resolveDay().day.date;
+    saveAttendance(t.getAttribute('data-sn'), t.getAttribute('data-school'), date);
+  });
 
   function esc(s) {
     return String(s == null ? '' : s)

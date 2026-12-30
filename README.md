@@ -65,3 +65,7 @@ text in the source docx and regenerate `data-scripts.js`.
 ## I&I booths per day
 
 `data-ii-days.js` holds each event day's (6, 7, 8, 9 Jan 2027) I&I booths for every tour. The page picks the day from today's Singapore date and shows it in the header and on the front page; off-event dates show Day 1's configuration. After unlocking **✎ Edit**, the "I&I test date" picker overrides the day (this browser only; the header badge turns red "TEST") — pick "Auto" to go back.
+
+## Student Leader attendance entry
+
+The 🎓 **Student Leader** button (password `8888`) turns the "Actual students / Actual teachers" cells of the Secondary School Tour Info box into inputs; each change is written to the Google Sheet through the Apps Script web app in `apps-script/Code.gs` (setup steps are in that file's header), and the box reads the same sheet back. Until `writeUrl` is filled in `data-signup.js`, the inputs show "saving is not set up yet". The password is a casual gate only — it is visible in this site's source.

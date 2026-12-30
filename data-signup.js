@@ -4,6 +4,9 @@
 // time and a "Total" row holding the pax count (=SUM of the groups listed below).
 window.SIGNUP = {
   refreshSeconds: 60,
+  // Apps Script web app URL that writes Student Leader attendance (see apps-script/Code.gs).
+  writeUrl: '',
+  leaderPassword: '8888',
   days: {
     '2027-01-07': { label: 'Day 1', id: '1sD_b8HzPlEunY4qrB2ybVhxavHjiG5sF' },
     '2027-01-08': { label: 'Day 2', id: '1r5JJ14CZrExgDbMMDl47AWckbQSLcvmG' },
