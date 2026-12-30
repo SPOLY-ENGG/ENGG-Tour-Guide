@@ -633,3 +633,6 @@ body.is-editing .edit-toggle { background: var(--accent); border-color: var(--ac
 .signup-table td.tot, .signup-table tfoot th, .signup-table tfoot td { font-weight: 700; background: var(--surface-2); }
 .signup-err { margin: 0.7rem 0 0; color: var(--tint-1-ink); font-size: 0.82rem; font-weight: 700; }
 .signup-link { margin: 0.6rem 0 0; font-size: 0.82rem; }
+
+.sec-table { font-size: 0.85rem; white-space: nowrap; }
+.sec-table td.left { text-align: left; }

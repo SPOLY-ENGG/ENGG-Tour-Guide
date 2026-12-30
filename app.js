@@ -247,6 +247,67 @@
     signupTimer = setInterval(load, SIGNUP.refreshSeconds * 1000);
   }
 
+
+  // ---- Secondary School Tour Info: schools, times and counts from the Sec Tour tab ----
+  function secTourName(t) {
+    return String(t || '').replace(/^S\d\s*·\s*(\w+)/, '$1 Discovery');
+  }
+  function fetchSecRows(sheetId) {
+    var url = 'https://docs.google.com/spreadsheets/d/' + sheetId + '/gviz/tq?tqx=out:csv&sheet=' + encodeURIComponent(SIGNUP.sec.tab) + '&range=A3:J80&_ts=' + Date.now();
+    return fetch(url, { cache: 'no-store' }).then(function (r) {
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.text();
+    }).then(function (text) {
+      var out = [];
+      parseCsv(text).forEach(function (r) {
+        if (!/^\d+$/.test((r[0] || '').trim()) || !(r[1] || '').trim()) return;
+        var filled = function (v) { return String(v || '').trim() !== ''; };
+        out.push({
+          school: r[1].trim(), time: String(Math.round(num(r[2]))), tour: secTourName(r[3]),
+          projected: num(r[4]) + num(r[5]),
+          students: filled(r[6]) ? num(r[6]) : null, teachers: filled(r[7]) ? num(r[7]) : null,
+        });
+      });
+      return out;
+    });
+  }
+  function secHtml(day, rows, stamp) {
+    var html = '<h2>🏫 Secondary School Tour Info</h2><p class="signup-sub">' + esc(day.shown) + ' · schools, projected and actual counts' + (stamp ? ' · updated ' + stamp : '') + '</p>';
+    html += '<div class="signup-table-wrap"><table class="signup-table sec-table"><thead><tr><th>Time</th><th>Tour</th><th>School (group)</th><th>Projected</th><th>Actual students</th><th>Actual teachers</th></tr></thead><tbody>';
+    var tp = 0, ts = 0, tt = 0;
+    rows.forEach(function (x) {
+      tp += x.projected; ts += x.students || 0; tt += x.teachers || 0;
+      html += '<tr><th>' + hhmm(x.time) + '</th><td class="left">' + esc(x.tour) + '</td><td class="left">' + esc(x.school) + '</td><td>' + x.projected + '</td><td class="' + (x.students === null ? 'zero' : 'has') + '">' + (x.students === null ? '–' : x.students) + '</td><td class="' + (x.teachers === null ? 'zero' : 'has') + '">' + (x.teachers === null ? '–' : x.teachers) + '</td></tr>';
+    });
+    html += '</tbody><tfoot><tr><th colspan="3">Day total (' + rows.length + ' groups)</th><td>' + tp + '</td><td>' + ts + '</td><td>' + tt + '</td></tr></tfoot></table></div>';
+    html += '<p class="signup-link"><a href="https://docs.google.com/spreadsheets/d/' + day.id + '" target="_blank" rel="noopener">Open ' + esc(day.label) + ' sheet ↗</a></p>';
+    return html;
+  }
+  function startSecSignup() {
+    if (signupTimer) { clearInterval(signupTimer); signupTimer = null; }
+    var box = document.getElementById('secSignupBox');
+    if (!box || !SIGNUP || !SIGNUP.sec) return;
+    var r = resolveDay();
+    var d = SIGNUP.sec.days[r.day.date];
+    var title = '<h2>🏫 Secondary School Tour Info</h2>';
+    if (!d) { box.innerHTML = title + '<p class="signup-sub">No secondary school tours on ' + esc(r.day.label + ' (' + r.day.short + ')') + '.</p>'; return; }
+    var day = { id: d.id, label: d.label, shown: r.day.short };
+    box.innerHTML = title + '<p class="signup-sub">Loading ' + esc(day.shown) + '…</p>';
+    function load() {
+      if (!document.getElementById('secSignupBox')) { clearInterval(signupTimer); signupTimer = null; return; }
+      fetchSecRows(day.id).then(function (rows) {
+        var el = document.getElementById('secSignupBox'); if (!el) return;
+        var n = new Date(), stamp = ('0' + n.getHours()).slice(-2) + ':' + ('0' + n.getMinutes()).slice(-2);
+        el.innerHTML = secHtml(day, rows, stamp);
+      }).catch(function () {
+        var el = document.getElementById('secSignupBox'); if (!el) return;
+        el.innerHTML = title + '<p class="signup-err">Couldn\'t read the ' + esc(day.label) + ' sheet — check it is shared “Anyone with the link: Viewer” and is a Google Sheet.</p><p class="signup-link"><a href="https://docs.google.com/spreadsheets/d/' + day.id + '" target="_blank" rel="noopener">Open ' + esc(day.label) + ' sheet ↗</a></p>';
+      });
+    }
+    load();
+    signupTimer = setInterval(load, SIGNUP.refreshSeconds * 1000);
+  }
+
   function esc(s) {
     return String(s == null ? '' : s)
       .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -313,8 +374,10 @@
     });
     html += '</div>';
     if (typeId === 'public') html += '<div class="signup-box" id="signupBox"></div>';
+    if (typeId === 'sec') html += '<div class="signup-box" id="secSignupBox"></div>';
     appEl.innerHTML = html;
     if (typeId === 'public') startSignup();
+    if (typeId === 'sec') startSecSignup();
   }
 
   function renderSubgroupPicker(typeId, groupId) {

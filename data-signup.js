@@ -14,4 +14,13 @@ window.SIGNUP = {
     { tab: 'Public MAE', label: 'MAE', max: 25 },
     { tab: 'Public Aero', label: 'Aero', max: 40 },
   ],
+  // Secondary school tour counts: the "Sec Tour" tab of the Day 0-2 sheets.
+  sec: {
+    tab: 'Sec Tour',
+    days: {
+      '2027-01-06': { label: 'Day 0', id: '1r7FE64vP4x0zkXTRmGy7cpId1SLQjv8G' },
+      '2027-01-07': { label: 'Day 1', id: '1sD_b8HzPlEunY4qrB2ybVhxavHjiG5sF' },
+      '2027-01-08': { label: 'Day 2', id: '1r5JJ14CZrExgDbMMDl47AWckbQSLcvmG' },
+    },
+  },
 };
