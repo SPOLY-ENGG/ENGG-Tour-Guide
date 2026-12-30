@@ -5,7 +5,7 @@
 window.SIGNUP = {
   refreshSeconds: 60,
   // Apps Script web app URL that writes Student Leader attendance (see apps-script/Code.gs).
-  writeUrl: 'https://script.google.com/macros/s/AKfycbz9duFQvy_saWMsbXRQ0UOCB8Ndrhj_M4BIeJghRe8OuTTbjcYa_3hdg_kbkqvH0o7Kuw/exec',
+  writeUrl: 'https://script.google.com/macros/s/AKfycbytdoKTLu2Sjd8pDj8NvZOTPXg6dyWUWlLDcwn4__1McUXLjem7-6vJuw43lAJGxSCsEQ/exec',
   leaderPassword: '8888',
   days: {
     '2027-01-07': { label: 'Day 1', id: '1E382TmwE0e2MHgF0fLw2eU1uC3uSq81ayrGnBNiacDk' },
