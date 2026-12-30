@@ -278,7 +278,7 @@
       tp += x.projected; ts += x.students || 0; tt += x.teachers || 0;
       var cell = function (v, field) {
         if (!leaderUnlocked()) return '<td class="' + (v === null ? 'zero' : 'has') + '">' + (v === null ? '–' : v) + '</td>';
-        return '<td><input class="leader-in" type="number" min="0" inputmode="numeric" data-sn="' + esc(x.sn) + '" data-school="' + esc(x.school) + '" data-field="' + field + '" value="' + (v === null ? '' : v) + '"></td>';
+        return '<td><input class="leader-in" type="number" min="0" inputmode="numeric" data-sn="' + esc(x.sn) + '" data-school="' + esc(x.school) + '" data-field="' + field + '" data-orig="' + (v === null ? '' : v) + '" value="' + (v === null ? '' : v) + '"></td>';
       };
       html += '<tr><th>' + hhmm(x.time) + '</th><td class="left">' + esc(x.tour) + '</td><td class="left">' + esc(x.school) + '</td><td>' + x.projected + '</td>' + cell(x.students, 'students') + cell(x.teachers, 'teachers') + '</tr>';
     });
@@ -331,20 +331,39 @@
     var v = {};
     inputs.forEach(function (i) { v[i.getAttribute('data-field')] = i.value.trim(); });
     var status = document.getElementById('leaderStatus');
-    if (!SIGNUP.writeUrl) { status.textContent = 'Saving is not set up yet — the Google Apps Script link is missing.'; status.className = 'signup-err'; return Promise.resolve(); }
+    if (!SIGNUP.writeUrl) { status.textContent = 'Saving is not set up yet — the Google Apps Script link is missing.'; status.className = 'signup-err'; return Promise.resolve(false); }
     status.textContent = 'Saving…'; status.className = 'signup-sub';
     return fetch(SIGNUP.writeUrl, {
       method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' },
       body: JSON.stringify({ action: 'setSecAttendance', password: SIGNUP.leaderPassword, date: date, sn: sn, school: school, students: v.students, teachers: v.teachers }),
     }).then(function (r) { return r.json(); }).then(function (res) {
       if (!res.ok) throw new Error(res.error || 'Save failed');
+      inputs.forEach(function (i) { i.setAttribute('data-orig', i.value.trim()); });
       status.textContent = 'Saved ' + school + '.'; status.className = 'signup-sub';
+      return true;
     }).catch(function (err) {
       status.textContent = 'Couldn\'t save: ' + err.message; status.className = 'signup-err';
+      return false;
+    });
+  }
+  // Leaving Student Leader mode saves any number not yet saved, and only locks once they're stored.
+  function exitLeader() {
+    var date = resolveDay().day.date, groups = {};
+    document.querySelectorAll('.leader-in').forEach(function (i) {
+      if (i.value.trim() !== i.getAttribute('data-orig')) groups[i.getAttribute('data-sn')] = i.getAttribute('data-school');
+    });
+    var sns = Object.keys(groups);
+    if (!sns.length) { setLeader(false); return; }
+    var btn = document.getElementById('leaderBtn');
+    btn.textContent = 'Saving…'; btn.disabled = true;
+    Promise.all(sns.map(function (sn) { return saveAttendance(sn, groups[sn], date); })).then(function (oks) {
+      btn.disabled = false;
+      if (oks.every(Boolean)) setLeader(false);
+      else { btn.textContent = '✕ Student Leader'; window.alert('Some numbers could not be saved, so Student Leader mode stays on. Check the red message under the table and try again.'); }
     });
   }
   document.getElementById('leaderBtn').addEventListener('click', function () {
-    if (leaderUnlocked()) { setLeader(false); return; }
+    if (leaderUnlocked()) { exitLeader(); return; }
     var pw = window.prompt('Student Leader password:');
     if (pw === null) return;
     if (pw === SIGNUP.leaderPassword) setLeader(true); else window.alert('Incorrect password.');
