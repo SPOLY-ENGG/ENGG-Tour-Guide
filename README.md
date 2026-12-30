@@ -68,4 +68,4 @@ text in the source docx and regenerate `data-scripts.js`.
 
 ## Student Leader attendance entry
 
-The 🎓 **Student Leader** button (password `8888`) turns the "Actual students / Actual teachers" cells of the Secondary School Tour Info box into inputs; each change is written to the Google Sheet through the Apps Script web app in `apps-script/Code.gs` (setup steps are in that file's header), and the box reads the same sheet back. Until `writeUrl` is filled in `data-signup.js`, the inputs show "saving is not set up yet". The password is a casual gate only — it is visible in this site's source.
+The 🎓 **Student Leader** button (password `8888`) turns the "Actual students / Actual teachers" cells of the Secondary School Tour Info box into inputs; numbers are written to the Google Sheet when you exit the mode through the Apps Script web app in `apps-script/Code.gs` (setup steps are in that file's header), and the box reads the same sheet back. Until `writeUrl` is filled in `data-signup.js`, the inputs show "saving is not set up yet". The password is a casual gate only — it is visible in this site's source.

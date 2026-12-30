@@ -283,7 +283,7 @@
       html += '<tr><th>' + hhmm(x.time) + '</th><td class="left">' + esc(x.tour) + '</td><td class="left">' + esc(x.school) + '</td><td>' + x.projected + '</td>' + cell(x.students, 'students') + cell(x.teachers, 'teachers') + '</tr>';
     });
     html += '</tbody><tfoot><tr><th colspan="3">Day total (' + rows.length + ' groups)</th><td>' + tp + '</td><td>' + ts + '</td><td>' + tt + '</td></tr></tfoot></table></div>';
-    if (leaderUnlocked()) html += '<p class="signup-sub" id="leaderStatus">Student Leader mode: type the actual numbers — each change saves to the sheet.</p>';
+    if (leaderUnlocked()) html += '<p class="signup-sub" id="leaderStatus">Student Leader mode: type the actual numbers, then press ✕ Student Leader to save.</p>';
     else html += '<p class="signup-link"><a href="https://docs.google.com/spreadsheets/d/' + day.id + '" target="_blank" rel="noopener">Open ' + esc(day.label) + ' sheet ↗</a></p>';
     return html;
   }
@@ -379,7 +379,10 @@
     Promise.all(sns.map(function (sn) { return saveAttendance(sn, groups[sn], date); }).concat(talkInputs.map(function (i) { return saveTalk(i, date); }))).then(function (oks) {
       btn.disabled = false;
       if (oks.every(Boolean)) setLeader(false);
-      else { btn.textContent = '✕ Student Leader'; window.alert('Some numbers could not be saved, so Student Leader mode stays on. Check the red message under the table and try again.'); }
+      else {
+        btn.textContent = '✕ Student Leader';
+        var bad = document.querySelector('.signup-err'); if (bad && bad.scrollIntoView) bad.scrollIntoView({ block: 'center', behavior: 'smooth' });
+      }
     });
   }
   document.getElementById('leaderBtn').addEventListener('click', function () {
@@ -387,13 +390,6 @@
     var pw = window.prompt('Student Leader password:');
     if (pw === null) return;
     if (pw === SIGNUP.leaderPassword) setLeader(true); else window.alert('Incorrect password.');
-  });
-  document.addEventListener('change', function (e) {
-    var t = e.target;
-    if (!t.classList || !t.classList.contains('leader-in') || !leaderUnlocked()) return;
-    var date = resolveDay().day.date;
-    if (t.classList.contains('talk-in')) { saveTalk(t, date); return; }
-    saveAttendance(t.getAttribute('data-sn'), t.getAttribute('data-school'), date);
   });
 
 
@@ -428,7 +424,7 @@
       html += '<tr><th>' + esc(x.time) + '</th><td class="left">' + esc(x.label.replace(/\s*Talk@/i, ' Talk @ ')) + '</td>' + cell + '</tr>';
     });
     html += '</tbody><tfoot><tr><th colspan="2">Total audience</th><td>' + total + '</td></tr></tfoot></table></div>';
-    if (leaderUnlocked()) html += '<p class="signup-sub" id="talkStatus">Student Leader mode: type the audience — each change saves to the sheet.</p>';
+    if (leaderUnlocked()) html += '<p class="signup-sub" id="talkStatus">Student Leader mode: type the audience, then press ✕ Student Leader to save.</p>';
     return html;
   }
   function startTalk() {
