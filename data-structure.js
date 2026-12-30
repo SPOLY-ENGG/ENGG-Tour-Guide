@@ -34,9 +34,10 @@ window.TOUR_STRUCTURE = {
         id: 'aero',
         name: 'Aero Discovery',
         tint: 3,
-        summary: '1 group · L4 then L2 · splits in 2 halves at I&I only · Briefing at T18A405',
+        summary: 'L4 then L2 together · Group 1 / Group 2 split at I&I only · Briefing at T18A405',
         subgroups: [
-          { id: 'group', name: 'Aero Discovery group', stop: 'L4 Flight Sim → L2 Hangar + drones', key: 'Public - Aero Discovery - Aero Discovery Group' },
+          { id: 'group-1', name: 'Group 1', stop: 'L4 Flight Sim → L2 Hangar + drones · I&I half 1', key: 'Public - Aero Discovery - Aero Discovery Group', half: 0 },
+          { id: 'group-2', name: 'Group 2', stop: 'L4 Flight Sim → L2 Hangar + drones · I&I half 2', key: 'Public - Aero Discovery - Aero Discovery Group', half: 1 },
         ],
       },
     ],

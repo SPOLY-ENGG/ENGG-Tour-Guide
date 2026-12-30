@@ -129,12 +129,13 @@
   }
   // The day/session's booths for a script, as a list of sets: one set of 2
   // booths normally, or 2 labelled sets when a group splits in halves at I&I.
-  function dayBoothsFor(scriptKey) {
+  function dayBoothsFor(scriptKey, half) {
     var r = resolveDay();
     var cfg = II_DAYS.booths[r.day.date];
     cfg = cfg && cfg[r.session.id];
     var e = cfg && cfg[scriptKey];
     if (!e) return null;
+    if (e.halves && half !== undefined) return [{ label: '', booths: e.halves[half] }];
     if (e.halves) return e.halves.map(function (h, i) { return { label: 'I&I half ' + (i + 1), booths: h }; });
     return [{ label: '', booths: e }];
   }
@@ -270,9 +271,9 @@
     return html;
   }
 
-  function renderIIMap(scriptKey) {
+  function renderIIMap(scriptKey, half) {
     if (!II_MAP) return '';
-    var sets = dayBoothsFor(scriptKey);
+    var sets = dayBoothsFor(scriptKey, half);
     if (!sets || !sets.length) return '';
     var r = resolveDay();
     var total = sets.reduce(function (n, x) { return n + x.booths.length; }, 0);
@@ -309,7 +310,7 @@
       return;
     }
 
-    var dayBooths = dayBoothsFor(sg.key);
+    var dayBooths = dayBoothsFor(sg.key, sg.half);
     if (dayBooths) {
       script = JSON.parse(JSON.stringify(script));
       var items = [];
@@ -320,7 +321,9 @@
         });
       });
       script.steps.forEach(function (st) {
+        if (sg.half !== undefined) st.venue = st.venue.replace('(Aero Discovery group)', '(' + sg.name + ')');
         (st.blocks || []).forEach(function (b) {
+          if (sg.half !== undefined && b.cat === 'heading' && b.html.indexOf('I&I booths') !== -1) b.html = '<strong>' + esc(sg.name) + ' booths</strong>';
           if (b.cat === 'bullets' && (b.items || []).some(function (it) { return it.indexOf('Booth 1:') !== -1 || it.indexOf('<strong>Booths:</strong>') !== -1; })) {
             b.items = items;
             b.dayBooths = true;
@@ -345,7 +348,7 @@
       html += renderStep(step, i, sg.key);
     });
 
-    html += renderIIMap(sg.key);
+    html += renderIIMap(sg.key, sg.half);
 
     if (script.faq && script.faq.length) {
       html += '<div class="faq"><h2>Additional Info for Ambassadors <span style="font-weight:400;color:var(--text-muted);font-size:0.85rem;">(for answering questions)</span></h2>';
