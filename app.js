@@ -215,7 +215,6 @@
     html += '<td class="tot">' + grand + '</td></tr></tfoot></table></div>';
     var errs = results.filter(function (r) { return r.error; });
     if (errs.length) html += '<p class="signup-err">Couldn\'t read ' + errs.map(function (r) { return esc(r.label); }).join(', ') + ' — check the sheet is shared “Anyone with the link: Viewer” and is a Google Sheet.</p>';
-    html += '<p class="signup-link"><a href="https://docs.google.com/spreadsheets/d/' + day.id + '" target="_blank" rel="noopener">Open ' + esc(day.label) + ' sheet ↗</a></p>';
     return html;
   }
 
