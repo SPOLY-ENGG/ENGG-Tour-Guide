@@ -4,9 +4,9 @@ window.TOUR_SCRIPTS = {
  "Public - EEE Discovery - DASE Group": {
   "title": "EEE Discovery Tour (DEEE • DCPE • DEB • DASE) – LT12C → T12 Level 1 → SP I&I (T11SQ) → T1621",
   "meta": {
-   "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
+   "Dates": "Thu 7 – Sat 9 Jan 2027",
    "Tour Size": "25 (max)",
-   "Frequency": "Every 30 min, 15 runs (1000–1700 hrs)",
+   "Frequency": "Every 30 min",
    "Duration": "30–40 min (Briefing + Discovery), then SP I&I",
    "Route": "T1621 → Briefing @ LT12C → EEE Discovery @ T12 Level 1 → SP I&I @ T11SQ → T1621"
   },
@@ -234,9 +234,9 @@ window.TOUR_SCRIPTS = {
  "Public - EEE Discovery - DCPE Group": {
   "title": "EEE Discovery Tour (DEEE • DCPE • DEB • DASE) – LT12C → T12 Level 1 → SP I&I (T11SQ) → T1621",
   "meta": {
-   "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
+   "Dates": "Thu 7 – Sat 9 Jan 2027",
    "Tour Size": "25 (max)",
-   "Frequency": "Every 30 min, 15 runs (1000–1700 hrs)",
+   "Frequency": "Every 30 min",
    "Duration": "30–40 min (Briefing + Discovery), then SP I&I",
    "Route": "T1621 → Briefing @ LT12C → EEE Discovery @ T12 Level 1 → SP I&I @ T11SQ → T1621"
   },
@@ -464,9 +464,9 @@ window.TOUR_SCRIPTS = {
  "Public - EEE Discovery - DEB Group": {
   "title": "EEE Discovery Tour (DEEE • DCPE • DEB • DASE) – LT12C → T12 Level 1 → SP I&I (T11SQ) → T1621",
   "meta": {
-   "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
+   "Dates": "Thu 7 – Sat 9 Jan 2027",
    "Tour Size": "25 (max)",
-   "Frequency": "Every 30 min, 15 runs (1000–1700 hrs)",
+   "Frequency": "Every 30 min",
    "Duration": "30–40 min (Briefing + Discovery), then SP I&I",
    "Route": "T1621 → Briefing @ LT12C → EEE Discovery @ T12 Level 1 → SP I&I @ T11SQ → T1621"
   },
@@ -694,9 +694,9 @@ window.TOUR_SCRIPTS = {
  "Public - EEE Discovery - DEEE Group": {
   "title": "EEE Discovery Tour (DEEE • DCPE • DEB • DASE) – LT12C → T12 Level 1 → SP I&I (T11SQ) → T1621",
   "meta": {
-   "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
+   "Dates": "Thu 7 – Sat 9 Jan 2027",
    "Tour Size": "25 (max)",
-   "Frequency": "Every 30 min, 15 runs (1000–1700 hrs)",
+   "Frequency": "Every 30 min",
    "Duration": "30–40 min (Briefing + Discovery), then SP I&I",
    "Route": "T1621 → Briefing @ LT12C → EEE Discovery @ T12 Level 1 → SP I&I @ T11SQ → T1621"
   },
@@ -924,9 +924,9 @@ window.TOUR_SCRIPTS = {
  "Public - MAE Discovery - DME Group": {
   "title": "MAE Discovery Tour (DMRO • DME • CEP) – Advanced Manufacturing Centre (W13) → SP I&I (T11SQ) → T1621",
   "meta": {
-   "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
+   "Dates": "Thu 7 – Sat 9 Jan 2027",
    "Tour Size": "25 (max)",
-   "Frequency": "Every 30 min, 15 runs (1000–1700 hrs)",
+   "Frequency": "Every 30 min",
    "Duration": "30–40 min (Briefing + Discovery), then SP I&I",
    "Route": "T1621 → Briefing @ AMC → MAE Discovery @ AMC → SP I&I @ T11SQ → T1621"
   },
@@ -1153,9 +1153,9 @@ window.TOUR_SCRIPTS = {
  "Public - MAE Discovery - DMRO Group": {
   "title": "MAE Discovery Tour (DMRO • DME • CEP) – Advanced Manufacturing Centre (W13) → SP I&I (T11SQ) → T1621",
   "meta": {
-   "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
+   "Dates": "Thu 7 – Sat 9 Jan 2027",
    "Tour Size": "25 (max)",
-   "Frequency": "Every 30 min, 15 runs (1000–1700 hrs)",
+   "Frequency": "Every 30 min",
    "Duration": "30–40 min (Briefing + Discovery), then SP I&I",
    "Route": "T1621 → Briefing @ AMC → MAE Discovery @ AMC → SP I&I @ T11SQ → T1621"
   },
@@ -1383,7 +1383,7 @@ window.TOUR_SCRIPTS = {
  "Sec - Tour S1 - EEE Discovery - DASE Group": {
   "title": "Tour S1: EEE Discovery (DEEE • DCPE • DEB • DASE) – LT12A → T12 Level 1 → SP I&I",
   "meta": {
-   "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
+   "Dates": "Wed 6 – Fri 8 Jan 2027",
    "Tour Size": "40 (4 groups of 10; 1 group per Discovery room and for I&I)",
    "Frequency": "Every 30 min (round robin)",
    "Duration": "30 min: Briefing + Discovery (15 min), SP I&I (15 min)",
@@ -1602,7 +1602,7 @@ window.TOUR_SCRIPTS = {
  "Sec - Tour S1 - EEE Discovery - DCPE Group": {
   "title": "Tour S1: EEE Discovery (DEEE • DCPE • DEB • DASE) – LT12A → T12 Level 1 → SP I&I",
   "meta": {
-   "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
+   "Dates": "Wed 6 – Fri 8 Jan 2027",
    "Tour Size": "40 (4 groups of 10; 1 group per Discovery room and for I&I)",
    "Frequency": "Every 30 min (round robin)",
    "Duration": "30 min: Briefing + Discovery (15 min), SP I&I (15 min)",
@@ -1821,7 +1821,7 @@ window.TOUR_SCRIPTS = {
  "Sec - Tour S1 - EEE Discovery - DEB Group": {
   "title": "Tour S1: EEE Discovery (DEEE • DCPE • DEB • DASE) – LT12A → T12 Level 1 → SP I&I",
   "meta": {
-   "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
+   "Dates": "Wed 6 – Fri 8 Jan 2027",
    "Tour Size": "40 (4 groups of 10; 1 group per Discovery room and for I&I)",
    "Frequency": "Every 30 min (round robin)",
    "Duration": "30 min: Briefing + Discovery (15 min), SP I&I (15 min)",
@@ -2040,7 +2040,7 @@ window.TOUR_SCRIPTS = {
  "Sec - Tour S1 - EEE Discovery - DEEE Group": {
   "title": "Tour S1: EEE Discovery (DEEE • DCPE • DEB • DASE) – LT12A → T12A607 Biomedical Lab → SP I&I",
   "meta": {
-   "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
+   "Dates": "Wed 6 – Fri 8 Jan 2027",
    "Tour Size": "40 (4 groups of 10; 1 group per Discovery room and for I&I)",
    "Frequency": "Every 30 min (round robin)",
    "Duration": "30 min: Briefing + Discovery (15 min), SP I&I (15 min)",
@@ -2259,7 +2259,7 @@ window.TOUR_SCRIPTS = {
  "Sec - Tour S2 - MAE Discovery - DME Group": {
   "title": "Tour S2: MAE Discovery (DMRO • DME) – AMC (W13) → SP I&I",
   "meta": {
-   "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
+   "Dates": "Wed 6 – Fri 8 Jan 2027",
    "Tour Size": "20 (split into 2 groups of 10: 1 group per showcase and for I&I)",
    "Frequency": "Every 30 min (round robin)",
    "Duration": "30 min: Briefing + Discovery (15 min), SP I&I (15 min)",
@@ -2478,7 +2478,7 @@ window.TOUR_SCRIPTS = {
  "Sec - Tour S2 - MAE Discovery - DMRO Group": {
   "title": "Tour S2: MAE Discovery (DMRO • DME) – AMC (W13) → SP I&I",
   "meta": {
-   "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
+   "Dates": "Wed 6 – Fri 8 Jan 2027",
    "Tour Size": "20 (split into 2 groups of 10: 1 group per showcase and for I&I)",
    "Frequency": "Every 30 min (round robin)",
    "Duration": "30 min: Briefing + Discovery (15 min), SP I&I (15 min)",
@@ -2698,9 +2698,9 @@ window.TOUR_SCRIPTS = {
  "Public - Aero Discovery - Aero Discovery Group": {
   "title": "Aero Discovery Tour (DARE • DASE) – Aerohub T18A405 → L4 & L2 → SP I&I (T11SQ) → T1621",
   "meta": {
-   "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
-   "Tour Size": "40 (max)",
-   "Frequency": "Every 30 min, 15 runs (1000–1700 hrs)",
+   "Dates": "Thu 7 – Sat 9 Jan 2027",
+   "Tour Size": "40 (max); the group splits in 2 halves at I&I only",
+   "Frequency": "Every 30 min",
    "Duration": "30–40 min (Briefing + Discovery), then SP I&I",
    "Route": "T1621 → Briefing @ T18A405 → Aero Discovery @ L4 & L2 Hangar → SP I&I @ T11SQ → T1621"
   },
@@ -2961,7 +2961,7 @@ window.TOUR_SCRIPTS = {
  "Sec - Tour S3 - DARE Discovery - Group 1": {
   "title": "Tour S3: DARE Discovery – Aerohub L2 (T18A210) → Hangar & Drone Course → SP I&I",
   "meta": {
-   "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
+   "Dates": "Wed 6 – Fri 8 Jan 2027",
    "Tour Size": "20 (split into 2 groups of 10; groups swap at L2 and go to their own I&I booths)",
    "Frequency": "Every 30 min (round robin)",
    "Duration": "30 min: Briefing + Discovery (15 min), SP I&I (15 min)",
@@ -3044,7 +3044,7 @@ window.TOUR_SCRIPTS = {
    {
     "seq": "3",
     "time": "4 min",
-    "venue": "Aero Discovery @ L2 Hangar (T18A212) (1st stop)",
+    "venue": "DARE Discovery @ L2 Hangar (T18A212) (1st stop)",
     "blocks": [
      {
       "cat": "heading",
@@ -3069,7 +3069,7 @@ window.TOUR_SCRIPTS = {
    {
     "seq": "4",
     "time": "4 min",
-    "venue": "Aero Discovery @ L2 Drone course (outside hangar) (2nd stop)",
+    "venue": "DARE Discovery @ L2 Drone course (outside hangar) (2nd stop)",
     "blocks": [
      {
       "cat": "action",
@@ -3208,7 +3208,7 @@ window.TOUR_SCRIPTS = {
  "Sec - Tour S3 - DARE Discovery - Group 2": {
   "title": "Tour S3: DARE Discovery – Aerohub L2 (T18A210) → Hangar & Drone Course → SP I&I",
   "meta": {
-   "Dates": "Thu 7, Fri 8 & Sat 9 Jan 2027",
+   "Dates": "Wed 6 – Fri 8 Jan 2027",
    "Tour Size": "20 (split into 2 groups of 10; groups swap at L2 and go to their own I&I booths)",
    "Frequency": "Every 30 min (round robin)",
    "Duration": "30 min: Briefing + Discovery (15 min), SP I&I (15 min)",
@@ -3291,7 +3291,7 @@ window.TOUR_SCRIPTS = {
    {
     "seq": "3",
     "time": "4 min",
-    "venue": "Aero Discovery @ L2 Drone course (outside hangar) (1st stop)",
+    "venue": "DARE Discovery @ L2 Drone course (outside hangar) (1st stop)",
     "blocks": [
      {
       "cat": "speak",
@@ -3312,7 +3312,7 @@ window.TOUR_SCRIPTS = {
    {
     "seq": "4",
     "time": "4 min",
-    "venue": "Aero Discovery @ L2 Hangar (T18A212) (2nd stop)",
+    "venue": "DARE Discovery @ L2 Hangar (T18A212) (2nd stop)",
     "blocks": [
      {
       "cat": "action",

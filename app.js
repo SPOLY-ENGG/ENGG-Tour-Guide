@@ -127,11 +127,16 @@
     var r = resolveDay();
     return '<div class="no-tour-notice">⚠ The ' + typeName(typeId) + ' Tour Guide scripts aren\'t in use on ' + esc(r.day.label + ' (' + r.day.short + ')' + sessionSuffix(r)) + '.</div>';
   }
+  // The day/session's booths for a script, as a list of sets: one set of 2
+  // booths normally, or 2 labelled sets when a group splits in halves at I&I.
   function dayBoothsFor(scriptKey) {
     var r = resolveDay();
     var cfg = II_DAYS.booths[r.day.date];
     cfg = cfg && cfg[r.session.id];
-    return (cfg && cfg[scriptKey]) || null;
+    var e = cfg && cfg[scriptKey];
+    if (!e) return null;
+    if (e.halves) return e.halves.map(function (h, i) { return { label: 'I&I half ' + (i + 1), booths: h }; });
+    return [{ label: '', booths: e }];
   }
 
   function esc(s) {
@@ -267,21 +272,25 @@
 
   function renderIIMap(scriptKey) {
     if (!II_MAP) return '';
-    var booths = dayBoothsFor(scriptKey);
-    if (!booths || !booths.length) return '';
-    var codes = booths.map(function (b) { return b.code; });
+    var sets = dayBoothsFor(scriptKey);
+    if (!sets || !sets.length) return '';
+    var r = resolveDay();
+    var total = sets.reduce(function (n, x) { return n + x.booths.length; }, 0);
     var html = '<div class="ii-map"><h2>📍 Find Your Booths at I&I</h2>';
-    html += '<p class="ii-map-hint">Your 2 booths for ' + esc(resolveDay().day.label + ' (' + resolveDay().day.short + ')' + sessionSuffix(resolveDay())) + ' are circled on the SP I&I floor plan (Eleven Square, T11SQ).</p>';
+    html += '<p class="ii-map-hint">' + (sets.length > 1 ? 'Each half\'s 2 booths (' + total + ' in all)' : 'Your 2 booths') + ' for ' + esc(r.day.label + ' (' + r.day.short + ')' + sessionSuffix(r)) + ' are circled on the SP I&I floor plan (Eleven Square, T11SQ).</p>';
     html += '<div class="ii-map-wrap"><img src="' + II_MAP.image + '" alt="SP I&I floor plan">';
-    codes.forEach(function (code, i) {
-      var pos = II_MAP.boothPositions[code];
-      if (!pos) return;
-      html += '<span class="ii-map-marker" style="left:' + pos.xPct + '%; top:' + pos.yPct + '%;" title="Booth ' + (i + 1) + ': ' + esc(code) + '">' + (i + 1) + '</span>';
+    sets.forEach(function (set, si) {
+      set.booths.forEach(function (bt, i) {
+        var pos = II_MAP.boothPositions[bt.code];
+        if (!pos) return;
+        html += '<span class="ii-map-marker half-' + (si + 1) + '" style="left:' + pos.xPct + '%; top:' + pos.yPct + '%;" title="' + esc((set.label ? set.label + ' · ' : '') + 'Booth ' + (i + 1) + ': ' + bt.code) + '">' + (i + 1) + '</span>';
+      });
     });
-    html += '</div>';
-    html += '<div class="ii-map-legend">';
-    codes.forEach(function (code, i) {
-      html += '<span class="ii-map-legend-item"><span class="ii-map-dot">' + (i + 1) + '</span>Booth ' + (i + 1) + ': ' + esc(code) + '</span>';
+    html += '</div><div class="ii-map-legend">';
+    sets.forEach(function (set, si) {
+      set.booths.forEach(function (bt, i) {
+        html += '<span class="ii-map-legend-item"><span class="ii-map-dot half-' + (si + 1) + '">' + (i + 1) + '</span>' + (set.label ? esc(set.label) + ' · ' : '') + 'Booth ' + (i + 1) + ': ' + esc(bt.code) + '</span>';
+      });
     });
     html += '</div></div>';
     return html;
@@ -303,10 +312,17 @@
     var dayBooths = dayBoothsFor(sg.key);
     if (dayBooths) {
       script = JSON.parse(JSON.stringify(script));
+      var items = [];
+      if (dayBooths.length > 1) items.push('<strong>The group splits in 2 at I&I only</strong> — each half visits its own 2 booths.');
+      dayBooths.forEach(function (set) {
+        set.booths.forEach(function (bt, n) {
+          items.push('<strong>' + (set.label ? esc(set.label) + ' · ' : '') + 'Booth ' + (n + 1) + ':</strong> ' + esc(bt.code) + ' – ' + esc(bt.title));
+        });
+      });
       script.steps.forEach(function (st) {
         (st.blocks || []).forEach(function (b) {
           if (b.cat === 'bullets' && (b.items || []).some(function (it) { return it.indexOf('Booth 1:') !== -1; })) {
-            b.items = dayBooths.map(function (bt, n) { return '<strong>Booth ' + (n + 1) + ':</strong> ' + esc(bt.code) + ' – ' + esc(bt.title); });
+            b.items = items;
             b.dayBooths = true;
           }
         });
