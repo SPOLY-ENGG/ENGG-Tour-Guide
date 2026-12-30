@@ -381,7 +381,14 @@
       if (oks.every(Boolean)) setLeader(false);
       else {
         btn.textContent = '✕ Student Leader';
-        var bad = document.querySelector('.signup-err'); if (bad && bad.scrollIntoView) bad.scrollIntoView({ block: 'center', behavior: 'smooth' });
+        var bad = document.querySelector('.signup-err');
+        if (bad && !document.getElementById('leaderForceExit')) {
+          var f = document.createElement('button');
+          f.type = 'button'; f.id = 'leaderForceExit'; f.className = 'pill-link'; f.textContent = 'Exit without saving';
+          f.addEventListener('click', function () { setLeader(false); });
+          bad.insertAdjacentElement('afterend', f);
+        }
+        if (bad && bad.scrollIntoView) bad.scrollIntoView({ block: 'center', behavior: 'smooth' });
       }
     });
   }
