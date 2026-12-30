@@ -14,9 +14,9 @@
  */
 var PASSWORD = '8888';
 var SEC_SHEETS = {
-  '2027-01-06': '1r7FE64vP4x0zkXTRmGy7cpId1SLQjv8G', // Day 0, Wed 6 Jan
-  '2027-01-07': '1sD_b8HzPlEunY4qrB2ybVhxavHjiG5sF', // Day 1, Thu 7 Jan
-  '2027-01-08': '1r5JJ14CZrExgDbMMDl47AWckbQSLcvmG'  // Day 2, Fri 8 Jan
+  '2027-01-06': '1DwrEnaguLsDSlPvjPFYvE-PB4mXkCH5r9KfehocLjtg', // Day 0, Wed 6 Jan
+  '2027-01-07': '1E382TmwE0e2MHgF0fLw2eU1uC3uSq81ayrGnBNiacDk', // Day 1, Thu 7 Jan
+  '2027-01-08': '1HwiyNOvhrO1V58uQFQiwa8s1Ge1G7GEJPIEVALIwH7Q'  // Day 2, Fri 8 Jan
 };
 
 function doGet() { return reply({ ok: true, message: 'Attendance writer is running.' }); }

@@ -8,8 +8,8 @@ window.SIGNUP = {
   writeUrl: '',
   leaderPassword: '8888',
   days: {
-    '2027-01-07': { label: 'Day 1', id: '1sD_b8HzPlEunY4qrB2ybVhxavHjiG5sF' },
-    '2027-01-08': { label: 'Day 2', id: '1r5JJ14CZrExgDbMMDl47AWckbQSLcvmG' },
+    '2027-01-07': { label: 'Day 1', id: '1E382TmwE0e2MHgF0fLw2eU1uC3uSq81ayrGnBNiacDk' },
+    '2027-01-08': { label: 'Day 2', id: '1HwiyNOvhrO1V58uQFQiwa8s1Ge1G7GEJPIEVALIwH7Q' },
     '2027-01-09': { label: 'Day 3', id: '13XgBQd8co3hegCz8WlAa1p1_m4fiGme0' },
   },
   tours: [
@@ -21,9 +21,9 @@ window.SIGNUP = {
   sec: {
     tab: 'Sec Tour',
     days: {
-      '2027-01-06': { label: 'Day 0', id: '1r7FE64vP4x0zkXTRmGy7cpId1SLQjv8G' },
-      '2027-01-07': { label: 'Day 1', id: '1sD_b8HzPlEunY4qrB2ybVhxavHjiG5sF' },
-      '2027-01-08': { label: 'Day 2', id: '1r5JJ14CZrExgDbMMDl47AWckbQSLcvmG' },
+      '2027-01-06': { label: 'Day 0', id: '1DwrEnaguLsDSlPvjPFYvE-PB4mXkCH5r9KfehocLjtg' },
+      '2027-01-07': { label: 'Day 1', id: '1E382TmwE0e2MHgF0fLw2eU1uC3uSq81ayrGnBNiacDk' },
+      '2027-01-08': { label: 'Day 2', id: '1HwiyNOvhrO1V58uQFQiwa8s1Ge1G7GEJPIEVALIwH7Q' },
     },
   },
 };
