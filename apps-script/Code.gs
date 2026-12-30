@@ -9,14 +9,21 @@
  *      type "Web app" > Execute as: Me > Who has access: Anyone > Deploy.
  *   3. Copy the web app URL (ends in /exec) into data-signup.js as `writeUrl`.
  *
- * It only ever writes "No of Students" (column G) and "No of Teachers" (column H) of
- * the "Sec Tour" tab, on the row matched by S/N and school name.
+ * It only ever writes: "No of Students" (column G) and "No of Teachers" (column H) of the
+ * "Sec Tour" tab (row matched by S/N and school name), and the Audience cell (column C) of
+ * the "Figures" tab's school-talk rows (row matched by talk label and time).
  */
 var PASSWORD = '8888';
 var SEC_SHEETS = {
   '2027-01-06': '1DwrEnaguLsDSlPvjPFYvE-PB4mXkCH5r9KfehocLjtg', // Day 0, Wed 6 Jan
   '2027-01-07': '1E382TmwE0e2MHgF0fLw2eU1uC3uSq81ayrGnBNiacDk', // Day 1, Thu 7 Jan
   '2027-01-08': '1HwiyNOvhrO1V58uQFQiwa8s1Ge1G7GEJPIEVALIwH7Q'  // Day 2, Fri 8 Jan
+};
+
+var PUBLIC_SHEETS = {
+  '2027-01-07': '1E382TmwE0e2MHgF0fLw2eU1uC3uSq81ayrGnBNiacDk', // Day 1, Thu 7 Jan
+  '2027-01-08': '1HwiyNOvhrO1V58uQFQiwa8s1Ge1G7GEJPIEVALIwH7Q', // Day 2, Fri 8 Jan
+  '2027-01-09': '1W09puGe9KWEuPwk1D2BWL98ivwV05AVXuMFVeawg8uw'  // Day 3, Sat 9 Jan
 };
 
 function doGet() { return reply({ ok: true, message: 'Attendance writer is running.' }); }
@@ -26,6 +33,7 @@ function doPost(e) {
   try {
     var b = JSON.parse(e.postData.contents);
     if (String(b.password) !== PASSWORD) return reply({ ok: false, error: 'Wrong password.' });
+    if (b.action === 'setTalkAudience') return setTalkAudience(b, lock);
     if (b.action !== 'setSecAttendance') return reply({ ok: false, error: 'Unknown action.' });
     var id = SEC_SHEETS[b.date];
     if (!id) return reply({ ok: false, error: 'No sheet for that date.' });
@@ -50,6 +58,25 @@ function doPost(e) {
   } finally {
     try { lock.releaseLock(); } catch (x) { /* not held */ }
   }
+}
+
+function setTalkAudience(b, lock) {
+  var id = PUBLIC_SHEETS[b.date];
+  if (!id) return reply({ ok: false, error: 'No sheet for that date.' });
+  var audience = parseCount(b.audience);
+  if (audience === undefined) return reply({ ok: false, error: 'Audience must be a whole number (or blank).' });
+  lock.waitLock(15000);
+  var sh = SpreadsheetApp.openById(id).getSheetByName('Figures');
+  var disp = sh.getRange(10, 1, 15, 2).getDisplayValues(); // rows 10-24, columns A:B
+  var want = String(b.time).substring(0, 5);
+  var row = -1;
+  for (var i = 0; i < disp.length; i++) {
+    if (String(disp[i][0]).trim() === String(b.label).trim() && String(disp[i][1]).trim().substring(0, 5).replace(/^(\d):/, '0$1:') === want) { row = 10 + i; break; }
+  }
+  if (row < 0) return reply({ ok: false, error: 'Talk not found in the sheet.' });
+  sh.getRange(row, 3).setValue(audience);
+  SpreadsheetApp.flush();
+  return reply({ ok: true });
 }
 
 function parseCount(v) {

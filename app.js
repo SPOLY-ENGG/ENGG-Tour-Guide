@@ -367,14 +367,16 @@
   // Leaving Student Leader mode saves any number not yet saved, and only locks once they're stored.
   function exitLeader() {
     var date = resolveDay().day.date, groups = {};
+    var talkInputs = [];
     document.querySelectorAll('.leader-in').forEach(function (i) {
-      if (i.value.trim() !== i.getAttribute('data-orig')) groups[i.getAttribute('data-sn')] = i.getAttribute('data-school');
+      if (i.value.trim() === i.getAttribute('data-orig')) return;
+      if (i.classList.contains('talk-in')) talkInputs.push(i); else groups[i.getAttribute('data-sn')] = i.getAttribute('data-school');
     });
     var sns = Object.keys(groups);
-    if (!sns.length) { setLeader(false); return; }
+    if (!sns.length && !talkInputs.length) { setLeader(false); return; }
     var btn = document.getElementById('leaderBtn');
     btn.textContent = 'Saving…'; btn.disabled = true;
-    Promise.all(sns.map(function (sn) { return saveAttendance(sn, groups[sn], date); })).then(function (oks) {
+    Promise.all(sns.map(function (sn) { return saveAttendance(sn, groups[sn], date); }).concat(talkInputs.map(function (i) { return saveTalk(i, date); }))).then(function (oks) {
       btn.disabled = false;
       if (oks.every(Boolean)) setLeader(false);
       else { btn.textContent = '✕ Student Leader'; window.alert('Some numbers could not be saved, so Student Leader mode stays on. Check the red message under the table and try again.'); }
@@ -390,8 +392,94 @@
     var t = e.target;
     if (!t.classList || !t.classList.contains('leader-in') || !leaderUnlocked()) return;
     var date = resolveDay().day.date;
+    if (t.classList.contains('talk-in')) { saveTalk(t, date); return; }
     saveAttendance(t.getAttribute('data-sn'), t.getAttribute('data-school'), date);
   });
+
+
+  // ---- School Talk: audience figures from the Figures tab (Student Leader can edit) ----
+  var talkTimer = null;
+  function fetchTalks(sheetId) {
+    var url = 'https://docs.google.com/spreadsheets/d/' + sheetId + '/gviz/tq?tqx=out:csv&sheet=Figures&range=A10:C24&_ts=' + Date.now();
+    return fetch(url, { cache: 'no-store' }).then(function (r) {
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.text();
+    }).then(function (text) {
+      var out = [];
+      parseCsv(text).forEach(function (r) {
+        if (!/Talk@/i.test(r[0] || '')) return;
+        var t = String(r[1] || '').trim().match(/^(\d{1,2}):(\d{2})/);
+        out.push({ label: r[0].trim(), time: t ? ('0' + t[1]).slice(-2) + ':' + t[2] : String(r[1] || '').trim(), audience: String(r[2] || '').trim() === '' ? null : num(r[2]) });
+      });
+      return out;
+    });
+  }
+  function talkTitle(day) { return '<h2>🎤 School Talk</h2><p class="signup-sub">' + esc(day.shown) + ' · audience per talk'; }
+  function talkHtml(day, talks, stamp) {
+    var html = talkTitle(day) + (stamp ? ' · updated ' + stamp : '') + '</p>';
+    if (!talks.length) return html + '<p class="signup-sub">No school talks listed for this day.</p>';
+    html += '<div class="signup-table-wrap"><table class="signup-table sec-table"><thead><tr><th>Time</th><th>Talk</th><th>Audience</th></tr></thead><tbody>';
+    var total = 0;
+    talks.forEach(function (x) {
+      total += x.audience || 0;
+      var cell = leaderUnlocked()
+        ? '<td><input class="leader-in talk-in" type="number" min="0" inputmode="numeric" data-label="' + esc(x.label) + '" data-time="' + esc(x.time) + '" data-orig="' + (x.audience === null ? '' : x.audience) + '" value="' + (x.audience === null ? '' : x.audience) + '"></td>'
+        : '<td class="' + (x.audience === null ? 'zero' : 'has') + '">' + (x.audience === null ? '–' : x.audience) + '</td>';
+      html += '<tr><th>' + esc(x.time) + '</th><td class="left">' + esc(x.label.replace(/\s*Talk@/i, ' Talk @ ')) + '</td>' + cell + '</tr>';
+    });
+    html += '</tbody><tfoot><tr><th colspan="2">Total audience</th><td>' + total + '</td></tr></tfoot></table></div>';
+    if (leaderUnlocked()) html += '<p class="signup-sub" id="talkStatus">Student Leader mode: type the audience — each change saves to the sheet.</p>';
+    return html;
+  }
+  function startTalk() {
+    if (talkTimer) { clearInterval(talkTimer); talkTimer = null; }
+    var box = document.getElementById('talkBox');
+    if (!box || !SIGNUP) return;
+    var r = resolveDay(), d = SIGNUP.days[r.day.date];
+    if (!d) { box.innerHTML = '<h2>🎤 School Talk</h2><p class="signup-sub">No public tours on ' + esc(r.day.label + ' (' + r.day.short + ')') + '.</p>'; return; }
+    var day = { id: d.id, label: d.label, shown: r.day.short }, date = r.day.date;
+    box.innerHTML = talkTitle(day) + ' · loading…</p>';
+    function load() {
+      if (!document.getElementById('talkBox')) { clearInterval(talkTimer); talkTimer = null; return; }
+      var ae = document.activeElement;
+      if (ae && ae.classList && ae.classList.contains('talk-in')) return;
+      fetchTalks(day.id).then(function (talks) {
+        var el = document.getElementById('talkBox'); if (!el) return;
+        var o = overlayGet(), now = Date.now();
+        talks.forEach(function (x) {
+          var e = o['talk|' + date + '|' + x.label + '|' + x.time];
+          if (e && now - e.ts <= 600000) x.audience = e.s === '' ? null : num(e.s);
+        });
+        var n = new Date(), stamp = ('0' + n.getHours()).slice(-2) + ':' + ('0' + n.getMinutes()).slice(-2);
+        el.innerHTML = talkHtml(day, talks, stamp);
+      }).catch(function () {
+        var el = document.getElementById('talkBox'); if (!el) return;
+        el.innerHTML = talkTitle(day) + '</p><p class="signup-err">Couldn\'t read the ' + esc(day.label) + ' sheet — check it is shared “Anyone with the link: Viewer” and is a Google Sheet.</p>';
+      });
+    }
+    load();
+    talkTimer = setInterval(load, SIGNUP.refreshSeconds * 1000);
+  }
+  function saveTalk(input, date) {
+    var label = input.getAttribute('data-label'), time = input.getAttribute('data-time'), val = input.value.trim();
+    var status = document.getElementById('talkStatus') || document.getElementById('leaderStatus') || { };
+    if (!SIGNUP.writeUrl) { status.textContent = 'Saving is not set up yet — the Google Apps Script link is missing.'; status.className = 'signup-err'; return Promise.resolve(false); }
+    status.textContent = 'Saving…'; status.className = 'signup-sub';
+    return fetch(SIGNUP.writeUrl, {
+      method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify({ action: 'setTalkAudience', password: SIGNUP.leaderPassword, date: date, label: label, time: time, audience: val }),
+    }).then(function (r) { return r.json(); }).then(function (res) {
+      if (!res.ok) throw new Error(res.error || 'Save failed');
+      input.setAttribute('data-orig', val);
+      var o = overlayGet(); o['talk|' + date + '|' + label + '|' + time] = { s: val, t: '', ts: Date.now() };
+      try { localStorage.setItem('etg.savedAtt.v1', JSON.stringify(o)); } catch (e) { /* ignore */ }
+      status.textContent = 'Saved ' + label + ' ' + time + '.'; status.className = 'signup-sub';
+      return true;
+    }).catch(function (err) {
+      status.textContent = 'Couldn\'t save: ' + err.message; status.className = 'signup-err';
+      return false;
+    });
+  }
 
   function esc(s) {
     return String(s == null ? '' : s)
@@ -458,10 +546,10 @@
       html += '</a>';
     });
     html += '</div>';
-    if (typeId === 'public') html += '<div class="signup-box" id="signupBox"></div>';
+    if (typeId === 'public') html += '<div class="signup-box" id="signupBox"></div><div class="signup-box" id="talkBox"></div>';
     if (typeId === 'sec') html += '<div class="signup-box" id="secSignupBox"></div>';
     appEl.innerHTML = html;
-    if (typeId === 'public') startSignup();
+    if (typeId === 'public') { startSignup(); startTalk(); }
     if (typeId === 'sec') startSecSignup();
   }
 
