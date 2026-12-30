@@ -45,7 +45,7 @@ window.TOUR_STRUCTURE = {
     label: 'Sec School Tour Guide',
     icon: '🏫',
     tint: 3,
-    intro: 'Round-robin tours for scheduled school groups — ACERs hand over and collect students at each tour’s handover point.',
+    intro: 'Round-robin tours for scheduled school groups — ACERs hand over students at each tour’s start point and meet them again at T11SQ after I&I.',
     groups: [
       {
         id: 's1-eee',

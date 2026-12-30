@@ -1563,7 +1563,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Headcount, then hand the students back to the ACERs.</em>"
+      "html": "<em><strong>Action:</strong> Headcount, then hand the students back to the ACERs at T11SQ.</em>"
      }
     ]
    }
@@ -1781,7 +1781,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Headcount, then hand the students back to the ACERs.</em>"
+      "html": "<em><strong>Action:</strong> Headcount, then hand the students back to the ACERs at T11SQ.</em>"
      }
     ]
    }
@@ -1999,7 +1999,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Headcount, then hand the students back to the ACERs.</em>"
+      "html": "<em><strong>Action:</strong> Headcount, then hand the students back to the ACERs at T11SQ.</em>"
      }
     ]
    }
@@ -2217,7 +2217,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Headcount, then hand the students back to the ACERs.</em>"
+      "html": "<em><strong>Action:</strong> Headcount, then hand the students back to the ACERs at T11SQ.</em>"
      }
     ]
    }
@@ -2435,7 +2435,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Headcount, then hand the students back to the ACERs.</em>"
+      "html": "<em><strong>Action:</strong> Headcount, then hand the students back to the ACERs at T11SQ.</em>"
      }
     ]
    }
@@ -2654,7 +2654,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Headcount, then hand the students back to the ACERs.</em>"
+      "html": "<em><strong>Action:</strong> Headcount, then hand the students back to the ACERs at T11SQ.</em>"
      }
     ]
    }
@@ -3155,7 +3155,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Headcount, then hand the students back to the ACERs.</em>"
+      "html": "<em><strong>Action:</strong> Headcount, then hand the students back to the ACERs at T11SQ.</em>"
      }
     ]
    }
@@ -3401,7 +3401,7 @@ window.TOUR_SCRIPTS = {
      },
      {
       "cat": "action",
-      "html": "<em><strong>Action:</strong> Headcount, then hand the students back to the ACERs.</em>"
+      "html": "<em><strong>Action:</strong> Headcount, then hand the students back to the ACERs at T11SQ.</em>"
      }
     ]
    }
