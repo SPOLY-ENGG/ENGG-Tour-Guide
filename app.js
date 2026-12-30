@@ -140,6 +140,113 @@
     return [{ label: '', booths: e }];
   }
 
+
+  // ---- Public Tour Signup Info: live counts from the attendance Google Sheets ----
+  var SIGNUP = window.SIGNUP;
+  var signupTimer = null;
+
+  function parseCsv(text) {
+    var rows = [], row = [], cell = '', q = false;
+    for (var i = 0; i < text.length; i++) {
+      var c = text[i];
+      if (q) {
+        if (c === '"' && text[i + 1] === '"') { cell += '"'; i++; }
+        else if (c === '"') q = false;
+        else cell += c;
+      } else if (c === '"') q = true;
+      else if (c === ',') { row.push(cell); cell = ''; }
+      else if (c === '\n' || c === '\r') {
+        if (c === '\r' && text[i + 1] === '\n') i++;
+        row.push(cell); rows.push(row); row = []; cell = '';
+      } else cell += c;
+    }
+    row.push(cell); rows.push(row);
+    return rows;
+  }
+  function num(v) { var n = parseFloat(String(v || '').replace(/,/g, '')); return isNaN(n) ? 0 : n; }
+  function hhmm(t) { var s = String(Math.round(num(t))); while (s.length < 4) s = '0' + s; return s.slice(0, 2) + ':' + s.slice(2); }
+
+  // One tour tab -> [{ time: '1000', count: n }, ...] in sheet order.
+  function fetchTourSlots(sheetId, tab) {
+    var url = 'https://docs.google.com/spreadsheets/d/' + sheetId + '/gviz/tq?tqx=out:csv&sheet=' + encodeURIComponent(tab) + '&range=A1:AU8&_ts=' + Date.now();
+    return fetch(url, { cache: 'no-store' }).then(function (r) {
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.text();
+    }).then(function (text) {
+      var rows = parseCsv(text);
+      var tIdx = -1, totIdx = -1;
+      rows.forEach(function (r, i) {
+        if (tIdx < 0 && /^Time 1:/i.test(r[0] || '')) tIdx = i;
+        else if (tIdx >= 0 && totIdx < 0 && /^Total$/i.test((r[0] || '').trim())) totIdx = i;
+      });
+      if (tIdx < 0 || totIdx < 0) throw new Error('layout');
+      var slots = [];
+      for (var c = 0; c + 1 < rows[tIdx].length; c += 3) {
+        if (!/^Time \d+:/i.test(rows[tIdx][c] || '')) continue;
+        slots.push({ time: String(Math.round(num(rows[tIdx][c + 1]))), count: num(rows[totIdx][c + 1]) });
+      }
+      return slots;
+    });
+  }
+
+  function signupHtml(day, results, stamp) {
+    var times = [];
+    results.forEach(function (res) { (res.slots || []).forEach(function (s) { if (times.indexOf(s.time) < 0) times.push(s.time); }); });
+    times.sort();
+    var html = '<h2>📋 Public Tour Signup Info</h2><p class="signup-sub">' + esc(day.shown) + ' · live sign-ups per run' + (stamp ? ' · updated ' + stamp : '') + '</p>';
+    html += '<div class="signup-table-wrap"><table class="signup-table"><thead><tr><th>Start</th>';
+    SIGNUP.tours.forEach(function (t) { html += '<th>' + esc(t.label) + '<small>max ' + t.max + '</small></th>'; });
+    html += '<th>Total</th></tr></thead><tbody>';
+    var colTot = SIGNUP.tours.map(function () { return 0; });
+    times.forEach(function (tm) {
+      var rowTot = 0;
+      html += '<tr><th>' + hhmm(tm) + '</th>';
+      SIGNUP.tours.forEach(function (t, i) {
+        var res = results[i], slot = res && res.slots && res.slots.filter(function (s) { return s.time === tm; })[0];
+        if (!slot) { html += '<td class="na">' + (res && res.error ? '?' : '–') + '</td>'; return; }
+        rowTot += slot.count; colTot[i] += slot.count;
+        html += '<td class="' + (slot.count >= t.max ? 'full' : slot.count ? 'has' : 'zero') + '">' + slot.count + '</td>';
+      });
+      html += '<td class="tot">' + rowTot + '</td></tr>';
+    });
+    html += '</tbody><tfoot><tr><th>Day total</th>';
+    var grand = 0;
+    colTot.forEach(function (n) { grand += n; html += '<td>' + n + '</td>'; });
+    html += '<td class="tot">' + grand + '</td></tr></tfoot></table></div>';
+    var errs = results.filter(function (r) { return r.error; });
+    if (errs.length) html += '<p class="signup-err">Couldn\'t read ' + errs.map(function (r) { return esc(r.label); }).join(', ') + ' — check the sheet is shared “Anyone with the link: Viewer” and is a Google Sheet.</p>';
+    html += '<p class="signup-link"><a href="https://docs.google.com/spreadsheets/d/' + day.id + '" target="_blank" rel="noopener">Open ' + esc(day.label) + ' sheet ↗</a></p>';
+    return html;
+  }
+
+  function startSignup() {
+    if (signupTimer) { clearInterval(signupTimer); signupTimer = null; }
+    var box = document.getElementById('signupBox');
+    if (!box || !SIGNUP) return;
+    var r = resolveDay();
+    var day = SIGNUP.days[r.day.date];
+    if (day) day = { id: day.id, label: day.label, shown: r.day.short };
+    if (!day) {
+      box.innerHTML = '<h2>📋 Public Tour Signup Info</h2><p class="signup-sub">No public tours on ' + esc(r.day.label + ' (' + r.day.short + ')') + '.</p>';
+      return;
+    }
+    box.innerHTML = '<h2>📋 Public Tour Signup Info</h2><p class="signup-sub">Loading ' + esc(day.label) + '…</p>';
+    function load() {
+      if (!document.getElementById('signupBox')) { clearInterval(signupTimer); signupTimer = null; return; }
+      Promise.all(SIGNUP.tours.map(function (t) {
+        return fetchTourSlots(day.id, t.tab).then(function (slots) { return { label: t.label, slots: slots }; })
+          .catch(function () { return { label: t.label, error: true }; });
+      })).then(function (results) {
+        var el = document.getElementById('signupBox');
+        if (!el) return;
+        var d = new Date(), stamp = ('0' + d.getHours()).slice(-2) + ':' + ('0' + d.getMinutes()).slice(-2);
+        el.innerHTML = signupHtml(day, results, stamp);
+      });
+    }
+    load();
+    signupTimer = setInterval(load, SIGNUP.refreshSeconds * 1000);
+  }
+
   function esc(s) {
     return String(s == null ? '' : s)
       .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -205,7 +312,9 @@
       html += '</a>';
     });
     html += '</div>';
+    if (typeId === 'public') html += '<div class="signup-box" id="signupBox"></div>';
     appEl.innerHTML = html;
+    if (typeId === 'public') startSignup();
   }
 
   function renderSubgroupPicker(typeId, groupId) {
