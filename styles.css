@@ -640,3 +640,35 @@ body.is-editing .edit-toggle { background: var(--accent); border-color: var(--ac
 .leader-toggle.is-on, #leaderBtn.is-on { background: var(--tint-2-ink); border-color: var(--tint-2-ink); color: #fff; }
 .leader-in { width: 4.2rem; padding: 0.25rem; text-align: center; border: 1px solid var(--tint-2-border); border-radius: 6px; font: inherit; background: #fffdf2; }
 .leader-in:focus { outline: 2px solid var(--accent); }
+
+.fire-card { background: var(--tint-1-bg); border-color: var(--tint-1-border); margin-top: 1rem; }
+.fire-contacts { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; padding: 0.8rem 1rem; margin: 0 0 1rem; border-radius: var(--radius-sm); background: var(--tint-1-bg); border: 1px solid var(--tint-1-border); }
+.fire-contacts a { font-weight: 700; color: var(--tint-1-ink); }
+.fire-sec { margin: 1.4rem 0; }
+.fire-sec h2 { font-size: 1.05rem; margin: 0 0 0.5rem; }
+.fire-sec ol { margin: 0; padding-left: 1.3rem; line-height: 1.6; }
+.fire-alarms { display: grid; gap: 0.7rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.fire-alarms > div { padding: 0.8rem 1rem; border-radius: var(--radius-sm); background: var(--tint-3-bg); border: 1px solid var(--tint-3-border); }
+.fire-alarms p { margin: 0.3rem 0 0; }
+.fire-pass { display: grid; gap: 0.6rem; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+.fire-pass > div { display: flex; gap: 0.6rem; align-items: center; padding: 0.6rem 0.8rem; border-radius: var(--radius-sm); background: var(--surface-2); }
+.fire-pass b { font-size: 1.5rem; color: var(--accent); }
+.fire-tbc th, .fire-tbc td { color: var(--text-muted); }
+.fire-note td { text-align: left !important; font-size: 0.78rem; color: var(--text-muted); border-bottom: 1px solid var(--border); background: #fafbff; }
+
+.fire-zones td.wrap { white-space: normal; min-width: 14rem; }
+
+.fire-venues { display: grid; gap: 0.7rem; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.fire-venue { padding: 0.8rem 1rem; border-radius: var(--radius-sm); background: var(--tint-2-bg); border: 1px solid var(--tint-2-border); }
+.fire-venue-head { display: flex; flex-direction: column; margin-bottom: 0.5rem; }
+.fire-venue-head span { font-size: 0.85rem; color: var(--text-muted); }
+.fire-go small, .fire-alt small { display: block; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-muted); }
+.fire-go b { font-size: 1.15rem; }
+.fire-alt { margin-top: 0.4rem; }
+.fire-venue .fire-note { margin: 0.5rem 0 0; font-size: 0.78rem; color: var(--text-muted); }
+.fire-zones { white-space: normal; font-size: 0.8rem; }
+.fire-zones th, .fire-zones td { padding: 0.4rem 0.45rem; }
+.fire-zones td.left { text-align: left; }
+
+.fire-zones td.wrap { min-width: 9rem; }
+.fire-zones td, .fire-zones th { white-space: normal; }

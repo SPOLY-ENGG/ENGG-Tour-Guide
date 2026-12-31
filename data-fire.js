@@ -1,0 +1,37 @@
+// Fire evacuation plan, from "Fire Safety Video Recording for SPOH27" (briefing transcript) and the campus zone table.
+window.FIRE = {
+  contacts: [
+    { label: 'Campus Security', value: '6772 1234', tel: '67721234' },
+    { label: 'SCDF', value: 'Direct them to enter SP by Gate 1' },
+  ],
+  response: [
+    'Shout “Fire! Fire!” to alert people around you.',
+    'Call Campus Security (6772 1234), or call SCDF and tell them to enter SP by Gate 1.',
+    'Activate the nearest manual call point (break the glass).',
+    'Use a fire extinguisher only if it is safe to do so.',
+  ],
+  alarms: [
+    { name: '1st alarm — Alert', text: 'Check your area for fire, smoke or heat. Wait for the next signal.' },
+    { name: '2nd alarm — Evacuate', text: 'Real fire confirmed. Evacuate now. Also announced by PA message or loud hailer.' },
+  ],
+  pass: [['P', 'Pull the pin'], ['A', 'Aim the nozzle at the base of the fire'], ['S', 'Squeeze the handle'], ['S', 'Sweep side to side across the fire']],
+  // Our tour venues, matched to the campus zone table below (blocks -> zone).
+  venues: [
+    { tour: 'EEE Discovery', venue: 'T12', zone: 'Zone 4 (EEE)', primary: 'T11 Square', alternate: 'SPCC Plaza' },
+    { tour: 'MAE Discovery', venue: 'AMC (W13)', zone: 'Zone 7 (MAE)', primary: 'SPCC Plaza', alternate: 'Multi Purpose Field' },
+    { tour: 'Aero Discovery', venue: 'Aerohub (T18A)', zone: 'Zone 9 (SB)', primary: 'SPCC Plaza', alternate: 'Car park D-2' },
+    { tour: 'DARE Discovery', venue: 'Aerohub (T18A)', zone: 'Zone 9 (SB)', primary: 'SPCC Plaza', alternate: 'Car park D-2' },
+    { tour: 'I&I (Sec tours end here)', venue: 'T11SQ', zone: 'Zone 4 (EEE)', primary: 'T11 Square', alternate: 'SPCC Plaza (as for T12 / T12A) — follow staff', note: 'T11 Square is itself Zone 4’s assembly area. If the fire is at or near T11 Square, move to the alternate as directed by staff.' },
+  ],
+  zones: [
+    { zone: 1, school: 'ABE', primary: 'Car park A-3', alternate: 'Car park A-2, tennis court', blocks: 'Admin, W4, W5, W5A, T2, T3, T3A, T5, T3B' },
+    { zone: 2, school: 'SMA', primary: 'Car park C-1', alternate: 'Car park C-2', blocks: 'ISC, T1, T1A, W1, W2, W3, FC2, AMTC' },
+    { zone: 3, school: 'Library', primary: 'Car park A-3', alternate: 'Car park A-2, tennis court', blocks: 'Library, Library Ext, Innovillage, T4, T4A' },
+    { zone: 4, school: 'EEE', primary: 'T6 to T10: T11 Square · T12 & T12A: T11 Square', alternate: 'T6 to T10: Car park A3 · T12 & T12A: SPCC Plaza', blocks: 'T6, T7, T8, T9, T10, T12, T12A' },
+    { zone: 5, school: 'CLS', primary: 'SPCC Plaza', alternate: 'Car park E-5', blocks: 'T11A, T11B, T11C' },
+    { zone: 6, school: 'SA', primary: 'Multi Purpose Field', alternate: 'Basketball Courts', blocks: 'FC3, FC5, KKC Complex, Student Development Centre, Polycentre, T11 (Moberly), Sport Arena, Polycentre Annex, T10A' },
+    { zone: 7, school: 'MAE', primary: 'SPCC Plaza', alternate: 'Multi Purpose Field', blocks: 'W12, W13, W14, Auditorium, Convention Centre, T14, T15, T16, T17, T18' },
+    { zone: 8, school: 'SOC', primary: 'Car park F-3', alternate: 'Car park G-2', blocks: 'T19, T20, T21, T22, Hilltop Library, FC6, MLT12, MLT8-11' },
+    { zone: 9, school: 'SB', primary: 'SPCC Plaza', alternate: 'Car park D-2', blocks: 'T18A, T18B' },
+  ],
+};

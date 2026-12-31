@@ -530,6 +530,36 @@
       html += '</a>';
     });
     html += '</div>';
+    html += '<a class="type-card fire-card" href="#/fire"><span class="icon">🔥</span><h2>Fire Evacuation Plan</h2></a>';
+    appEl.innerHTML = html;
+  }
+
+  function renderFire() {
+    var F = window.FIRE, html = '';
+    html += crumbs([{ label: 'Fire Evacuation Plan' }]);
+    html += '<h1>🔥 Fire Evacuation Plan</h1>';
+    html += '<div class="fire-contacts">';
+    F.contacts.forEach(function (c) {
+      html += '<div><strong>' + esc(c.label) + '</strong> ' + (c.tel ? '<a href="tel:' + c.tel + '">' + esc(c.value) + '</a>' : esc(c.value)) + '</div>';
+    });
+    html += '</div>';
+    html += '<section class="fire-sec"><h2>Where our students evacuate to</h2><div class="fire-venues">';
+    F.venues.forEach(function (v) {
+      html += '<div class="fire-venue"><div class="fire-venue-head"><strong>' + esc(v.tour) + '</strong><span>' + esc(v.venue) + ' · ' + esc(v.zone) + '</span></div>';
+      html += '<div class="fire-go"><small>Assemble at</small><b>' + esc(v.primary) + '</b></div>';
+      html += '<div class="fire-alt"><small>If not available</small>' + esc(v.alternate) + '</div>';
+      if (v.note) html += '<p class="fire-note">ℹ️ ' + esc(v.note) + '</p>';
+      html += '</div>';
+    });
+    html += '</div></section>';
+    html += '<section class="fire-sec"><h2>If you discover a fire</h2><ol>' + F.response.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ol></section>';
+    html += '<section class="fire-sec"><h2>Two-stage alarm</h2><div class="fire-alarms">' + F.alarms.map(function (a) { return '<div><strong>' + esc(a.name) + '</strong><p>' + esc(a.text) + '</p></div>'; }).join('') + '</div></section>';
+    html += '<section class="fire-sec"><h2>Using an extinguisher — PASS</h2><div class="fire-pass">' + F.pass.map(function (x) { return '<div><b>' + x[0] + '</b><span>' + esc(x[1]) + '</span></div>'; }).join('') + '</div></section>';
+    html += '<section class="fire-sec"><h2>Campus zones and assembly areas</h2><div class="signup-table-wrap"><table class="signup-table sec-table fire-zones"><thead><tr><th>Zone</th><th>Leading school</th><th>Assemble at</th><th>If not available</th><th>Blocks</th></tr></thead><tbody>';
+    F.zones.forEach(function (z) {
+      html += '<tr><th>' + z.zone + '</th><td>' + esc(z.school) + '</td><td class="has">' + esc(z.primary) + '</td><td>' + esc(z.alternate) + '</td><td class="left wrap">' + esc(z.blocks) + '</td></tr>';
+    });
+    html += '</tbody></table></div><p class="signup-sub">From the SPOH27 safety briefing and campus zone table. Follow the instructions of SP staff, lecturers and security officers on the ground.</p></section>';
     appEl.innerHTML = html;
   }
 
@@ -731,6 +761,8 @@
     var parts = hash.split('/').filter(Boolean);
     if (parts.length === 0) {
       renderHome();
+    } else if (parts[0] === 'fire') {
+      renderFire();
     } else if (parts.length === 1) {
       renderGroupPicker(parts[0]);
     } else if (parts.length === 2) {
