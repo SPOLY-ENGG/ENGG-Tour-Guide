@@ -672,3 +672,9 @@ body.is-editing .edit-toggle { background: var(--accent); border-color: var(--ac
 
 .fire-zones td.wrap { min-width: 9rem; }
 .fire-zones td, .fire-zones th { white-space: normal; }
+
+.fire-rht { grid-template-columns: 1fr; }
+.fire-rht b { font-size: 1rem; min-width: 3.6rem; }
+.fire-where { display: grid; gap: 0.5rem; margin-top: 0.8rem; }
+.fire-where > div { padding: 0.6rem 0.8rem; border-radius: var(--radius-sm); background: var(--surface-2); }
+.fire-where small { display: block; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-muted); }

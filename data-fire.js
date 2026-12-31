@@ -23,6 +23,27 @@ window.FIRE = {
     { tour: 'DARE Discovery', venue: 'Aerohub (T18A)', zone: 'Zone 9 (SB)', primary: 'SPCC Plaza', alternate: 'Car park D-2' },
     { tour: 'I&I (Sec tours end here)', venue: 'T11SQ', zone: 'Zone 4 (EEE)', primary: 'T11 Square', alternate: 'SPCC Plaza (as for T12 / T12A) — follow staff', note: 'T11 Square is itself Zone 4’s assembly area. If the fire is at or near T11 Square, move to the alternate as directed by staff.' },
   ],
+  security: {
+    intro: 'Intruder or terrorist attack: tell any SP staff or security officer, or call Campus Security (6772 1234).',
+    steps: [
+      ['RUN', 'Run away from the danger.'],
+      ['HIDE', 'If you cannot escape, hide. Keep quiet and put your phone on silent.'],
+      ['TELL', 'When it is safe, inform the police: call 999 or SMS 70999. If you cannot talk, give your location and what is happening.'],
+    ],
+  },
+  medical: {
+    intro: 'Your own safety comes first. If you feel unwell yourself, tell your tutor or next of kin.',
+    cases: [
+      { level: 'Light injury', example: 'Small cuts, bruises', action: 'Go to the first aiders at the info booth, SPCC Level 2. At a school block, tell any staff — first aiders are called on site.' },
+      { level: 'Less serious', example: 'Sprained ankle, nausea, vomiting', action: 'Tell any staff nearby or call Campus Security. A first aider and the on-site paramedic will attend.' },
+      { level: 'Serious / life-threatening', example: 'Unconscious, bleeding heavily', action: 'Tell any staff and call Campus Security (6772 1234). The on-site paramedic and an ambulance are activated; the person is taken to A&E.' },
+    ],
+    where: [
+      ['Paramedics & incident management officers', 'T12 — T12103 on Day 1 and Day 2, LT12D on Day 3 (as stated in the briefing)'],
+      ['First aiders', 'SPCC Level 2 (info booth)'],
+      ['Ambulance', 'Car park D-2, next to T12'],
+    ],
+  },
   zones: [
     { zone: 1, school: 'ABE', primary: 'Car park A-3', alternate: 'Car park A-2, tennis court', blocks: 'Admin, W4, W5, W5A, T2, T3, T3A, T5, T3B' },
     { zone: 2, school: 'SMA', primary: 'Car park C-1', alternate: 'Car park C-2', blocks: 'ISC, T1, T1A, W1, W2, W3, FC2, AMTC' },
