@@ -699,3 +699,5 @@ body.is-editing .edit-toggle { background: var(--accent); border-color: var(--ac
 .fire-map-badge { display: inline-block; min-width: 1.35rem; padding: 0 0.3rem; border-radius: 999px; color: #fff; font-weight: 800; font-size: 0.78rem; text-align: center; }
 .fire-map-list { list-style: none; padding-left: 0; }
 .fire-map-label.venue { font-size: 32px; }
+
+.fire-sec.fire-big h2 { font-size: 2em; margin: 0 0 0.6rem; }

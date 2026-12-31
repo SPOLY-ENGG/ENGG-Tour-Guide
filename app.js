@@ -530,14 +530,14 @@
       html += '</a>';
     });
     html += '</div>';
-    html += '<a class="type-card fire-card" href="#/fire"><span class="icon">🔥</span><h2>Fire Evacuation Plan</h2></a>';
+    html += '<a class="type-card fire-card" href="#/fire"><span class="icon">🚨</span><h2>Emergency Plan</h2></a>';
     appEl.innerHTML = html;
   }
 
   function renderFire() {
     var F = window.FIRE, html = '';
-    html += crumbs([{ label: 'Fire Evacuation Plan' }]);
-    html += '<h1>🔥 Fire Evacuation Plan</h1>';
+    html += crumbs([{ label: 'Emergency Plan' }]);
+    html += '<h1>🚨 Emergency Plan</h1>';
     html += '<div class="fire-contacts">';
     F.contacts.forEach(function (c) {
       html += '<div><strong>' + esc(c.label) + '</strong> ' + (c.tel ? '<a href="tel:' + c.tel + '">' + esc(c.value) + '</a>' : esc(c.value)) + '</div>';
@@ -569,8 +569,8 @@
     html += '<section class="fire-sec"><h2>If you discover a fire</h2><ol>' + F.response.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ol></section>';
     html += '<section class="fire-sec"><h2>Two-stage alarm</h2><div class="fire-alarms">' + F.alarms.map(function (a) { return '<div><strong>' + esc(a.name) + '</strong><p>' + esc(a.text) + '</p></div>'; }).join('') + '</div></section>';
     html += '<section class="fire-sec"><h2>Using an extinguisher — PASS</h2><div class="fire-pass">' + F.pass.map(function (x) { return '<div><b>' + x[0] + '</b><span>' + esc(x[1]) + '</span></div>'; }).join('') + '</div></section>';
-    html += '<section class="fire-sec"><h2>🚨 Security emergency</h2><p>' + esc(F.security.intro) + '</p><div class="fire-pass fire-rht">' + F.security.steps.map(function (x) { return '<div><b>' + esc(x[0]) + '</b><span>' + esc(x[1]) + '</span></div>'; }).join('') + '</div></section>';
-    html += '<section class="fire-sec"><h2>🩺 Medical assistance</h2><p>' + esc(F.medical.intro) + '</p><div class="fire-venues">' + F.medical.cases.map(function (c) { return '<div class="fire-venue"><div class="fire-venue-head"><strong>' + esc(c.level) + '</strong><span>' + esc(c.example) + '</span></div><div>' + esc(c.action) + '</div></div>'; }).join('') + '</div><div class="fire-where">' + F.medical.where.map(function (w) { return '<div><small>' + esc(w[0]) + '</small><b>' + esc(w[1]) + '</b></div>'; }).join('') + '</div></section>';
+    html += '<section class="fire-sec fire-big"><h2>🚨 Security emergency</h2><p>' + esc(F.security.intro) + '</p><div class="fire-pass fire-rht">' + F.security.steps.map(function (x) { return '<div><b>' + esc(x[0]) + '</b><span>' + esc(x[1]) + '</span></div>'; }).join('') + '</div></section>';
+    html += '<section class="fire-sec fire-big"><h2>🩺 Medical assistance</h2><p>' + esc(F.medical.intro) + '</p><div class="fire-venues">' + F.medical.cases.map(function (c) { return '<div class="fire-venue"><div class="fire-venue-head"><strong>' + esc(c.level) + '</strong><span>' + esc(c.example) + '</span></div><div>' + esc(c.action) + '</div></div>'; }).join('') + '</div><div class="fire-where">' + F.medical.where.map(function (w) { return '<div><small>' + esc(w[0]) + '</small><b>' + esc(w[1]) + '</b></div>'; }).join('') + '</div></section>';
     html += '<section class="fire-sec"><h2>Campus zones and assembly areas</h2><p class="signup-sub"><span class="fire-ours-key">★</span> Highlighted rows are where our tours run.</p><div class="signup-table-wrap"><table class="signup-table sec-table fire-zones"><thead><tr><th>Zone</th><th>Leading school</th><th>Assemble at</th><th>If not available</th><th>Blocks</th></tr></thead><tbody>';
     F.zones.forEach(function (z) {
       html += '<tr' + (z.ours ? ' class="fire-ours"' : '') + '><th>' + z.zone + (z.ours ? '<span class="fire-ours-tag">★ ' + esc(z.ours) + '</span>' : '') + '</th><td>' + esc(z.school) + '</td><td class="has">' + esc(z.primary) + '</td><td>' + esc(z.alternate) + '</td><td class="left wrap">' + esc(z.blocks) + '</td></tr>';
