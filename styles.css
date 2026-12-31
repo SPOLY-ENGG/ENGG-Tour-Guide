@@ -678,3 +678,7 @@ body.is-editing .edit-toggle { background: var(--accent); border-color: var(--ac
 .fire-where { display: grid; gap: 0.5rem; margin-top: 0.8rem; }
 .fire-where > div { padding: 0.6rem 0.8rem; border-radius: var(--radius-sm); background: var(--surface-2); }
 .fire-where small { display: block; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-muted); }
+
+.fire-zones tr.fire-ours th, .fire-zones tr.fire-ours td { background: #fff3d6; border-bottom-color: #ffe09c; }
+.fire-ours-tag { display: block; margin-top: 0.25rem; font-size: 0.68rem; font-weight: 700; line-height: 1.25; color: #8a5a00; }
+.fire-ours-key { color: #8a5a00; font-weight: 700; }
