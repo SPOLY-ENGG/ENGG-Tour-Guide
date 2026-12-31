@@ -27,19 +27,23 @@ window.FIRE = {
   // Positions are pixels on assets/sp-campus-map.webp (1771 x 1120).
   map: {
     image: 'assets/sp-campus-map.webp', w: 1771, h: 1120,
-    marks: [
-      { id: '1', kind: 'fire', x: 1235, y: 465, r: 66, label: 'T11 Square', sub: 'T12101A-D and T12A607' },
-      { id: '2', kind: 'fire', x: 1012, y: 322, r: 56, label: 'SPCC Plaza', sub: 'SPCC, T1621, AMC and Aerohub (alternate for T12101A-D and T12A607)' },
-      { id: '3', kind: 'fire', x: 925, y: 545, r: 72, label: 'Multi Purpose Field', sub: 'alternate for SPCC, T1621 and AMC' },
-      { id: '4', kind: 'fire', x: 1110, y: 402, r: 40, badge: [40, 40], label: 'Car park D-2', sub: 'alternate for Aerohub' },
-      { id: 'A', kind: 'med', x: 960, y: 232, r: 46, label: 'First aiders, SPCC Level 2', sub: 'SPCC, T1621, AMC and Aerohub' },
-      { id: 'B', kind: 'med', x: 1108, y: 318, r: 36, label: 'Paramedics, T12', sub: 'T12101A-D and T12A607' },
-      { id: 'C', kind: 'med', x: 1110, y: 402, r: 56, label: 'Ambulance', sub: 'Car park D-2, next to T12' },
-      { id: 'v1', kind: 'venue', x: 1150, y: 300, label: 'T12 / T12A', dx: 30, dy: -8, anchor: 'start' },
-      { id: 'v4', kind: 'venue', x: 962, y: 236, label: 'SPCC', dx: 18, dy: -8, anchor: 'start' },
-      { id: 'v5', kind: 'venue', x: 957, y: 390, label: 'T1621', dx: 0, dy: 46, anchor: 'middle' },
-      { id: 'v2', kind: 'venue', x: 718, y: 358, label: 'AMC', dx: 0, dy: -26, anchor: 'middle' },
-      { id: 'v3', kind: 'venue', x: 855, y: 185, label: 'Aerohub', dx: -22, dy: 10, anchor: 'end' },
+    places: {
+      t11sq: { x: 1235, y: 465, r: 66, label: 'T11 Square' },
+      plaza: { x: 1012, y: 322, r: 56, badge: [40, 40], label: 'SPCC Plaza' },
+      field: { x: 925, y: 545, r: 72, label: 'Multi Purpose Field' },
+      d2: { x: 1110, y: 402, r: 40, badge: [40, 40], label: 'Car park D-2' },
+      spcc2: { x: 960, y: 232, r: 46, label: 'SPCC Level 2 (first aiders)' },
+      t12med: { x: 1108, y: 318, r: 36, label: 'T12 (paramedics)' },
+      amb: { x: 1110, y: 402, r: 50, label: 'Car park D-2, next to T12' },
+    },
+    // One tab each: fire = [assembly, alternate], med = medical aid, dots = our locations.
+    tabs: [
+      { name: 'SPCC', fire: ['plaza', 'field'], med: 'spcc2', dots: [{ x: 962, y: 236, label: 'SPCC', dx: 18, dy: -8, anchor: 'start' }] },
+      { name: 'T1621', fire: ['plaza', 'field'], med: 'spcc2', dots: [{ x: 957, y: 390, label: 'T1621', dx: -22, dy: 11, anchor: 'end' }] },
+      { name: 'T12', fire: ['t11sq', 'plaza'], med: 't12med', dots: [{ x: 1150, y: 300, label: 'T12 / T12A', dx: 30, dy: -8, anchor: 'start' }] },
+      { name: 'Aerohub', fire: ['plaza', 'd2'], med: 'spcc2', dots: [{ x: 855, y: 185, label: 'Aerohub', dx: -22, dy: 10, anchor: 'end' }] },
+      { name: 'AMC', fire: ['plaza', 'field'], med: 'spcc2', dots: [{ x: 718, y: 358, label: 'AMC', dx: 0, dy: -26, anchor: 'middle' }] },
+      { name: 'Ambulance', fire: [], med: 'amb', medLabel: 'Ambulance', dots: [] },
     ],
   },
   security: {

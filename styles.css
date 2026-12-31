@@ -690,9 +690,6 @@ body.is-editing .edit-toggle { background: var(--accent); border-color: var(--ac
 .fire-map-label.fire { fill: #b3122a; }
 .fire-map-label.med { fill: #11703d; }
 .fire-map-label.venue { fill: #1d4ed8; font-size: 30px; }
-.fire-map-key { display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; margin-bottom: 0.5rem; font-size: 0.82rem; }
-.fire-map-key i { display: inline-block; width: 0.9rem; height: 0.9rem; border: 3px solid; border-radius: 50%; vertical-align: -2px; }
-.fire-map-key i.dot { border: 2px solid #fff; box-shadow: 0 0 0 1px #1d4ed8; }
 .fire-map-list { margin: 0.6rem 0 0; padding-left: 1.1rem; font-size: 0.85rem; line-height: 1.6; }
 
 .fire-map-num { font: 800 28px/1 sans-serif; fill: #fff; text-anchor: middle; }
@@ -706,3 +703,6 @@ body.is-editing .edit-toggle { background: var(--accent); border-color: var(--ac
 .fire-summary .fire-venue-head { grid-column: 1 / -1; }
 .fire-summary .fire-go b, .fire-summary .fire-go span { display: block; }
 .fire-summary .fire-go span { font-size: 0.85rem; color: var(--text-muted); }
+.fire-tabs { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.6rem; }
+.fire-tab { padding: 0.5rem 1rem; min-height: 44px; border: 1px solid var(--border); border-radius: var(--radius-pill); background: var(--surface-2); color: inherit; font: inherit; font-weight: 700; cursor: pointer; }
+.fire-tab[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
