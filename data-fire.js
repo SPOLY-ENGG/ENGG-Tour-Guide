@@ -23,6 +23,22 @@ window.FIRE = {
     { tour: 'DARE Discovery', venue: 'Aerohub (T18A)', zone: 'Zone 9 (SB)', primary: 'SPCC Plaza', alternate: 'Car park D-2' },
     { tour: 'I&I (Sec tours end here)', venue: 'T11SQ', zone: 'Zone 4 (EEE)', primary: 'T11 Square', alternate: 'SPCC Plaza (as for T12 / T12A) — follow staff', note: 'T11 Square is itself Zone 4’s assembly area. If the fire is at or near T11 Square, move to the alternate as directed by staff.' },
   ],
+  // Positions are pixels on assets/sp-campus-map.webp (1771 x 1120).
+  map: {
+    image: 'assets/sp-campus-map.webp', w: 1771, h: 1120,
+    marks: [
+      { id: '1', kind: 'fire', x: 1235, y: 465, r: 66, label: 'T11 Square', sub: 'EEE (T12) and T11SQ' },
+      { id: '2', kind: 'fire', x: 1012, y: 322, r: 56, label: 'SPCC Plaza', sub: 'MAE, Aero, DARE (and EEE alternate)' },
+      { id: '3', kind: 'fire', x: 925, y: 545, r: 72, label: 'Multi Purpose Field', sub: 'MAE alternate' },
+      { id: '4', kind: 'fire', x: 1110, y: 402, r: 40, label: 'Car park D-2', sub: 'Aero and DARE alternate' },
+      { id: 'A', kind: 'med', x: 960, y: 232, r: 46, label: 'First aiders', sub: 'SPCC Level 2 (info booth)' },
+      { id: 'B', kind: 'med', x: 1108, y: 318, r: 36, label: 'Paramedics', sub: 'T12' },
+      { id: 'C', kind: 'med', x: 1110, y: 402, r: 56, label: 'Ambulance', sub: 'Car park D-2, next to T12' },
+      { id: 'v1', kind: 'venue', x: 1150, y: 300, label: 'T12', dx: 30, dy: -8, anchor: 'start' },
+      { id: 'v2', kind: 'venue', x: 718, y: 358, label: 'AMC', dx: 0, dy: -26, anchor: 'middle' },
+      { id: 'v3', kind: 'venue', x: 855, y: 185, label: 'Aerohub', dx: -22, dy: 10, anchor: 'end' },
+    ],
+  },
   security: {
     intro: 'Intruder or terrorist attack: tell any SP staff or security officer, or call Campus Security (6772 1234).',
     steps: [

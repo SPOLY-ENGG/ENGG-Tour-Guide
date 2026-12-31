@@ -682,3 +682,20 @@ body.is-editing .edit-toggle { background: var(--accent); border-color: var(--ac
 .fire-zones tr.fire-ours th, .fire-zones tr.fire-ours td { background: #fff3d6; border-bottom-color: #ffe09c; }
 .fire-ours-tag { display: block; margin-top: 0.25rem; font-size: 0.68rem; font-weight: 700; line-height: 1.25; color: #8a5a00; }
 .fire-ours-key { color: #8a5a00; font-weight: 700; }
+
+.fire-map { position: relative; border-radius: var(--radius-sm); overflow: hidden; border: 1px solid var(--border); }
+.fire-map img { display: block; width: 100%; height: auto; }
+.fire-map svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.fire-map-label { font: 800 34px/1 sans-serif; text-anchor: middle; paint-order: stroke; stroke: #fff; stroke-width: 9px; stroke-linejoin: round; }
+.fire-map-label.fire { fill: #b3122a; }
+.fire-map-label.med { fill: #11703d; }
+.fire-map-label.venue { fill: #1d4ed8; font-size: 30px; }
+.fire-map-key { display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; margin-bottom: 0.5rem; font-size: 0.82rem; }
+.fire-map-key i { display: inline-block; width: 0.9rem; height: 0.9rem; border: 3px solid; border-radius: 50%; vertical-align: -2px; }
+.fire-map-key i.dot { border: 2px solid #fff; box-shadow: 0 0 0 1px #1d4ed8; }
+.fire-map-list { margin: 0.6rem 0 0; padding-left: 1.1rem; font-size: 0.85rem; line-height: 1.6; }
+
+.fire-map-num { font: 800 28px/1 sans-serif; fill: #fff; text-anchor: middle; }
+.fire-map-badge { display: inline-block; min-width: 1.35rem; padding: 0 0.3rem; border-radius: 999px; color: #fff; font-weight: 800; font-size: 0.78rem; text-align: center; }
+.fire-map-list { list-style: none; padding-left: 0; }
+.fire-map-label.venue { font-size: 32px; }

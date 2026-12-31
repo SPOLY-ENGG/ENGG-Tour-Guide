@@ -552,6 +552,20 @@
       html += '</div>';
     });
     html += '</div></section>';
+    var M = F.map, col = { fire: '#e5334b', med: '#1f9d55', venue: '#1d4ed8' };
+    html += '<section class="fire-sec"><h2>Campus map — assembly and medical locations</h2><div class="fire-map-key"><span><i style="border-color:' + col.fire + '"></i> Fire assembly (1–4)</span><span><i style="border-color:' + col.med + '"></i> Medical aid (A–C)</span><span><i class="dot" style="background:' + col.venue + '"></i> Our tour venue</span></div>';
+    html += '<div class="fire-map"><img src="' + M.image + '" alt="SP campus map" width="' + M.w + '" height="' + M.h + '"><svg viewBox="0 0 ' + M.w + ' ' + M.h + '" aria-hidden="true">';
+    M.marks.forEach(function (m) {
+      if (m.kind === 'venue') {
+        html += '<circle cx="' + m.x + '" cy="' + m.y + '" r="13" fill="' + col.venue + '" stroke="#fff" stroke-width="4"/>';
+        html += '<text x="' + (m.x + m.dx) + '" y="' + (m.y + m.dy) + '" text-anchor="' + m.anchor + '" class="fire-map-label venue">' + esc(m.label) + '</text>';
+      } else {
+        html += '<circle cx="' + m.x + '" cy="' + m.y + '" r="' + m.r + '" fill="' + col[m.kind] + '" fill-opacity="0.14" stroke="' + col[m.kind] + '" stroke-width="9"' + (m.kind === 'med' ? ' stroke-dasharray="22 12"' : '') + '/>';
+        var bx = m.x - m.r * 0.72, by = m.y - m.r * 0.72;
+        html += '<circle cx="' + bx + '" cy="' + by + '" r="22" fill="' + col[m.kind] + '" stroke="#fff" stroke-width="4"/><text x="' + bx + '" y="' + (by + 10) + '" class="fire-map-num">' + esc(m.id) + '</text>';
+      }
+    });
+    html += '</svg></div><ul class="fire-map-list">' + M.marks.filter(function (m) { return m.kind !== 'venue'; }).map(function (m) { return '<li><span class="fire-map-badge" style="background:' + col[m.kind] + '">' + esc(m.id) + '</span> <b>' + esc(m.label) + '</b> — ' + esc(m.sub) + '</li>'; }).join('') + '</ul><p class="signup-sub">Circles are approximate; follow the staff and marshals on the ground.</p></section>';
     html += '<section class="fire-sec"><h2>If you discover a fire</h2><ol>' + F.response.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ol></section>';
     html += '<section class="fire-sec"><h2>Two-stage alarm</h2><div class="fire-alarms">' + F.alarms.map(function (a) { return '<div><strong>' + esc(a.name) + '</strong><p>' + esc(a.text) + '</p></div>'; }).join('') + '</div></section>';
     html += '<section class="fire-sec"><h2>Using an extinguisher — PASS</h2><div class="fire-pass">' + F.pass.map(function (x) { return '<div><b>' + x[0] + '</b><span>' + esc(x[1]) + '</span></div>'; }).join('') + '</div></section>';
