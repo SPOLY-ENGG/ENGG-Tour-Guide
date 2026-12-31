@@ -543,20 +543,12 @@
       html += '<div><strong>' + esc(c.label) + '</strong> ' + (c.tel ? '<a href="tel:' + c.tel + '">' + esc(c.value) + '</a>' : esc(c.value)) + '</div>';
     });
     html += '</div>';
-    html += '<section class="fire-sec"><h2>Where to go</h2><div class="fire-venues fire-summary">';
-    F.venues.forEach(function (v) {
-      html += '<div class="fire-venue"><div class="fire-venue-head"><strong>' + esc(v.place) + '</strong><span>' + esc(v.use) + '</span></div>';
-      html += '<div class="fire-go"><small>🔥 Assembly point</small><b>' + esc(v.primary) + '</b><span>Alternate: ' + esc(v.alternate) + '</span></div>';
-      html += '<div class="fire-go"><small>🩺 Medical aid point</small><b>' + esc(v.medical) + '</b><span>' + esc(v.who) + '</span></div>';
-      html += '</div>';
-    });
-    html += '</div></section>';
     var M = F.map;
-    html += '<section class="fire-sec"><h2>Campus map</h2><div class="fire-tabs">' + M.tabs.map(function (t, i) {
-      return '<button type="button" class="fire-tab" data-tab="' + i + '" aria-pressed="false">' + esc(t.name) + '</button>';
-    }).join('') + '</div>';
+    html += '<section class="fire-sec"><h2>Where are you?</h2><div class="fire-tabs">' + M.tabs.map(function (t, i) {
+      return '<button type="button" class="fire-tab" data-tab="' + i + '" aria-pressed="false"><b>' + esc(t.name) + '</b><small>' + esc(t.use) + '</small></button>';
+    }).join('') + '</div><div id="fireSigns" class="fire-signs" aria-live="polite"></div>';
     html += '<div class="fire-map"><img src="' + M.image + '" alt="SP campus map" width="' + M.w + '" height="' + M.h + '"><svg id="fireMapMarks" viewBox="0 0 ' + M.w + ' ' + M.h + '" aria-hidden="true"></svg></div>';
-    html += '<div id="fireMapInfo" aria-live="polite"></div></section>';
+    html += '<p class="signup-sub">Circles are approximate; follow the staff and marshals on the ground.</p></section>';
     html += '<section class="fire-sec"><h2>If you discover a fire</h2><ol>' + F.response.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ol></section>';
     html += '<section class="fire-sec"><h2>Two-stage alarm</h2><div class="fire-alarms">' + F.alarms.map(function (a) { return '<div><strong>' + esc(a.name) + '</strong><p>' + esc(a.text) + '</p></div>'; }).join('') + '</div></section>';
     html += '<section class="fire-sec"><h2>Using an extinguisher — PASS</h2><div class="fire-pass">' + F.pass.map(function (x) { return '<div><b>' + x[0] + '</b><span>' + esc(x[1]) + '</span></div>'; }).join('') + '</div></section>';
@@ -581,25 +573,24 @@
 
   // Draws only the touched tab's circles; touching the lit tab again clears the map.
   function showFireTab(tab) {
-    var P = window.FIRE.map.places, red = '#e5334b', green = '#1f9d55', shapes = '', badges = '', rows = '';
-    function mark(p, color, badge, role, dashed) {
+    var P = window.FIRE.map.places, red = '#e5334b', green = '#1f9d55', shapes = '', badges = '', signs = '';
+    function mark(p, color, badge, dashed) {
       var bx = p.x + (p.badge ? p.badge[0] : -p.r * 0.72), by = p.y + (p.badge ? p.badge[1] : -p.r * 0.72);
       shapes += '<circle cx="' + p.x + '" cy="' + p.y + '" r="' + p.r + '" fill="' + color + '" fill-opacity="0.14" stroke="' + color + '" stroke-width="9"' + (dashed ? ' stroke-dasharray="22 12"' : '') + '/>';
       badges += '<circle cx="' + bx + '" cy="' + by + '" r="22" fill="' + color + '" stroke="#fff" stroke-width="4"/><text x="' + bx + '" y="' + (by + 10) + '" class="fire-map-num">' + badge + '</text>';
-      rows += '<li><span class="fire-map-badge" style="background:' + color + '">' + badge + '</span> ' + role + ': <b>' + esc(p.label) + '</b></li>';
     }
     if (tab) {
-      tab.fire.forEach(function (id, i) { mark(P[id], red, i + 1, i ? 'Alternate' : 'Fire assembly', i > 0); });
-      mark(P[tab.med], green, '+', esc(tab.medLabel || 'Medical aid'), false);
+      tab.fire.forEach(function (id, i) { mark(P[id], red, i + 1, i > 0); });
+      mark(P[tab.med], green, '+', false);
+      if (tab.fire.length) signs += '<div class="fire-sign"><span>🔥 Fire: go to <i>1</i></span><b>' + esc(P[tab.fire[0]].label) + '</b><span>If blocked <i>2</i> ' + esc(P[tab.fire[1]].label) + '</span></div>';
+      signs += '<div class="fire-sign med"><span>' + esc(tab.medLabel || '🩺 Medical aid') + ' <i>+</i></span><b>' + esc(P[tab.med].label) + '</b><span>' + esc(P[tab.med].note) + '</span></div>';
       tab.dots.forEach(function (d) {
         shapes += '<circle cx="' + d.x + '" cy="' + d.y + '" r="13" fill="#1d4ed8" stroke="#fff" stroke-width="4"/>';
         badges += '<text x="' + (d.x + d.dx) + '" y="' + (d.y + d.dy) + '" style="text-anchor:' + d.anchor + '" class="fire-map-label venue">' + esc(d.label) + '</text>';
       });
     }
     document.getElementById('fireMapMarks').innerHTML = shapes + badges;
-    document.getElementById('fireMapInfo').innerHTML = tab
-      ? '<ul class="fire-map-list">' + rows + '</ul><p class="signup-sub">Circles are approximate; follow the staff and marshals on the ground.</p>'
-      : '<p class="signup-sub">Touch a tab to see its locations.</p>';
+    document.getElementById('fireSigns').innerHTML = signs || '<p class="signup-sub">Touch your location.</p>';
   }
 
   function renderGroupPicker(typeId) {

@@ -15,15 +15,6 @@ window.FIRE = {
     { name: '2nd alarm — Evacuate', text: 'Real fire confirmed. Evacuate now. Also announced by PA message or loud hailer.' },
   ],
   pass: [['P', 'Pull the pin'], ['A', 'Aim the nozzle at the base of the fire'], ['S', 'Squeeze the handle'], ['S', 'Sweep side to side across the fire']],
-  // Key locations. Assembly points come from the campus zone table below (block -> zone).
-  // `medical` is the nearer of the two medical points, judged from the campus map (T16 is about equally far from both).
-  venues: [
-    { place: 'SPCC', use: 'Counseling Area', primary: 'SPCC Plaza', alternate: 'Multi Purpose Field', medical: 'SPCC Level 2', who: 'First aiders' },
-    { place: 'T1621', use: 'Counseling Area', primary: 'SPCC Plaza', alternate: 'Multi Purpose Field', medical: 'SPCC Level 2', who: 'First aiders' },
-    { place: 'T12101A-D and T12A607', use: 'EEE Discovery', primary: 'T11 Square', alternate: 'SPCC Plaza', medical: 'T12', who: 'Paramedics' },
-    { place: 'AMC', use: 'MAE Discovery', primary: 'SPCC Plaza', alternate: 'Multi Purpose Field', medical: 'SPCC Level 2', who: 'First aiders' },
-    { place: 'Aerohub', use: 'Aero Discovery and DARE Discovery', primary: 'SPCC Plaza', alternate: 'Car park D-2', medical: 'SPCC Level 2', who: 'First aiders' },
-  ],
   // Positions are pixels on assets/sp-campus-map.webp (1771 x 1120).
   map: {
     image: 'assets/sp-campus-map.webp', w: 1771, h: 1120,
@@ -32,18 +23,19 @@ window.FIRE = {
       plaza: { x: 1012, y: 322, r: 56, badge: [40, 40], label: 'SPCC Plaza' },
       field: { x: 925, y: 545, r: 72, label: 'Multi Purpose Field' },
       d2: { x: 1110, y: 402, r: 40, badge: [40, 40], label: 'Car park D-2' },
-      spcc2: { x: 960, y: 232, r: 46, label: 'SPCC Level 2 (first aiders)' },
-      t12med: { x: 1108, y: 318, r: 36, label: 'T12 (paramedics)' },
-      amb: { x: 1110, y: 402, r: 50, label: 'Car park D-2, next to T12' },
+      spcc2: { x: 960, y: 232, r: 46, label: 'SPCC Level 2', note: 'First aiders' },
+      t12med: { x: 1108, y: 318, r: 36, label: 'T12', note: 'Paramedics' },
+      amb: { x: 1110, y: 402, r: 50, label: 'Car park D-2', note: 'Next to T12' },
     },
-    // One tab each: fire = [assembly, alternate], med = medical aid, dots = our locations.
+    // One tab each: fire = [assembly, alternate] from the campus zone table below (block -> zone), dots = our locations,
+    // med = the nearer medical point, judged from the map (T16 is about equally far from both).
     tabs: [
-      { name: 'SPCC', fire: ['plaza', 'field'], med: 'spcc2', dots: [{ x: 962, y: 236, label: 'SPCC', dx: 18, dy: -8, anchor: 'start' }] },
-      { name: 'T1621', fire: ['plaza', 'field'], med: 'spcc2', dots: [{ x: 957, y: 390, label: 'T1621', dx: -22, dy: 11, anchor: 'end' }] },
-      { name: 'T12', fire: ['t11sq', 'plaza'], med: 't12med', dots: [{ x: 1150, y: 300, label: 'T12 / T12A', dx: 30, dy: -8, anchor: 'start' }] },
-      { name: 'Aerohub', fire: ['plaza', 'd2'], med: 'spcc2', dots: [{ x: 855, y: 185, label: 'Aerohub', dx: -22, dy: 10, anchor: 'end' }] },
-      { name: 'AMC', fire: ['plaza', 'field'], med: 'spcc2', dots: [{ x: 718, y: 358, label: 'AMC', dx: 0, dy: -26, anchor: 'middle' }] },
-      { name: 'Ambulance', fire: [], med: 'amb', medLabel: 'Ambulance', dots: [] },
+      { name: 'SPCC', use: 'Counseling', fire: ['plaza', 'field'], med: 'spcc2', dots: [{ x: 962, y: 236, label: 'SPCC', dx: 18, dy: -8, anchor: 'start' }] },
+      { name: 'T1621', use: 'Counseling', fire: ['plaza', 'field'], med: 'spcc2', dots: [{ x: 957, y: 390, label: 'T1621', dx: -22, dy: 11, anchor: 'end' }] },
+      { name: 'T12', use: 'EEE', fire: ['t11sq', 'plaza'], med: 't12med', dots: [{ x: 1150, y: 300, label: 'T12101A-D, T12A607', dx: 30, dy: -8, anchor: 'start' }] },
+      { name: 'Aerohub', use: 'Aero, DARE', fire: ['plaza', 'd2'], med: 'spcc2', dots: [{ x: 855, y: 185, label: 'Aerohub', dx: -22, dy: 10, anchor: 'end' }] },
+      { name: 'AMC', use: 'MAE', fire: ['plaza', 'field'], med: 'spcc2', dots: [{ x: 718, y: 358, label: 'AMC', dx: 0, dy: -26, anchor: 'middle' }] },
+      { name: 'Ambulance', use: 'Car park D-2', fire: [], med: 'amb', medLabel: '🚑 Ambulance', dots: [] },
     ],
   },
   security: {
