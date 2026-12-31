@@ -701,3 +701,8 @@ body.is-editing .edit-toggle { background: var(--accent); border-color: var(--ac
 .fire-map-label.venue { font-size: 32px; }
 
 .fire-sec.fire-big h2 { font-size: 2em; margin: 0 0 0.6rem; }
+.fire-summary { grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); }
+.fire-summary .fire-venue { display: grid; grid-template-columns: 1fr 1fr; gap: 0 0.8rem; align-content: start; }
+.fire-summary .fire-venue-head { grid-column: 1 / -1; }
+.fire-summary .fire-go b, .fire-summary .fire-go span { display: block; }
+.fire-summary .fire-go span { font-size: 0.85rem; color: var(--text-muted); }

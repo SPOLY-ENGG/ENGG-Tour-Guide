@@ -16,12 +16,12 @@ window.FIRE = {
   ],
   pass: [['P', 'Pull the pin'], ['A', 'Aim the nozzle at the base of the fire'], ['S', 'Squeeze the handle'], ['S', 'Sweep side to side across the fire']],
   // Our tour venues, matched to the campus zone table below (blocks -> zone).
+  // `medical` is the nearer of the two medical points, judged from the campus map.
   venues: [
-    { tour: 'EEE Discovery', venue: 'T12', zone: 'Zone 4 (EEE)', primary: 'T11 Square', alternate: 'SPCC Plaza' },
-    { tour: 'MAE Discovery', venue: 'AMC (W13)', zone: 'Zone 7 (MAE)', primary: 'SPCC Plaza', alternate: 'Multi Purpose Field' },
-    { tour: 'Aero Discovery', venue: 'Aerohub (T18A)', zone: 'Zone 9 (SB)', primary: 'SPCC Plaza', alternate: 'Car park D-2' },
-    { tour: 'DARE Discovery', venue: 'Aerohub (T18A)', zone: 'Zone 9 (SB)', primary: 'SPCC Plaza', alternate: 'Car park D-2' },
-    { tour: 'I&I (Sec tours end here)', venue: 'T11SQ', zone: 'Zone 4 (EEE)', primary: 'T11 Square', alternate: 'SPCC Plaza (as for T12 / T12A) — follow staff', note: 'T11 Square is itself Zone 4’s assembly area. If the fire is at or near T11 Square, move to the alternate as directed by staff.' },
+    { tour: 'EEE Discovery', venue: 'T12', primary: 'T11 Square', alternate: 'SPCC Plaza', medical: 'T12', who: 'Paramedics' },
+    { tour: 'MAE Discovery', venue: 'AMC (W13)', primary: 'SPCC Plaza', alternate: 'Multi Purpose Field', medical: 'SPCC Level 2', who: 'First aiders' },
+    { tour: 'Aero / DARE Discovery', venue: 'Aerohub (T18A)', primary: 'SPCC Plaza', alternate: 'Car park D-2', medical: 'SPCC Level 2', who: 'First aiders' },
+    { tour: 'I&I', venue: 'T11SQ', primary: 'T11 Square', alternate: 'SPCC Plaza', medical: 'T12', who: 'Paramedics' },
   ],
   // Positions are pixels on assets/sp-campus-map.webp (1771 x 1120).
   map: {

@@ -543,12 +543,11 @@
       html += '<div><strong>' + esc(c.label) + '</strong> ' + (c.tel ? '<a href="tel:' + c.tel + '">' + esc(c.value) + '</a>' : esc(c.value)) + '</div>';
     });
     html += '</div>';
-    html += '<section class="fire-sec"><h2>Where our students evacuate to</h2><div class="fire-venues">';
+    html += '<section class="fire-sec"><h2>Where to go</h2><div class="fire-venues fire-summary">';
     F.venues.forEach(function (v) {
-      html += '<div class="fire-venue"><div class="fire-venue-head"><strong>' + esc(v.tour) + '</strong><span>' + esc(v.venue) + ' · ' + esc(v.zone) + '</span></div>';
-      html += '<div class="fire-go"><small>Assemble at</small><b>' + esc(v.primary) + '</b></div>';
-      html += '<div class="fire-alt"><small>If not available</small>' + esc(v.alternate) + '</div>';
-      if (v.note) html += '<p class="fire-note">ℹ️ ' + esc(v.note) + '</p>';
+      html += '<div class="fire-venue"><div class="fire-venue-head"><strong>' + esc(v.tour) + '</strong><span>' + esc(v.venue) + '</span></div>';
+      html += '<div class="fire-go"><small>🔥 Evacuate to</small><b>' + esc(v.primary) + '</b><span>Backup: ' + esc(v.alternate) + '</span></div>';
+      html += '<div class="fire-go"><small>🩺 Nearest medical</small><b>' + esc(v.medical) + '</b><span>' + esc(v.who) + '</span></div>';
       html += '</div>';
     });
     html += '</div></section>';
