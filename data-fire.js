@@ -15,13 +15,14 @@ window.FIRE = {
     { name: '2nd alarm — Evacuate', text: 'Real fire confirmed. Evacuate now. Also announced by PA message or loud hailer.' },
   ],
   pass: [['P', 'Pull the pin'], ['A', 'Aim the nozzle at the base of the fire'], ['S', 'Squeeze the handle'], ['S', 'Sweep side to side across the fire']],
-  // Our tour venues, matched to the campus zone table below (blocks -> zone).
-  // `medical` is the nearer of the two medical points, judged from the campus map.
+  // Key locations. Assembly points come from the campus zone table below (block -> zone).
+  // `medical` is the nearer of the two medical points, judged from the campus map (T16 is about equally far from both).
   venues: [
-    { tour: 'EEE Discovery', venue: 'T12', primary: 'T11 Square', alternate: 'SPCC Plaza', medical: 'T12', who: 'Paramedics' },
-    { tour: 'MAE Discovery', venue: 'AMC (W13)', primary: 'SPCC Plaza', alternate: 'Multi Purpose Field', medical: 'SPCC Level 2', who: 'First aiders' },
-    { tour: 'Aero / DARE Discovery', venue: 'Aerohub (T18A)', primary: 'SPCC Plaza', alternate: 'Car park D-2', medical: 'SPCC Level 2', who: 'First aiders' },
-    { tour: 'I&I', venue: 'T11SQ', primary: 'T11 Square', alternate: 'SPCC Plaza', medical: 'T12', who: 'Paramedics' },
+    { place: 'SPCC', use: 'Counseling Area', primary: 'SPCC Plaza', alternate: 'Multi Purpose Field', medical: 'SPCC Level 2', who: 'First aiders' },
+    { place: 'T1621', use: 'Counseling Area', primary: 'SPCC Plaza', alternate: 'Multi Purpose Field', medical: 'SPCC Level 2', who: 'First aiders' },
+    { place: 'T12101A-D and T12A607', use: 'EEE Discovery', primary: 'T11 Square', alternate: 'SPCC Plaza', medical: 'T12', who: 'Paramedics' },
+    { place: 'AMC', use: 'MAE Discovery', primary: 'SPCC Plaza', alternate: 'Multi Purpose Field', medical: 'SPCC Level 2', who: 'First aiders' },
+    { place: 'Aerohub', use: 'Aero Discovery and DARE Discovery', primary: 'SPCC Plaza', alternate: 'Car park D-2', medical: 'SPCC Level 2', who: 'First aiders' },
   ],
   // Positions are pixels on assets/sp-campus-map.webp (1771 x 1120).
   map: {
